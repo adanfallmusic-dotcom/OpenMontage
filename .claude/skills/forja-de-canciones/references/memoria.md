@@ -149,9 +149,9 @@ _Canciones hechas en el chat_
 _Canciones hechas en el chat_
 
 - Punto de partida: enseñanza de que Dios no se va ni cambia y la noche es nuestra distancia (somos nosotros los que giramos), contada con un hecho que todos conocen: la luna brilla con la luz del sol.
-- Imágenes: el apagón de la calle entera, las neveras que se duermen, la mecedora al fresco, la luna como si nada, del otro lado del mundo alguien abre la ventana, el sol que da en la cara, girar.
-- Apertura: un apagón en el barrio («Se apagó la calle entera»).
-- Gancho y figuras: aforismo «Si hay luna, hay sol» con eco del coro «(aunque no lo veas)», confesión «no se fue el sol, Padre: fui yo el que giró», «la noche es lo que tardo en girar hacia Ti», antítesis «Tú no te mueves / yo no dejo de girar», anadiplosis final «si hay sol, hay mañana».
+- Imágenes: apagón en todo el barrio, «también en mí, que ya andaba apagado», salir al columpio por el calor, la luna como si nada, del otro lado del mundo alguien abre la ventana, el sol que da en la cara, girar.
+- Apertura: un apagón en el barrio («Apagón en todo el barrio»).
+- Gancho y figuras: aforismo «Si hay luna, hay sol» con eco del coro «(aunque no lo veas)», doble sentido de «apagado», confesión «no se fue el sol, Padre: fui yo el que giró», «la noche es lo que tardo en girar hacia Ti», antítesis «Tú no te mueves / yo no dejo de girar», anadiplosis final «si hay sol, hay mañana».
 - Frase-título: «Si hay luna, hay sol».
 
 <!-- Recetas de ejemplo de la página Forja de Himnos -->

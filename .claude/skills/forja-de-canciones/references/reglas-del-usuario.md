@@ -163,6 +163,10 @@ sostenido; ánimo de confesión de madrugada; «Spanish-language vocals».
 - «Las Malas Soy Yo»: le gustó toda la idea, pero no el verso «Te casaste con un hombre,
   / no con el de la boda». Se cambió por «te juré cuidarte de todo; / no te cuidé de mí».
   Del Style dijo «está aburrido»: pidió un prompt «más emocional, más profundo».
+- «Si Hay Luna, Hay Sol»: le gustó la canción, pero no entendió el inicio («se durmieron
+  las neveras», «saqué la mecedora al fresco»). La escena era un apagón y nunca se decía.
+  Lección: si una imagen necesita explicación, cámbiala; nombra la escena claro desde el
+  primer verso («Apagón en todo el barrio»). Prefirió «columpio» a «mecedora».
 
 ## 6. Cómo entregar
 

@@ -194,7 +194,8 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
 - [ ] Mismas secciones, número de versos y largo parecido; gancho en el mismo lugar y forma.
 - [ ] Una sola idea central; se puede resumir en una frase.
 - [ ] El gancho se canta solo, tiene un giro y no repite una palabra tres veces.
-- [ ] Cada verso del coro se entiende a la primera.
+- [ ] Cada verso se entiende a la primera y la escena se nombra claro desde el verso 1;
+      si una imagen necesita explicación, cámbiala.
 - [ ] Cada sección hace un trabajo distinto; el final gira.
 - [ ] 3 a 5 imágenes concretas y reconocibles; una vuelve con otro sentido.
 - [ ] Al menos tres recursos literarios usados con intención, sin explicarlos.
