@@ -1,0 +1,183 @@
+# Memoria de canciones (foto del 30-11-2026)
+
+Esta es una copia de la colección `memoria` de la página Forja de Himnos
+(https://claude.ai/artifact/36CRgjxgkgFd3zvsE6E7LL). La fuente viva es esa base de datos:
+si tienes la herramienta ArtifactData, lee la colección `memoria` antes de escribir y
+guarda ahí la huella de cada canción nueva. Si no la tienes, usa esta copia y entrega la
+huella al final para que el usuario la guarde.
+
+# Notas del usuario: cosas que no quiere
+
+- Jesús en el huerto (Getsemaní) y «Jesús lloró»
+- Empezar con la hora del día o con café
+- Ganchos con la misma palabra repetida tres veces
+- Usar pasajes o personajes bíblicos directos (ni Elías, ni David, ninguno) o referencias que poca gente conoce; mejor experiencias de fe e imágenes que todos reconozcan
+
+# Canciones
+
+No repitas sus pasajes, imágenes centrales, forma de abrir, tipo de gancho ni frase-título.
+
+<!-- Canciones del disco (del usuario) -->
+## Me Fui Tan Lejos
+_Canciones del disco (del usuario)_
+
+- Pasajes: Lucas 15:11-32 (el hijo pródigo: «he pecado contra el cielo y contra ti», «no soy digno de ser llamado tu hijo», el padre corre a su encuentro, compasión).
+- Imágenes: domingo en primera fila, camisa limpia, el pan y la copa con hambre, mendigar en la calle, borrar el chat antes de entrar, el móvil en silencio, empleado en la casa de papá, el parqueo vacío, agarrado del volante, ensayar el discurso.
+- Apertura: «Otro domingo más… sentado aquí, Padre».
+- Gancho y figuras: «Me fui tan lejos sin salir de aquí», «sentado en primera fila», frase cortada («No soy digno… Pero…»), cierre en «Papá».
+- Frase-título: «Me fui tan lejos».
+
+## Te Fallé
+_Canciones del disco (del usuario)_
+
+- Pasajes: Mateo 26:33-35 y 69-75 (Pedro: «yo no me iré», las negaciones junto al fuego, la criada, el gallo, salió llorando), Juan 6:68 (¿a quién iremos?).
+- Imágenes: el fuego del patio, la criada que pregunta, el gallo, el rostro y la mirada que no se van, salir del patio llorando, afuera amanecía.
+- Apertura: una promesa («Te dije: yo no me iré»).
+- Gancho y figuras: «Te fallé (te fallé)» con respuesta del coro, «no me dejes marchar», «una vez… otra vez… y otra vez», cierre en «Perdóname».
+- Frase-título: «Te fallé».
+
+<!-- Canciones hechas en el chat -->
+## Nos Vemos en Casa
+_Canciones hechas en el chat_
+
+- Pasajes: Juan 14:2 (preparar lugar), 1 Tesalonicenses 4:13 (no llorar como quien no espera), Juan 11:35 (Jesús lloró), 2 Timoteo 4:7 (ganar por fe).
+- Imágenes: cuarto de hospital 402, suero como reloj, bata al revés, la taza del café, Biblia con esquinas dobladas, «un abrazo de los de siempre», invierno y primavera.
+- Apertura: número de cuarto y hora («cuarto cuatrocientos dos, las ocho y diez»).
+- Gancho y figuras: «nos vemos, nos vemos, nos vemos en casa» con respuesta del coro («en casa»), «Él fue a preparar lugar, y yo voy detrás: ya llego», «si te quedas… si te vas…», cierre circular.
+- Frase-título: «Nos vemos en casa».
+
+## Mientras Callé
+_Canciones hechas en el chat_
+
+- Pasajes: Salmo 32:3, Salmo 139:4, 1 Reyes 19 (Elías bajo el árbol: pan, agua y descanso), Génesis 43:30 y 45:2 (José llorando a escondidas y luego a gritos).
+- Imágenes: botas con polvo en la entrada, la renta en la espalda, la máscara («me pongo otra cara»), la gotera y la fuga propia, «bendecido» en la iglesia.
+- Apertura: un objeto en la entrada (las botas).
+- Gancho y figuras: muletilla «todo bien, todo bien» que se voltea, preguntas «¿quién te dijo…?».
+- Frase-título: «Mientras callé».
+
+## De Memoria
+_Canciones hechas en el chat_
+
+- Pasajes: Mateo 26:69-75 (Pedro niega: «no conozco al hombre», «tu manera de hablar te descubre»), Lucas 22:61 (el Señor lo miró), Juan 21:9-17 (desayuno en la orilla y tres veces «¿me amas?»), 2 Timoteo 2:13 (no puede negarse a sí mismo).
+- Imágenes: parrillada del trabajo con olor a carbón, plato de cartón, la iglesia de enfrente, el gallo del vecino, una mirada a través del humo, pescado en las brasas en la orilla del lago.
+- Apertura: una fiesta del trabajo (escena con olor).
+- Gancho y figuras: dúo como discusión con una segunda voz que lo reconoce, «lo negué con la boca, lo negué con los ojos», juego «no viene a cobrarte: viene a cocinarte», pregunta y respuesta final («¿Tú no eras de los suyos?» / «Sí, soy de los suyos»).
+- Frase-título: «Él a mí me conoce de memoria».
+
+## Con el Pestillo Puesto
+_Canciones hechas en el chat_
+
+- Pasajes: Juan 20:19-29 (las puertas cerradas por miedo, «paz a vosotros», sopló sobre ellos, a los ocho días volvió por Tomás).
+- Imágenes: el timbre que no abro, doce mensajes sin contestar, cortinas cerradas y ropa en la silla, el nudo en el pecho, el pestillo, el reguero del cuarto, una vuelta a la cuadra.
+- Apertura: un sonido (el timbre).
+- Gancho y figuras: «entraste con el pestillo puesto», juego con «puesto» (pestillo puesto / perdió su puesto), zeugma «le pongo el pestillo a la puerta y al miedo», paradoja «tu paz fue la llave que no hizo falta», el pestillo que se quita juntos desde adentro.
+- Frase-título: «Con el pestillo puesto».
+
+## La Buena Parte
+_Canciones hechas en el chat_
+
+- Pasajes: Lucas 10:38-42 (Marta y María: «escogió la buena parte»), Marcos 6:31 («vengan aparte y descansen un poco»), Salmo 46:10 (en la quietud, saber que Él es Dios).
+- Imágenes: invitaciones a salir, la agenda llena hasta el domingo, el afán colgado del cuello, un balcón de dos por tres con un banquito de plástico, sin foto ni pose, la eternidad que cabe en la sala.
+- Apertura: preguntas de invitación («¿Que si voy? ¿Que si me apunto?»).
+- Gancho y figuras: «Escogí la buena parte», «fui Marta», personificación «lo urgente que haga fila», «en mi sala cabe la eternidad», post-coro con voces cortadas.
+- Frase-título: «La buena parte».
+
+## Hasta Que Raye el Alba
+_Canciones hechas en el chat_
+
+- Pasajes: Génesis 25:26 (nace agarrado del talón de su hermano), 27:16 (se cubre los brazos con piel de cabrito para engañar a su padre ciego), 28:12 (la escalera de Betel), 32:22-31 (Peniel: lucha hasta el alba, la cadera, «¿cuál es tu nombre?», «el que pudo con Dios», no le dicen el nombre), 33:4 (el hermano corre a su encuentro).
+- Imágenes: agarrar talones, brazos de cabrito, la escalera que no se ve, «río de por medio», el barro del vado, otro round y la revancha, el hermano que cruza el río.
+- Apertura: la biografía en frases rotas («Toda la vida agarrando talones»).
+- Gancho y figuras: la pregunta «¿Cómo te llamas?» con respuesta del coro («¿Y tú?»), «Peniel» como palabra suelta, «agarrado, rengo y agarrado», ironía «y gané» frente a «el que pudo con Dios», revelación final («y eras Tú, Señor»).
+- Frase-título: «Hasta que raye el alba».
+
+## Le Subo
+_Canciones hechas en el chat_
+
+- Pasajes: Marcos 10:46-52 (Bartimeo: «Hijo de David, ten piedad de mí», lo mandan a callar y grita más, Jesús se detiene, «ánimo, levántate, te llama», tira la capa, «¿qué quieres que te haga?», «que vea», lo sigue).
+- Imágenes: la acera, la gorra boca arriba, la mano que se estira, los pasos, chistar para callar, frenar en seco, la capa tirada a un lado, saltar sin mirar, la capa que tapaba del frío.
+- Apertura: la identidad por el lugar («Me conocen por la acera»).
+- Gancho y figuras: «Me dicen “bájale” y yo le subo» (doble sentido de volumen y voz) con los coros haciendo de multitud, «no me quedo mudo», la capa como guiño a la referencia, la ironía de los mismos que lo callaban.
+- Frase-título: «Le subo».
+
+## La Nieve Que No He Visto
+_Canciones hechas en el chat_
+
+- Pasajes: Salmo 51 («laváme y seré más blanco que la nieve», «esconde tu rostro de mis pecados», «no me eches de delante de ti», «vuélveme el gozo», lo quebrantado que no desprecia), 2 Samuel 11:2 (la terraza) y 12:1-7 (Natán: el rico que robó la oveja del pobre, «tú eres aquel hombre»).
+- Imágenes: la nieve que nunca he visto, el sol que no perdona, la culpa que no se evapora, la terraza, tapar una mentira con otra, el rico y la oveja del pobre, la nieve que tapa las huellas, promesas que duran poco, reír como un niño ante la nieve.
+- Apertura: una confesión sobre uno mismo y su tierra («Nunca he visto la nieve, nací donde el sol no perdona»).
+- Gancho y figuras: «Lávame más blanco que la nieve» con respuesta del coro, antítesis «Yo tapé con mentiras, Tú tapas con nieve», «Escóndete de lo que hice, pero no te escondas de mí», el giro de Natán («Eres tú ese hombre»), «la llevo puesta conmigo».
+- Frase-título: «La nieve que no he visto».
+
+## Extraño Cuando Te Extrañaba
+_Canciones hechas en el chat_
+
+- Punto de partida: vivencia cristiana, el primer amor que se enfría y la adoración que se vuelve actuación (eco escondido de Apocalipsis 2:4-5, sin citarlo).
+- Imágenes: tres acordes y una guitarra prestada, el corito que me hacía llorar, la cocina donde te contaba el día, «Tú te quedabas hasta el final», doce tonos y un micrófono con mi nombre, ya no desafino, cerrar los ojos en el puente porque ahí toca, los aplausos cuando lloro, la noche que se quedaba corta.
+- Apertura: montaje de recuerdos en frases sin verbo («Tres acordes, una guitarra prestada»).
+- Gancho y figuras: paradoja «Extraño cuando te extrañaba», preguntas «¿Cuándo dejé de extrañarte? ¿En qué canción te perdí?» con respuesta del coro «(en ninguna)», doble sentido de «toca» («ahí es donde toca» / «sin que tocara»), contrastes tres acordes / doce tonos y desafinado / ya no desafino, oración en el puente «quítame lo que aprendí», cierre «Te extraño».
+- Frase-título: «Extraño cuando te extrañaba».
+
+## ¿Qué Noche?
+_Canciones hechas en el chat_
+
+- Punto de partida: doctrina del perdón que olvida (Dios no lleva cuenta del pecado perdonado) y la vivencia de la culpa que vuelve de noche; ecos escondidos de Miqueas 7:19 (el fondo del mar), 1 Corintios 13:5 (no lleva cuentas) y el bautismo como entierro (Romanos 6:4).
+- Imágenes: arrodillarse donde siempre, el abanico que repite lo mismo, todas las noches parecidas a una, tirarla al fondo del mar y tirarse a buscarla, traerla mojada, piedra / piedrita / arena / mar, no contarla ni apuntarla, no soltarla ni enterrarla, el bautismo en la playa con el pastor apretando la nariz, salir del agua sin ella.
+- Apertura: un gesto de rutina («Me arrodillo donde siempre»).
+- Gancho y figuras: estribillo «te traigo la misma noche» con respuesta del coro «(¿qué noche?)» (Dios que ya no se acuerda), gradación descendente piedra → mar, juego tirar / tirarse, doble sentido de «contar», cierre ambiguo «Qué noche...» (suspiro o pregunta).
+- Frase-título: «¿Qué noche?».
+
+## Las Malas Soy Yo
+_Canciones hechas en el chat_
+
+- Punto de partida: vivencia de fe en el matrimonio (los votos «en las buenas y en las malas», amar como Dios ama, el cordón de tres que se menciona en las bodas, no dejar que se ponga el sol sobre el enojo, sin citarlo).
+- Imágenes: dormir de espaldas, la toalla en el piso, lo dicho en la cena que se queda servido en la mesa, el sol que se va con rabia, ninguno quiere ser el primero, el arroz a la salida, el cordón de tres en el altar y solo ver dos, halar cada uno pa' su lado, el tercero aguantando por los tres, colgar la toalla.
+- Apertura: una escena de pareja después de una pelea («Duermes de espaldas a mí»).
+- Gancho y figuras: «Dije que sí a las buenas y a las malas: a veces las malas soy yo» con eco del coro «(soy yo)», paradoja «te casaste con un hombre, no con el de la boda», quiasmo «Tú que me quieres en mis malas, enséñame a quererla en las suyas», anticlímax de la toalla, cierre «Voltéate… (soy yo)» con otro sentido.
+- Frase-título: «Las malas soy yo».
+
+<!-- Recetas de ejemplo de la página Forja de Himnos -->
+## Tres Días
+_Recetas de ejemplo de la página Forja de Himnos_
+
+- Pasajes: la crucifixión (Marcos 15:13, Lucas 23:34, Juan 19:30, Mateo 27:51), 1 Corintios 15:55, Romanos 8:33-34.
+- Imágenes: viernes de sombra y domingo de luz, cielo de plomo, madero, la deuda pagada, la puerta abierta.
+- Apertura: a cappella con un paisaje («viernes de sombra, cielo de plomo»).
+- Gancho y figuras: tres actos, ópera de preguntas y respuestas, cierre circular.
+- Frase-título: «Viernes de sombra… domingo de luz».
+
+## Viene el Rey
+_Recetas de ejemplo de la página Forja de Himnos_
+
+- Pasajes: Apocalipsis 19 (el Fiel y Verdadero), Filipenses 2:10, Habacuc 2:14, Job 19:27, Maranata.
+- Imágenes: horizonte oscuro, trueno en la distancia, pesebre y cruz, coronas.
+- Apertura: paisaje («se oscurece el horizonte»).
+- Gancho y figuras: canto en sílabas «¡A-le-lu-ya!», silencio antes del clímax, final de una sola palabra.
+- Frase-título: «¡Rey de reyes, viene ya!».
+
+## El León Rugió
+_Recetas de ejemplo de la página Forja de Himnos_
+
+- Pasajes: la resurrección (Lucas 24:5; la piedra sellada y la guardia de Mateo 27), el León de Judá.
+- Imágenes: crónica de barrio, Jerusalén en silencio, mujeres con perfume, tumba vacía, cadena rota.
+- Apertura: crónica («tres días de silencio vivió Jerusalén»).
+- Gancho y figuras: coro y pregón, segundo coro rápido, mambo de metales.
+- Frase-título: «¡El León rugió, la tumba está vacía!».
+
+## Cuando Ya No Pude Más
+_Recetas de ejemplo de la página Forja de Himnos_
+
+- Pasajes: Juan 8 (escribió en el polvo), Joel 2:25 (lo que el tiempo robó), Isaías 61:3 (gloria en lugar de ceniza).
+- Imágenes: luces apagadas, manos con marcas, tinta roja del corazón, cicatrices, cenizas.
+- Apertura: «se apagaron las luces, se quebró mi voz».
+- Gancho y figuras: paralelismo «cuando… Tú…», súplica repetida «no me sueltes», un tiempo de silencio antes del coro final.
+- Frase-título: «Cuando ya no pude más».
+
+## Guerrero de Luz
+_Recetas de ejemplo de la página Forja de Himnos_
+
+- Pasajes: Efesios 6 (la armadura: verdad, yelmo, escudo de la fe, espada de la Palabra), Deuteronomio 31:8 (Dios va delante).
+- Imágenes: guerrero de luz, espada en la voz, levantar la cruz, el mundo que se derrumba.
+- Apertura: lo que otros dijeron («me dijeron que no iba a levantarme»).
+- Gancho y figuras: grito de estadio «oh-oh», subida «no es mi fuerza, es su gracia», cambio de tono final.
+- Frase-título: «¡Soy guerrero de luz!».

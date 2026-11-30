@@ -1,0 +1,160 @@
+# Reglas y gustos del usuario
+
+Esto resume lo que el usuario pidió, corrigió y celebró a lo largo de muchas canciones.
+Manda sobre cualquier consejo general: si un principio de oficio choca con una regla de
+aquí, gana la regla de aquí.
+
+## Contenido
+
+1. Quién es y qué encarga
+2. Reglas de la letra
+3. Reglas del Style y de Suno
+4. El disco: ADN y pegamento
+5. Lo que le gustó y lo que no
+6. Cómo entregar
+
+## 1. Quién es y qué encarga
+
+- Músico cristiano hispanohablante, del Caribe. Escribe en español y canta con su propia
+  voz dentro de Suno (voz propia o Persona). Su Suno está en español y muestra el modelo V6.
+- El encargo típico: te da una canción de referencia, a menudo con una captura de TikTok o
+  una lista de varias canciones. Quiere una canción cristiana ORIGINAL que se parezca a
+  la referencia en ritmo, energía, sonido y forma, pero que no sea una réplica.
+- Si manda una lista, se hacen de una en una: entregas una y esperas su «siguiente».
+- Las canciones ya terminadas no se tocan salvo que él lo pida.
+
+## 2. Reglas de la letra
+
+1. **Nada de la letra original.** No copies, no traduzcas y no parafrasees versos ni frases
+   célebres de la referencia. Del original se toman el molde, la energía y el sonido.
+2. **El molde de la referencia.** Las mismas secciones y en el mismo orden, un número de
+   versos y un largo de verso parecidos, y el gancho en el mismo lugar y con la misma forma
+   (pregunta, frase corta repetida, estribillo al final del verso…). «La referencia tiene que
+   ser importante.»
+3. **Una canción, no un cuento.** Una sola idea central, un gancho que se repite y se puede
+   cantar, pocas imágenes fuertes (no una lista de anécdotas) y emoción antes que trama.
+   La complejidad va dentro de los versos: metáforas, dobles sentidos, ironía, paradoja,
+   símbolos que vuelven con otro sentido y diálogo entre la voz y los coros.
+4. **Lírica fuerte.** Versos memorables, con recursos literarios y buena gramática, para
+   gente culta, pero que cualquiera entienda a la primera escucha. Él lo dijo así:
+   «profundos, intensos, con gran contenido literario… para personas cultas, pero al mismo
+   tiempo que cualquiera pueda escucharlo».
+5. **De dónde sale la fe (regla vigente desde el 30-11-2026).** Experiencias de fe, enseñanzas,
+   doctrina o pensamientos cristianos, contados con imágenes y contrastes que todo el mundo
+   reconoce. NO uses pasajes ni personajes bíblicos directos (ni Elías, ni David, ninguno),
+   ni referencias que poca gente conoce (detalles oscuros de un profeta, versículos
+   escondidos que hay que explicar). Un dicho cristiano muy conocido puede inspirar una
+   imagen, pero la canción no debe necesitar nota al pie.
+6. **No repetir nada entre canciones**: ni pasajes, ni imágenes centrales, ni forma de abrir,
+   ni tipo de gancho, ni frase-título, ni palabras muy salientes de otra canción (por ejemplo
+   «cama», «plaza», «pastor», «abanico», «tiembla la voz» ya salieron). Revisa la memoria antes
+   de escribir.
+7. **Nada de ganchos con la misma palabra tres veces** («santo, santo, santo», «nos vemos, nos
+   vemos, nos vemos»). Dos repeticiones con un eco del coro está bien.
+8. **No abras con la hora del día ni con café**, y nada de Getsemaní ni «Jesús lloró».
+9. **Palabras gastadas.** Evítalas salvo que la imagen sea concreta y de verdad necesaria:
+   - Palabras: alma, corazón, fuego, llama, arder, luz, brillar, oscuridad, sombras,
+     tormenta, calma, cadenas, alas, volar, eco, susurro, abrazo que envuelve, tejer, tapiz,
+     lienzo, sinfonía, danza, cicatrices, cenizas, renacer, infinito, eternidad, destino,
+     horizonte, esperanza, lágrimas, el camino de la vida, viaje, océano, estrellas, faro,
+     ancla, brújula, refugio, latido, silencio, despertar, magia, universo, mi verdad,
+     anhelo, ensueño, efímero, etéreo, inquebrantable, umbral, vorágine.
+   - Frases: «en medio de la tormenta», «la luz al final del túnel», «contra viento y
+     marea», «aunque el mundo se derrumbe», «más allá del horizonte», «una y otra vez»,
+     «paso a paso», «de pie otra vez», «nunca estarás solo», «todo va a estar bien», «eres mi
+     todo», «escribir mi historia», «el tiempo se detuvo», «romper el silencio», «en lo
+     profundo de mi ser».
+   - Frases cristianas gastadas: «tu gracia me alcanzó», «me sacaste del lodo», «aquí estoy,
+     Señor», «rendido a tus pies», «llena este lugar», «que tu gloria descienda», «ríos de
+     agua viva», «rompe cadenas», «gigantes» y «muros» como metáfora de problemas.
+   - Tampoco: rimas fáciles (corazón/canción/razón, amor/dolor, vida/herida,
+     cielo/suelo/vuelo, alma/calma), tres adjetivos seguidos, sustantivos abstractos en vez
+     de imágenes, explicar la metáfora, cerrar con moraleja, empezar muchos versos con «Y»,
+     ni rellenos como «otra vez», «por fin», «de nuevo».
+10. **Cómo se dirige a Dios.** En sus canciones le habla a Dios de tú y lo llama Padre, Señor o
+    Maestro. «Tú» con mayúscula cuando es Dios. Si pide crossover, Dios va sin nombrarlo y
+    sin palabras de iglesia, para que alguien sin fe oiga una canción de amor o esperanza.
+
+## 3. Reglas del Style y de Suno
+
+- Style en inglés y de largo moderado: unos 650–800 caracteres. Una vez prefirió el Style
+  más corto a uno de 942 caracteres («me quedé con el prompt anterior»).
+- Sin nombres de artistas, canciones ni álbumes (Suno los bloquea): tradúcelos a
+  descriptores.
+- Mantén el género de la referencia. Para el disco, añade el pegamento (sección 4) sin
+  borrar el sonido firma de la referencia; si no queda claro que la canción es para el
+  disco, avísalo en una línea y ofrece quitarlo.
+- Exclude: 4 a 8 cosas que alejarían la canción de la referencia. Si la referencia es de
+  voz femenina, añade «female lead vocals» para que no se cuele.
+- Ajustes, con los nombres de su pantalla: **Rareza** (Weirdness), **Influencia del
+  estilo** (Style Influence) e **Influencia del audio** (Audio Influence, cuando usa su voz).
+  Valores habituales: Rareza 20–35 %, Influencia del estilo 75–85 %, Influencia del audio
+  70–80 %. Explica en media línea por qué si te apartas.
+- La letra va completa: escribe el coro entero cada vez que se repite. En Suno lo que va
+  entre paréntesis lo cantan los coros, así que nunca pongas «(igual)» o «(x2)».
+
+## 4. El disco: ADN y pegamento
+
+ADN del disco, tal como lo dio el usuario:
+
+> Slow Afro-R&B At 95 Bpm In A Minor Key, Spanish-Language Vocals: A Gentle Afrobeats
+> Groove Under Intimate R&B Singing. Warm, Close Male Lead With Modern, Polished Vocal
+> Production: Light Autotune, Subtle Vocal Doubling, Soft Reverb And Delay. Restrained In
+> The Verses, Opening Into Soft Falsetto And A Few Short Runs On Stressed Words In The
+> Chorus; A Small Group Of Backing Vocals Answers The Hook. Syncopated Rimshots, Congas And
+> Shakers Over A Soft Kick; Warm Bass Sitting Just Behind The Beat. Latin Color From A
+> Fingerpicked Nylon-String Guitar Riff, With Electric Piano Playing Seventh Chords. A Short
+> Guitar Intro Before The Voice Enters. The Bridge Drops The Drums, Leaving Guitar, Keys And
+> Voice; The Final Chorus Brings The Groove Back With Stacked Harmonies; The Song Ends On
+> Soft Ad-Libs Over One Held Chord. Mood: A Late-Night Confession, Pleading For
+> Forgiveness, Unresolved.
+
+Sus dos canciones del disco: «Me Fui Tan Lejos» (el hijo pródigo sentado en primera fila) y
+«Te Fallé» (Pedro y sus negaciones junto al fuego).
+
+**Pegamento** para que una canción de otro género quepa en el disco (se añade al Style
+sin quitar el sonido de la referencia): intro corta de guitarra de nylon punteada; voz
+masculina cálida y cercana con autotune ligero, doblaje sutil, reverb y delay suaves;
+versos contenidos que se abren a un falsete suave; un grupo pequeño de coros que responde
+al gancho; piano eléctrico con acordes de séptima; puente sin batería (guitarra, teclado y
+voz); coro final con armonías apiladas; final con ad-libs suaves sobre un acorde
+sostenido; ánimo de confesión de madrugada; «Spanish-language vocals».
+
+## 5. Lo que le gustó y lo que no
+
+Úsalo para calibrar el gusto, no para copiar.
+
+**Le gustó**
+- «La Nieve Que No He Visto» (balada latina). Versos memorables y un contraste claro:
+  «Yo tapé con mentiras, Tú tapas con nieve», «Escóndete de lo que hice, pero no te escondas
+  de mí». Imagen central conocida por todos: alguien del Caribe que nunca ha visto la nieve.
+- Que se le explique en pocas líneas qué recurso hace fuerte cada verso clave.
+
+**No le gustó**
+- Letras que suenan a cuento o a historia con trama («muy rara, como una historia, no
+  canción»).
+- Letras flojas («no veo fuerte líricamente»).
+- Oseas comprando a su esposa: historia rara, demasiado ligada a un pasaje concreto,
+  imágenes incómodas (moteles).
+- «¿Qué Noche?»: «no me gustó mucho». Imágenes rebuscadas (piedra / piedrita / arena / mar)
+  y referencias escondidas que hay que explicar.
+- Repetir recursos de otra canción (Jesús en el huerto, abrir con café o la hora, ganchos
+  triples).
+- Un Style con el género equivocado (meter reggae donde la referencia era alt-pop).
+- Explicaciones largas: prefiere el entregable y notas cortas.
+
+## 6. Cómo entregar
+
+En este orden, en español salvo el Style, el Exclude y las etiquetas:
+
+1. Título y, en una línea, de qué experiencia de fe sale.
+2. **Style** en un bloque de código.
+3. **Exclude** en un bloque de código.
+4. **Letra** completa en un bloque de código, con etiquetas `[Sección: instrumentos y
+   dinámica]` en inglés y `[End]` al final.
+5. **Ajustes**: Rareza, Influencia del estilo e Influencia del audio.
+6. Notas breves: cómo sigue la forma de la referencia y qué recurso sostiene los versos
+   clave (3 a 5 viñetas).
+7. Si buscaste datos en la web (tempo, tonalidad), las fuentes en una línea.
+
+Después guarda la huella en la memoria (ver `memoria.md`).

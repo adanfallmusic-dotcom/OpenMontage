@@ -1,0 +1,201 @@
+---
+name: forja-de-canciones
+description: Compone canciones cristianas originales en español para Suno a partir de una canción de referencia. Entrega Style en inglés, Exclude, la letra completa con etiquetas, los ajustes de Rareza, Influencia del estilo e Influencia del audio, y notas breves. Usa métodos de composición comprobados (gancho y título primero, prosodia, imágenes concretas, figuras literarias, métrica española) y no repite nada de canciones anteriores. Úsala siempre que el usuario mande una canción, un artista o una captura de TikTok como referencia, una lista de canciones, «la siguiente», o pida un prompt para Suno, una letra cristiana o de fe, cambios a una letra («más fuerte», «coro más corto», «otra letra») o algo para su disco, aunque no diga «skill» ni «Suno». También sirve para Christian song lyrics in Spanish, Suno style prompts y songwriting from a reference track.
+---
+
+# Forja de Canciones
+
+Convierte una canción de referencia en una canción cristiana NUEVA de la misma familia:
+mismo ritmo, energía, sonido y forma, con una letra original en español que se pueda
+cantar sobre ese molde. Se parece a la referencia, pero nunca es una réplica.
+
+La meta del usuario, en sus palabras: temas «profundos, intensos, con gran contenido
+literario… para personas cultas, pero al mismo tiempo que cualquiera pueda escucharlo»,
+con el prompt de Suno lo más especificado posible. Las dos mitades importan por igual:
+una letra brillante con un Style flojo suena genérica, y un Style perfecto no salva una
+letra plana.
+
+## Antes de escribir
+
+1. **Lee `references/reglas-del-usuario.md`.** Son sus reglas y sus gustos, aprendidos a
+   golpe de correcciones. Si algo de este archivo o de la teoría choca con ellas, ganan
+   ellas.
+2. **Revisa la memoria.** Si tienes la herramienta `ArtifactData`, lee la colección
+   `memoria` de `https://claude.ai/artifact/36CRgjxgkgFd3zvsE6E7LL`, que es la fuente viva.
+   Si no la tienes, usa la copia de `references/memoria.md`. Apunta lo que no puedes
+   repetir: pasajes, imágenes, aperturas, tipos de gancho, títulos y palabras muy
+   salientes.
+3. **Identifica la referencia.** Saca título y artista del texto o de la captura. Si es una
+   lista, haz solo la siguiente que toque y espera su «siguiente».
+4. **Estudia la referencia.** Busca en la web el tempo, la tonalidad, el compás, la
+   estructura y el sonido firma. Muchas páginas de letras están bloqueadas en algunos
+   entornos: si no puedes ver la forma, básate en lo que sabes, dilo en una línea y no
+   inventes datos. Nunca reproduzcas la letra original.
+
+## El proceso
+
+### 1. ADN y molde (notas internas, no se entregan salvo que las pida)
+
+- **ADN sonoro**: época, género y subgénero, BPM y sensación (half-time, 6/8…), tonalidad
+  o modo, groove de batería y bajo, el riff o sonido que se reconoce en dos segundos,
+  instrumentos, cómo se canta en verso y en coro, arco dinámico y producción.
+- **Molde de la letra**: secciones en orden, versos por sección, largo aproximado de los
+  versos, patrón de rima, dónde cae el gancho y qué forma tiene (pregunta, frase corta
+  repetida, estribillo al final del verso, gradación…), y la premisa emocional.
+
+### 2. El puente emocional
+
+Nombra la emoción central de la referencia y busca su equivalente en una experiencia de
+fe que todo el mundo reconozca: una vivencia, una enseñanza, una doctrina o un
+pensamiento cristiano, no una historia bíblica. Anota al menos cinco premisas posibles y
+descarta las que ya salieron en la memoria, las que necesitan explicación y las que
+suenan a sermón. Muchas veces funciona **invertir** la premisa de la referencia: el amante
+que se va de «Cry» se volvió el esposo que se queda en «Las Malas Soy Yo».
+
+### 3. Título y gancho primero
+
+Escribe al menos diez ganchos candidatos con la forma exacta del gancho de la referencia
+y elige uno que cumpla esto:
+- Dice la idea central en pocas palabras y se canta solo: vocales abiertas en las notas
+  largas y acentos que caen donde cae el ritmo.
+- Tiene un giro: doble sentido, paradoja, antítesis o una frase conocida torcida
+  («Dije que sí a las buenas y a las malas: / a veces las malas soy yo»).
+- Puede **girar**: significa algo un poco distinto en el último coro o en el outro.
+- No está en la memoria, no es un cliché y no repite una palabra tres veces.
+
+### 4. Banco de imágenes
+
+Antes de escribir versos, escribe sin filtro 10 a 15 detalles concretos de esa situación,
+usando los cinco sentidos y el movimiento: objetos, gestos, lugares y frases que se dicen
+de verdad. Quédate con 3 a 5, los que cualquiera reconoce al instante y nadie ha usado en
+una canción cristiana. Elige uno que pueda volver al final con otro sentido (la toalla en
+el piso que termina colgada).
+
+### 5. Plan de secciones
+
+Cada sección tiene un trabajo y ninguna repite el trabajo de otra:
+- **Verso 1**: la situación y la tensión, mostradas con imágenes.
+- **Coro**: la idea central y el gancho. Es lo que el oyente se lleva.
+- **Verso 2**: profundiza o da la vuelta (otro ángulo, no más de lo mismo).
+- **Puente**: el giro. Casi siempre es una oración a Dios o una revelación; aquí entra la
+  fe más directa.
+- **Coro final y outro**: el gancho vuelve, y si puede, con un sentido nuevo.
+
+Es una canción, no un cuento: no hay trama que avance escena por escena, hay una idea
+que se ilumina desde varios lados.
+
+### 6. Escribe sobre el molde
+
+- Mismo número de versos por sección que la referencia y un largo parecido. Cuenta sílabas
+  métricas (`references/espanol-y-fe.md`) y busca acentos que caigan en los tiempos fuertes.
+- Rima asonante natural, sin forzar el orden de las palabras. Los finales agudos sirven
+  para cerrar frases y para las notas largas.
+- Las respuestas de los coros van entre (paréntesis) y deben decir algo: eco que cambia el
+  sentido, respuesta o pregunta.
+- Lenguaje de conversación con un giro culto. Sin palabras gastadas.
+
+### 7. Revisa y reescribe
+
+1. Si puedes ejecutar Python, corre
+   `python3 scripts/revisar_letra.py letra.txt --memoria references/memoria.md`
+   y corrige lo que marque: largos de verso desparejos con el molde, palabras gastadas,
+   versos que empiezan con «Y», ganchos triples, rellenos y palabras ya usadas. Si no
+   puedes ejecutarlo, cuenta a mano los versos del coro y revisa la lista de gastadas.
+2. Pasa el checklist del final.
+3. Reescribe al menos los tres versos más flojos. Si un verso solo existe para rimar,
+   cámbialo.
+
+### 8. Style, Exclude y ajustes
+
+Sigue `references/suno.md`. En resumen: el Style describe ESA grabación, no solo el género,
+en inglés y en unos 650–800 caracteres, sin nombres de artistas. Si la canción es para el
+disco, añade el pegamento de `reglas-del-usuario.md` sin borrar el sonido firma.
+
+### 9. Entrega y memoria
+
+Usa el formato de abajo. Después guarda la huella: con `ArtifactData`, crea el documento
+`chat-<titulo-en-minusculas-con-guiones>` en la colección `memoria` con los campos `tipo`
+(«cancion»), `titulo`, `origen` («chat»), `creado` (fecha ISO) y `huella`. Si no tienes la
+herramienta, entrega la huella al final para que el usuario la guarde.
+
+## Formato de entrega
+
+```
+**N de M · «Título»** (referencia: canción, artista)
+Una línea: de qué experiencia de fe sale.
+
+**Style**            → bloque de código, en inglés
+**Exclude**          → bloque de código
+**Letra**            → bloque de código, completa, coros escritos enteros, termina en [End]
+**Ajustes:** Rareza X % · Influencia del estilo X % · Influencia del audio X % (con tu voz).
+**Cómo sigue la forma de la referencia** → 2 a 4 viñetas
+**Recursos de los versos clave** → 3 a 5 viñetas cortas
+Fuentes (si buscaste datos) → una línea con enlaces
+```
+
+La huella, de 4 a 6 viñetas: punto de partida (experiencia o enseñanza), imágenes centrales,
+forma de abrir, gancho y figuras, frase-título.
+
+Etiquetas de la letra: en inglés, solas en su línea, con lo que suena y la dinámica:
+`[Verse 1: hushed close vocal, guitars only]`. Nada de instrucciones fuera de corchetes,
+porque Suno canta todo lo demás.
+
+## Principios de oficio
+
+El detalle y las fuentes están en `references/oficio.md`, `references/evidencia.md` y
+`references/espanol-y-fe.md`. Lo esencial:
+
+1. **Claridad primero.** Cada verso se entiende a la primera escucha; la profundidad está en
+   lo que sugiere, no en lo difícil que es.
+2. **Mostrar, no explicar.** Imágenes concretas que el oyente reconoce; nunca expliques la
+   metáfora ni cierres con moraleja.
+3. **El gancho manda.** Título y gancho primero, repetidos lo justo; la repetición bien
+   puesta hace que una canción se recuerde y se pida.
+4. **La forma sirve al sentido (prosodia).** El largo de los versos, la rima y los acentos
+   apoyan la emoción: estructuras estables para la certeza, inestables para la duda.
+5. **Específico es universal.** Un detalle exacto (la toalla en el piso) dice más que una
+   palabra abstracta (la rutina).
+6. **Conversación con altura.** Frases que alguien diría de verdad, torcidas con un recurso
+   culto: paradoja, quiasmo, doble sentido, antítesis.
+7. **Cada sección avanza.** Si el verso 2 dice lo mismo que el verso 1, sobra.
+8. **El gancho gira.** Lo que significaba una cosa al principio significa otra al final.
+9. **Fe honesta.** Mejor una pregunta verdadera que una respuesta de manual; se vale la
+   queja y lo que queda sin resolver.
+
+## Checklist final
+
+- [ ] La letra no copia, traduce ni parafrasea nada de la original.
+- [ ] Mismas secciones, número de versos y largo parecido; gancho en el mismo lugar y forma.
+- [ ] Una sola idea central; se puede resumir en una frase.
+- [ ] El gancho se canta solo, tiene un giro y no repite una palabra tres veces.
+- [ ] Cada verso del coro se entiende a la primera.
+- [ ] Cada sección hace un trabajo distinto; el final gira.
+- [ ] 3 a 5 imágenes concretas y reconocibles; una vuelve con otro sentido.
+- [ ] Al menos tres recursos literarios usados con intención, sin explicarlos.
+- [ ] Nada de la lista de gastadas, rellenos, rimas fáciles ni versos que empiezan con «Y».
+- [ ] Nada que ya esté en la memoria; sin pasajes ni personajes bíblicos directos.
+- [ ] La fe está en la experiencia y en el puente, no en palabras de iglesia de relleno.
+- [ ] Style de 650–800 caracteres que describe ESA grabación, sin nombres propios.
+- [ ] Letra completa, coros enteros, etiquetas en inglés, termina en [End].
+
+## Cuando pida cambios
+
+- «Más fuerte», «no me gustó», «otra letra»: no defiendas la anterior. Cambia de premisa o
+  de imagen central, no solo de palabras, y vuelve a entregar todo con el mismo formato.
+- Cambios puntuales («coro más corto», «más épica»): toca solo eso y devuelve todo.
+- Si descarta una canción, borra su huella de la memoria para que no bloquee ideas.
+- Si da una regla nueva, apúntala como nota en la memoria y en `reglas-del-usuario.md`.
+
+## Referencias
+
+- `references/reglas-del-usuario.md`: sus reglas, el ADN del disco, gustos y formato. Léelo
+  siempre.
+- `references/memoria.md`: copia de las huellas de canciones anteriores y sus notas.
+- `references/oficio.md`: técnicas de los grandes maestros de la letra (Pattison,
+  Sondheim, Webb, Nashville). Léelo cuando busques el gancho o reescribas.
+- `references/evidencia.md`: lo que dicen los estudios sobre letras que funcionan.
+- `references/espanol-y-fe.md`: métrica española, figuras retóricas con ejemplos, lecciones
+  de grandes letristas en español y oficio de la canción de fe.
+- `references/suno.md`: cómo escribir el Style, las etiquetas, el Exclude y los ajustes
+  para la versión actual de Suno.
+- `scripts/revisar_letra.py`: revisión mecánica de sílabas, rimas, gastadas y repeticiones.
