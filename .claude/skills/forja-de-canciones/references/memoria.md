@@ -145,6 +145,15 @@ _Canciones hechas en el chat_
 - Gancho y figuras: «Cuando seas grande, decías, me lo vas a agradecer; ya soy grande, Padre, y todavía no» (doble sentido de «todavía no» y de «Padre»), eco del coro «(cuando seas grande)», paradoja de la mano que quiere y sujeta, el brazo que vuelve («me tienes del brazo»), cierre «Bendición… (Dios te bendiga)».
 - Frase-título: «Todavía no».
 
+## Si Hay Luna, Hay Sol
+_Canciones hechas en el chat_
+
+- Punto de partida: enseñanza de que Dios no se va ni cambia y la noche es nuestra distancia (somos nosotros los que giramos), contada con un hecho que todos conocen: la luna brilla con la luz del sol.
+- Imágenes: el apagón de la calle entera, las neveras que se duermen, la mecedora al fresco, la luna como si nada, del otro lado del mundo alguien abre la ventana, el sol que da en la cara, girar.
+- Apertura: un apagón en el barrio («Se apagó la calle entera»).
+- Gancho y figuras: aforismo «Si hay luna, hay sol» con eco del coro «(aunque no lo veas)», confesión «no se fue el sol, Padre: fui yo el que giró», «la noche es lo que tardo en girar hacia Ti», antítesis «Tú no te mueves / yo no dejo de girar», anadiplosis final «si hay sol, hay mañana».
+- Frase-título: «Si hay luna, hay sol».
+
 <!-- Recetas de ejemplo de la página Forja de Himnos -->
 ## Tres Días
 _Recetas de ejemplo de la página Forja de Himnos_

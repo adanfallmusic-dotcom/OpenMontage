@@ -169,6 +169,8 @@ def medir_verso(texto):
     if not palabras:
         return None
     fonologicas = sum(len(nucleos(w)) for w in palabras)
+    if fonologicas == 0:  # «Mmm», «Hmm»: tarareo sin vocales
+        return {"silabas": 0, "final": "-", "asonante": "", "consonante": "", "ultima": palabras[-1]}
     sinalefas = sum(1 for a, b in zip(palabras, palabras[1:]) if termina_en_vocal(a) and empieza_en_vocal(b))
     ultima = palabras[-1]
     spans = nucleos(ultima)
