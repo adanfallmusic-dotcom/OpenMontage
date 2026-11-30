@@ -136,6 +136,15 @@ _Canciones hechas en el chat_
 - Gancho y figuras: «Dije que sí a las buenas y a las malas: a veces las malas soy yo» con eco del coro «(soy yo)», paradoja «te casaste con un hombre, no con el de la boda», quiasmo «Tú que me quieres en mis malas, enséñame a quererla en las suyas», anticlímax de la toalla, cierre «Voltéate… (soy yo)» con otro sentido.
 - Frase-título: «Las malas soy yo».
 
+## Todavía No
+_Canciones hechas en el chat_
+
+- Punto de partida: vivencia de fe ante el «no» de Dios a una oración, contada con dichos y gestos de padres que todos conocen («cuando seas grande me lo vas a agradecer», la vacuna, pedir la bendición).
+- Imágenes: el brazo sujeto durante la vacuna, la aguja, la mano que quiere y no deja escapar, pagar la luz y el agua, afeitarse sin cortarse, pedir una sola cosa, la bendición antes de ir a la escuela, la mano en la frente.
+- Apertura: un recuerdo físico de la infancia («Me tenías del brazo»).
+- Gancho y figuras: «Cuando seas grande, decías, me lo vas a agradecer; ya soy grande, Padre, y todavía no» (doble sentido de «todavía no» y de «Padre»), eco del coro «(cuando seas grande)», paradoja de la mano que quiere y sujeta, el brazo que vuelve («me tienes del brazo»), cierre «Bendición… (Dios te bendiga)».
+- Frase-título: «Todavía no».
+
 <!-- Recetas de ejemplo de la página Forja de Himnos -->
 ## Tres Días
 _Recetas de ejemplo de la página Forja de Himnos_

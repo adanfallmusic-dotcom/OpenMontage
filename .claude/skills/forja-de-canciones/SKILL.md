@@ -52,6 +52,11 @@ descarta las que ya salieron en la memoria, las que necesitan explicación y las
 suenan a sermón. Muchas veces funciona **invertir** la premisa de la referencia: el amante
 que se va de «Cry» se volvió el esposo que se queda en «Las Malas Soy Yo».
 
+Hay una fuente muy fértil: los dichos, rituales y frases que todo el mundo conoce, torcidos
+hacia la fe. Por ejemplo, los votos «en las buenas y en las malas», el «cuando seas grande
+me lo vas a agradecer» de los padres, o pedir la bendición antes de salir. El oyente los
+reconoce al instante, y el giro hace el resto.
+
 ### 3. Título y gancho primero
 
 Escribe al menos diez ganchos candidatos con la forma exacta del gancho de la referencia
