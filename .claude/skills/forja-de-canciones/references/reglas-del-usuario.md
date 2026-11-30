@@ -71,25 +71,36 @@ aquí, gana la regla de aquí.
      cielo/suelo/vuelo, alma/calma), tres adjetivos seguidos, sustantivos abstractos en vez
      de imágenes, explicar la metáfora, cerrar con moraleja, empezar muchos versos con «Y»,
      ni rellenos como «otra vez», «por fin», «de nuevo».
-10. **Cómo se dirige a Dios.** En sus canciones le habla a Dios de tú y lo llama Padre, Señor o
+10. **Atrévete (30-11-2026).** «Avanza y no temas tanto. Métele ganas… que no sea pobre
+    líricamente.» Las reglas sirven para no repetir y no caer en clichés, no para escribir
+    con miedo. Entre una imagen segura y una fuerte, elige la fuerte. Una palabra común
+    que salió en otra canción no es una repetición: lo que no se repite es la imagen
+    central, el gancho o la idea. Una palabra de la lista de gastadas se vale si se usa en
+    sentido concreto y sorprende («ya pago la luz y el agua»).
+11. **Cómo se dirige a Dios.** En sus canciones le habla a Dios de tú y lo llama Padre, Señor o
     Maestro. «Tú» con mayúscula cuando es Dios. Si pide crossover, Dios va sin nombrarlo y
     sin palabras de iglesia, para que alguien sin fe oiga una canción de amor o esperanza.
 
 ## 3. Reglas del Style y de Suno
 
-- Style en inglés y de largo moderado: unos 650–800 caracteres. Una vez prefirió el Style
-  más corto a uno de 942 caracteres («me quedé con el prompt anterior»).
+- Style en inglés y de largo moderado: **450–650 caracteres**. Las pruebas con Suno V6
+  favorecen pocos descriptores bien elegidos, y él ya prefirió un Style más corto a uno de
+  942 («me quedé con el prompt anterior»). Lo que cambia por sección va en las etiquetas.
+- Canta con su propia voz (Voice): en el Style no pongas el género ni el timbre de la voz
+  («male», «warm»); describe solo cómo se canta («close-mic, hushed verses, soft
+  falsetto on the hook»).
 - Sin nombres de artistas, canciones ni álbumes (Suno los bloquea): tradúcelos a
   descriptores.
 - Mantén el género de la referencia. Para el disco, añade el pegamento (sección 4) sin
   borrar el sonido firma de la referencia; si no queda claro que la canción es para el
   disco, avísalo en una línea y ofrece quitarlo.
-- Exclude: 4 a 8 cosas que alejarían la canción de la referencia. Si la referencia es de
-  voz femenina, añade «female lead vocals» para que no se cuele.
+- Exclude: 3 a 6 cosas que alejarían la canción de la referencia, sin contradecir el Style.
+  Si no usa su voz y la referencia es de voz femenina, añade «female lead vocals».
 - Ajustes, con los nombres de su pantalla: **Rareza** (Weirdness), **Influencia del
   estilo** (Style Influence) e **Influencia del audio** (Audio Influence, cuando usa su voz).
-  Valores habituales: Rareza 20–35 %, Influencia del estilo 75–85 %, Influencia del audio
-  70–80 %. Explica en media línea por qué si te apartas.
+  Punto de partida: Rareza 35 %, Influencia del estilo 75 %, Influencia del audio 75 %.
+  En V6, además, **Variety (Variedad) en Off** y **Max Mode** para la toma final. Explica en
+  media línea por qué si te apartas. Detalle en `suno.md`.
 - La letra va completa: escribe el coro entero cada vez que se repite. En Suno lo que va
   entre paréntesis lo cantan los coros, así que nunca pongas «(igual)» o «(x2)».
 
@@ -114,7 +125,8 @@ Sus dos canciones del disco: «Me Fui Tan Lejos» (el hijo pródigo sentado en p
 
 **Pegamento** para que una canción de otro género quepa en el disco (se añade al Style
 sin quitar el sonido de la referencia): intro corta de guitarra de nylon punteada; voz
-masculina cálida y cercana con autotune ligero, doblaje sutil, reverb y delay suaves;
+cercana e íntima (sin género ni timbre en el Style si usa su Voice) con autotune ligero,
+doblaje sutil, reverb y delay suaves;
 versos contenidos que se abren a un falsete suave; un grupo pequeño de coros que responde
 al gancho; piano eléctrico con acordes de séptima; puente sin batería (guitarra, teclado y
 voz); coro final con armonías apiladas; final con ad-libs suaves sobre un acorde

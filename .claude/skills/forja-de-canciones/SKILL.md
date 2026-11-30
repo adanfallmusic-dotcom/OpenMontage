@@ -57,7 +57,8 @@ que se va de «Cry» se volvió el esposo que se queda en «Las Malas Soy Yo».
 Escribe al menos diez ganchos candidatos con la forma exacta del gancho de la referencia
 y elige uno que cumpla esto:
 - Dice la idea central en pocas palabras y se canta solo: vocales abiertas en las notas
-  largas y acentos que caen donde cae el ritmo.
+  largas y acentos que caen donde cae el ritmo. El título va en la primera o la última
+  línea del coro.
 - Tiene un giro: doble sentido, paradoja, antítesis o una frase conocida torcida
   («Dije que sí a las buenas y a las malas: / a veces las malas soy yo»).
 - Puede **girar**: significa algo un poco distinto en el último coro o en el outro.
@@ -107,9 +108,16 @@ que se ilumina desde varios lados.
 
 ### 8. Style, Exclude y ajustes
 
-Sigue `references/suno.md`. En resumen: el Style describe ESA grabación, no solo el género,
-en inglés y en unos 650–800 caracteres, sin nombres de artistas. Si la canción es para el
-disco, añade el pegamento de `reglas-del-usuario.md` sin borrar el sonido firma.
+Sigue `references/suno.md` (Suno V6). En resumen:
+- El Style describe ESA grabación, no solo el género: en inglés, 450–650 caracteres, máximo
+  dos géneros y 2 a 4 instrumentos firma, sin nombres de artistas. Como el usuario canta con
+  su propia voz, no pongas el género ni el timbre de la voz, solo cómo se canta.
+- Lo que cambia por sección va en etiquetas cortas dentro de la letra.
+- Exclude de 3 a 6 elementos que no contradigan el Style.
+- Ajustes de partida: Rareza 35 %, Influencia del estilo 75 %, Influencia del audio 75 %,
+  Variety (Variedad) en Off y Max Mode para la toma final.
+- Si la canción es para el disco, añade el pegamento de `reglas-del-usuario.md` sin borrar
+  el sonido firma.
 
 ### 9. Entrega y memoria
 
@@ -127,7 +135,7 @@ Una línea: de qué experiencia de fe sale.
 **Style**            → bloque de código, en inglés
 **Exclude**          → bloque de código
 **Letra**            → bloque de código, completa, coros escritos enteros, termina en [End]
-**Ajustes:** Rareza X % · Influencia del estilo X % · Influencia del audio X % (con tu voz).
+**Ajustes:** Rareza X % · Influencia del estilo X % · Influencia del audio X % (con tu voz) · Variety Off · Max Mode en la toma final.
 **Cómo sigue la forma de la referencia** → 2 a 4 viñetas
 **Recursos de los versos clave** → 3 a 5 viñetas cortas
 Fuentes (si buscaste datos) → una línea con enlaces
@@ -136,9 +144,10 @@ Fuentes (si buscaste datos) → una línea con enlaces
 La huella, de 4 a 6 viñetas: punto de partida (experiencia o enseñanza), imágenes centrales,
 forma de abrir, gancho y figuras, frase-título.
 
-Etiquetas de la letra: en inglés, solas en su línea, con lo que suena y la dinámica:
-`[Verse 1: hushed close vocal, guitars only]`. Nada de instrucciones fuera de corchetes,
-porque Suno canta todo lo demás.
+Etiquetas de la letra: en inglés, solas en su línea y cortas, con lo que suena y la
+dinámica en unas 6 palabras como máximo: `[Verse 1: hushed, guitar only]`. Las frases
+largas dentro de corchetes pueden terminar cantadas. Nada de instrucciones fuera de
+corchetes ni entre paréntesis, porque Suno canta todo lo demás.
 
 ## Principios de oficio
 
@@ -160,7 +169,16 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
 7. **Cada sección avanza.** Si el verso 2 dice lo mismo que el verso 1, sobra.
 8. **El gancho gira.** Lo que significaba una cosa al principio significa otra al final.
 9. **Fe honesta.** Mejor una pregunta verdadera que una respuesta de manual; se vale la
-   queja y lo que queda sin resolver.
+   queja y lo que queda sin resolver. Incluye al menos una línea que le cueste algo al que
+   canta.
+10. **Atrévete.** El usuario lo pidió así: «no temas tanto, métele ganas». Las reglas evitan
+    repeticiones y clichés, no son para escribir con miedo. Entre la imagen segura y la
+    fuerte, elige la fuerte. Una palabra común que salió en otra canción no es una
+    repetición; lo que no se repite es la imagen central, el gancho o la idea.
+11. **Lo que confirman los estudios.** El título va en la primera o la última línea del
+    coro, y el coro se canta igual al menos tres veces. La voz entra pronto. Usa palabras
+    concretas, una nota por sílaba en el gancho y el pico emocional al final.
+    (`references/evidencia.md`)
 
 ## Checklist final
 
@@ -175,7 +193,8 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
 - [ ] Nada de la lista de gastadas, rellenos, rimas fáciles ni versos que empiezan con «Y».
 - [ ] Nada que ya esté en la memoria; sin pasajes ni personajes bíblicos directos.
 - [ ] La fe está en la experiencia y en el puente, no en palabras de iglesia de relleno.
-- [ ] Style de 650–800 caracteres que describe ESA grabación, sin nombres propios.
+- [ ] Style de 450–650 caracteres que describe ESA grabación, sin nombres propios ni
+      timbre de voz; etiquetas cortas.
 - [ ] Letra completa, coros enteros, etiquetas en inglés, termina en [End].
 
 ## Cuando pida cambios
