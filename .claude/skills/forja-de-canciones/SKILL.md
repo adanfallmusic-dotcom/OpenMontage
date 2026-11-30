@@ -118,6 +118,9 @@ Sigue `references/suno.md` (Suno V6). En resumen:
   dos géneros y 2 a 4 instrumentos firma, sin nombres de artistas. Como el usuario canta con
   su propia voz, no pongas el género ni el timbre de la voz, solo cómo se canta.
 - Lo que cambia por sección va en etiquetas cortas dentro de la letra.
+- El Style tiene que emocionar: aunque la referencia sea tranquila, dale un arco (versos
+  íntimos que crecen, un despliegue a mitad, un clímax al final antes de cerrar suave) y
+  dos o tres palabras de emoción. «Suave y tranquilo» a secas le suena aburrido al usuario.
 - Exclude de 3 a 6 elementos que no contradigan el Style.
 - Ajustes de partida: Rareza 35 %, Influencia del estilo 75 %, Influencia del audio 75 %,
   Variety (Variedad) en Off y Max Mode para la toma final.

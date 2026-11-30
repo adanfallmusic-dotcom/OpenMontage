@@ -133,7 +133,7 @@ _Canciones hechas en el chat_
 - Punto de partida: vivencia de fe en el matrimonio (los votos «en las buenas y en las malas», amar como Dios ama, el cordón de tres que se menciona en las bodas, no dejar que se ponga el sol sobre el enojo, sin citarlo).
 - Imágenes: dormir de espaldas, la toalla en el piso, lo dicho en la cena que se queda servido en la mesa, el sol que se va con rabia, ninguno quiere ser el primero, el arroz a la salida, el cordón de tres en el altar y solo ver dos, halar cada uno pa' su lado, el tercero aguantando por los tres, colgar la toalla.
 - Apertura: una escena de pareja después de una pelea («Duermes de espaldas a mí»).
-- Gancho y figuras: «Dije que sí a las buenas y a las malas: a veces las malas soy yo» con eco del coro «(soy yo)», paradoja «te casaste con un hombre, no con el de la boda», quiasmo «Tú que me quieres en mis malas, enséñame a quererla en las suyas», anticlímax de la toalla, cierre «Voltéate… (soy yo)» con otro sentido.
+- Gancho y figuras: «Dije que sí a las buenas y a las malas: a veces las malas soy yo» con eco del coro «(soy yo)», antítesis «te juré cuidarte de todo; no te cuidé de mí» (título al final del coro), quiasmo «Tú que me quieres en mis malas, enséñame a quererla en las suyas», anticlímax de la toalla, cierre «Voltéate… (soy yo)» con otro sentido.
 - Frase-título: «Las malas soy yo».
 
 ## Todavía No

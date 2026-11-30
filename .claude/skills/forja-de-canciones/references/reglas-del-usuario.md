@@ -91,6 +91,12 @@ aquí, gana la regla de aquí.
   falsetto on the hook»).
 - Sin nombres de artistas, canciones ni álbumes (Suno los bloquea): tradúcelos a
   descriptores.
+- **El Style tiene que emocionar, no solo describir.** Aunque la referencia sea tranquila,
+  dale un arco: versos íntimos que crecen, un coro que duele («aching falsetto»), algo que
+  se despliega a mitad (un solo que vuela, batería que entra poco a poco) y un clímax al
+  final (cuerdas que crecen, armonías apiladas) antes de cerrar suave. Usa dos o tres
+  palabras de emoción con intención («aching», «cinematic», «heartbroken yet hopeful»). Un
+  Style que solo dice «suave y tranquilo» le suena aburrido.
 - Mantén el género de la referencia. Para el disco, añade el pegamento (sección 4) sin
   borrar el sonido firma de la referencia; si no queda claro que la canción es para el
   disco, avísalo en una línea y ofrece quitarlo.
@@ -154,6 +160,9 @@ sostenido; ánimo de confesión de madrugada; «Spanish-language vocals».
   triples).
 - Un Style con el género equivocado (meter reggae donde la referencia era alt-pop).
 - Explicaciones largas: prefiere el entregable y notas cortas.
+- «Las Malas Soy Yo»: le gustó toda la idea, pero no el verso «Te casaste con un hombre,
+  / no con el de la boda». Se cambió por «te juré cuidarte de todo; / no te cuidé de mí».
+  Del Style dijo «está aburrido»: pidió un prompt «más emocional, más profundo».
 
 ## 6. Cómo entregar
 
