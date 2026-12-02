@@ -15,12 +15,12 @@ defender su música, o para recordar qué hace que una canción con IA se sosten
 
 | Caso | Cómo se hizo | Qué destacó | Logro y polémica |
 |---|---|---|---|
-| **Xania Monet** (Telisha Jones; R&B y gospel) | Ella escribe las letras desde poemas propios (casi todo vivencias), las pega en Suno con pocos descriptores («soulful vocals», «slow tempo», «light guitar»), revisa versiones y elige. La voz es de Suno | Letras confesionales de duelo y fe | Contrato de hasta 3 M US$ (2025); primera artista IA en una lista de radio de Billboard; «Let Go, Let God» llegó al n.º 3 de Hot Gospel Songs. Críticas de que «no hacía el trabajo» |
+| **Xania Monet** (Telisha Jones; R&B y gospel) | Ella escribe las letras desde poemas propios (casi todo vivencias), las pega en Suno con indicaciones cortas (por ejemplo, «slow tempo R&B»), revisa versiones y elige. La voz es de Suno | Letras confesionales de duelo y fe | Contrato de hasta 3 M US$ (2025); primera artista IA en una lista de radio de Billboard; «Let Go, Let God» llegó al n.º 3 de Hot Gospel Songs. Críticas de que «no hacía el trabajo» |
 | **Solomon Ray** (Christopher Townsend; soul y gospel) | Parte de un gancho y unas líneas, estructura con ChatGPT y regenera en Suno cada sección; hizo un EP navideño en ~24 horas | — | N.º 1 en álbumes cristianos de iTunes. Forrest Frank: «como mínimo, la IA no tiene al Espíritu Santo»; críticas a los agudos de la voz |
-| **Breaking Rust** (country, 2025) | Creador y herramienta sin confirmar | — | N.º 1 en ventas digitales country con ~2 500 descargas; acusado de copiar el estilo vocal y la imagen de otros artistas |
-| **The Velvet Sundown** (rock, 2025) | Primero negaron la IA y luego admitieron Suno | — | Más de un millón de oyentes mensuales; escándalo por cambiar de versión; Deezer lo etiquetó como IA |
+| **Breaking Rust** (country, 2025) | Herramienta sin confirmar; la autoría figura a nombre de Aubierre Rivaldo Taylor | — | N.º 1 en ventas digitales country con ~2 500 descargas; acusado de copiar el estilo vocal y la imagen de otros artistas |
+| **The Velvet Sundown** (rock, 2025) | Primero negaron la IA; luego su biografía admitió que era un proyecto hecho con IA, sin nombrar la herramienta (lo de Suno lo dijo un supuesto portavoz que resultó ser un impostor) | — | Más de un millón de oyentes mensuales; escándalo por cambiar de versión; Deezer lo etiquetó como IA |
 | **IngaRose, «Celebrate Me»** (2026) | Suno con letras «escritas por humanos», según su TikTok | ~300 000 videos en TikTok | N.º 1 de iTunes; críticas fuertes de artistas |
-| **«Bonito, bonito»** (Thiago Navarro, personaje IA de un compositor venezolano; 2026) | Letra y composición humanas; herramienta no revelada | Un fragmento cotidiano y pegadizo | Viral en TikTok; Río Roma y Mike Bahía la regrabaron; Spotify dejó de recomendarla |
+| **«Bonito, bonito»** (Thiago Navarro, personaje IA del compositor cubano Anier Cruz Revilla; 2026) | Letra y composición humanas; herramienta no revelada | Un fragmento cotidiano y pegadizo | Viral en TikTok; Río Roma y Mike Bahía la regrabaron; Spotify dejó de recomendarla |
 | **«Ahora soy mi prioridad»** (Nyla Stone; 2026) | Letra acreditada a una persona; herramienta no revelada | Mensaje de amor propio que conectó con madres latinas | +800 000 oyentes mensuales |
 | **imoliver** (Oliver McCann) | Escribe sus letras y usa Suno para darles vida | — | Primer «AI music designer» firmado por un sello (2025) |
 
@@ -67,7 +67,8 @@ de forma verificable.
    generado no tiene derechos de autor en EE. UU.
 10. **No te fíes de las métricas aisladas.** Un n.º 1 salió con 2 500 descargas. Construye
     comunidad en tu iglesia y en tus conciertos.
-11. **Lee la letra pequeña.** Algunos programas de Suno piden exclusividad y no criticarlo. No
+11. **Lee la letra pequeña.** El programa Spark de Suno (2026) exige no criticar a Suno,
+    promocionarlo y renunciar a demandarlo. No
     subas en masa: te expones a los filtros antispam.
 12. **El ministerio va antes que el algoritmo.** Presenta la IA como un estudio; la oración y
     el testimonio siguen siendo tuyos, y conviene que un pastor revise la teología de las

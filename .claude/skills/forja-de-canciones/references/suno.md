@@ -25,12 +25,16 @@ pantalla, manda lo que él ve.
   es menos predecible) y **v6-mini** (rápida y gratis). Para este trabajo: **v6**.
 - Novedades oficiales de V6:
   - **Variety**: reescribe tu Style. Suno dice que la bajes a 0 (Off) para conservar el
-    control total de tus descriptores. Puede aparecer como «Variedad», en «Más opciones».
+    control total de tus descriptores. En la app en español puede verse traducida como
+    «Variedad» (sin confirmar).
   - **Max Mode**: más esfuerzo de precisión. Suno lo recomienda para canciones de más de
-    2 minutos y para voces consistentes. Según la comunidad cuesta el doble de créditos.
+    2 minutos, para voces consistentes y para covers fieles. Cuesta más créditos; Suno no
+    publica cuántos.
   - Edición de una sección con lenguaje natural, y mezclas (mashups).
-  - **Voices** reemplazó a Personas; las Style Personas están dentro del menú Voices.
-  - *Comunidad*: el modo Custom ahora se llama «Advanced».
+  - **Voices** (llegó con v5.5, el 26-03-2026; no es novedad de V6) reemplazó a Personas;
+    las Style Personas están dentro del menú Voices.
+  - *Comunidad*: el modo Custom ahora se llama «Advanced» (la ayuda oficial aún dice
+    «Custom»).
 - **Límites** (medidos por usuarios en V6): Style 1 000 caracteres, letra 5 000, Exclude
   1 000. Cuentan las etiquetas, los espacios y los saltos de línea. Lo que se pasa del
   límite puede cortarse sin aviso.
@@ -140,12 +144,12 @@ Las definiciones son oficiales; los números son puntos de partida de la comunid
 - Con una Voice puesta, **no pongas en el Style el género ni el timbre** («male», «warm»,
   «raspy»): la voz los pone. Sí van palabras de entrega: «hushed», «close-mic», «belted
   chorus», «soft falsetto», «almost spoken verses», «short runs».
-- Oficial: la muestra de voz va de 15 segundos a 4 minutos (Suno usa los mejores 2), a
-  capela, en un cuarto sin eco, y «en el estilo o el idioma en que quieres hacer música».
+- Oficial: la muestra de voz va de 15 segundos a 4 minutos (tú eliges los 2 minutos que
+  más suenan a ti), a capela, en un cuarto sin eco, y «en el estilo o el idioma en que quieres hacer música».
   Lo ideal es grabarla cantando en español, en el género y en su registro cómodo.
 - Requiere Pro o Premier (limitado en Free) y es privada.
-- La FAQ de Voices todavía dice que funciona en v5.5, pero los usuarios reportan que
-  funciona en V6.
+- La FAQ de Voices todavía dice que funciona en v5.5. Una prueba independiente usó la
+  misma voz en V6, pero Suno no lo ha confirmado: compruébalo en la app.
 
 ## 7. Flujo para llegar a una toma buena
 

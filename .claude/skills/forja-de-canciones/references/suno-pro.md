@@ -31,7 +31,7 @@ consejo de modelos anteriores; **[NV]** = no verificado. Complementa `suno.md` y
 
 - **Curar sin obsesionarse.** Los relatos hablan de 10–30 generaciones por canción [NV]. Un
   usuario que gastó unos 20 000 créditos admite que perdió muchos retocando canciones que ya
-  funcionaban.
+  funcionaban [V5: marzo de 2025].
 - **Diagnosticar antes de regenerar:**
   - si la composición está mal, regenera;
   - si falla una sección, repárala en su sitio;
@@ -69,9 +69,10 @@ consejo de modelos anteriores; **[NV]** = no verificado. Complementa `suno.md` y
 
 ## 4. La voz propia y el español
 
-- **Grabar la muestra** (oficial): en un sitio silencioso con muebles blandos, o en el carro;
-  nunca en un baño con eco. Calienta y graba al menos un minuto a capela, limpio. Elige
-  géneros donde tu voz sea natural.
+- **Grabar la muestra** (blog de Suno, junio de 2026): en un sitio silencioso, como un
+  cuarto con alfombra, el carro o un lugar tranquilo al aire libre. Graba al menos un
+  minuto, mejor a capela, y elige géneros donde tu voz sea natural. Calentar antes y evitar
+  un baño con eco son consejos generales de grabación, no de Suno.
 - **Muestra seca y amplia:** sin reverb, sin compresión y sin música, con tramos suaves y
   potentes. Una muestra estrecha da una salida estrecha. Grábala cantando en español y en el
   estilo que vas a usar (inferencia).
