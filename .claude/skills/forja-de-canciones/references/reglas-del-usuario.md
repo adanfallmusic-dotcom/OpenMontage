@@ -97,6 +97,19 @@ aquí, gana la regla de aquí.
   falsetto on the hook»).
 - Sin nombres de artistas, canciones ni álbumes (Suno los bloquea): tradúcelos a
   descriptores.
+- **El prompt tiene que producir algo espectacular (02-12-2026).** De la versión afro de
+  «Punto y Aparte» dijo: «la letra muy bien», pero «muy básica… no genera nada disruptivo,
+  nada emocionante, es algo más bien interpretado». Lo suave e íntimo de principio a fin
+  sale básico en Suno. Cada Style y cada letra necesitan:
+  - un sonido firma en los primeros 5 segundos (vocal chop, metales, un instrumento
+    inesperado);
+  - dinámica fuerte con etiquetas de estructura: [Build], [Break: full stop], [Drop],
+    [Beat Switch], [Post-Chorus];
+  - un momento WOW hacia el 60–70 % (un cambio de beat, un drop, un silencio con
+    revelación), ligado al mensaje;
+  - una voz apasionada, con ad-libs y el gancho cantado con fuerza.
+  El pegamento suave del disco no puede aplanar la canción: si choca con el impacto, manda
+  el impacto.
 - **El Style tiene que emocionar, no solo describir.** Aunque la referencia sea tranquila,
   dale un arco: versos íntimos que crecen, un coro que duele («aching falsetto»), algo que
   se despliega a mitad (un solo que vuela, batería que entra poco a poco) y un clímax al

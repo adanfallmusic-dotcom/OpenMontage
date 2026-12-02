@@ -159,6 +159,11 @@ Sigue `references/suno.md` (Suno V6). En resumen:
 - El Style tiene que emocionar: aunque la referencia sea tranquila, dale un arco (versos
   íntimos que crecen, un despliegue a mitad, un clímax al final antes de cerrar suave) y
   dos o tres palabras de emoción. «Suave y tranquilo» a secas le suena aburrido al usuario.
+- El prompt tiene que producir algo espectacular, no una canción «interpretada»: un sonido
+  firma en los primeros 5 segundos, dinámica con etiquetas de estructura ([Build],
+  [Break: full stop], [Drop], [Beat Switch], [Post-Chorus]), un momento WOW hacia el 60–70 %
+  ligado al mensaje y una voz apasionada con ad-libs. Si Suno no hace el cambio, usa la
+  edición de sección de V6 con una orden en lenguaje natural.
 - Exclude de 3 a 6 elementos que no contradigan el Style.
 - Ajustes de partida: Rareza 35 % (45 % si la canción lleva una jugada disruptiva),
   Influencia del estilo 75 %, **Influencia del audio 90 % siempre** (el usuario quiere que

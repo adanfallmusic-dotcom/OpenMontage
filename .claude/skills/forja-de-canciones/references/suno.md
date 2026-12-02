@@ -126,6 +126,10 @@ Las definiciones son oficiales; los números son puntos de partida de la comunid
 - Si con su voz se oye brillo raro, voz inestable o el estilo de su muestra se mete en la
   canción, baja la Influencia del audio a 55–65 %. Si no suena a él, súbela.
 - Cambia un control a la vez.
+- Si Suno no hace un cambio de beat, un drop o un clímax que pediste, no regeneres todo:
+  usa la edición de sección de V6 con una orden en lenguaje natural sobre ese tramo (por
+  ejemplo, «make this section euphoric afro house at 122 BPM with four-on-the-floor kick,
+  tribal drums and crowd chant»).
 - Punto de partida recomendado para este usuario: **Rareza 35 %, Influencia del estilo
   75 %, Influencia del audio 90 % (él lo pidió así para que suene a su voz), Variety Off,
   Max Mode encendido.** Si a 90 % la voz sale metálica o inestable, prueba 85 %.
