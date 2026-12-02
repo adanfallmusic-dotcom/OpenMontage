@@ -163,6 +163,15 @@ _Canciones hechas en el chat_
 - Gancho y figuras: gradación «yo tacho, Tú escribes; yo cierro, Tú pasas la hoja; yo pongo punto final, Tú, punto y aparte», llamada y respuesta «(se acabó)» / «(renglón nuevo)», silencio antes de cada coro (el punto) y log drum que entra después (el aparte), doble sentido de «falta», cierre «Sigue…».
 - Frase-título: «Punto y aparte».
 
+## La Segunda Voz
+_Canciones hechas en el chat_
+
+- Punto de partida: vivencia de fe de orar por un amigo que dejó la fe, el que cantaba contigo en la iglesia; lamento con dirección (queja, petición, confianza).
+- Imágenes: el grupo de alabanza, la calcomanía del amigo en la guitarra, guardarle el sitio en el coro, «me dicen que ya no crees», dormir con la camiseta del campamento, cantar conmigo y luego solo mover los labios, el coro que suena a medias, las literas del campamento, orar más alto, «yo era el que dudaba».
+- Apertura: una situación presente que se sostiene («Sigo en el grupo de alabanza»).
+- Gancho y figuras: estribillo «hazme la segunda voz como en el campamento» (doble sentido: la armonía y la voz del amigo), gradación «primero cantabas conmigo, después movías los labios», anáfora «me dicen que…» y «cuando…», línea vulnerable «¿y si fui yo el que lo cansó?», reparto «ve por él, que yo no alcanzo; yo le guardo el sitio», en la producción la segunda voz entra solo en el coro final.
+- Frase-título: «La segunda voz».
+
 <!-- Recetas de ejemplo de la página Forja de Himnos -->
 ## Tres Días
 _Recetas de ejemplo de la página Forja de Himnos_
