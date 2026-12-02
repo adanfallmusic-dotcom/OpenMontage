@@ -31,6 +31,13 @@ letra plana.
    estructura y el sonido firma. Muchas páginas de letras están bloqueadas en algunos
    entornos: si no puedes ver la forma, básate en lo que sabes, dilo en una línea y no
    inventes datos. Nunca reproduzcas la letra original.
+5. **La verdad primero.** Una letra «más o menos» casi siempre es correcta pero genérica, y la
+   IA tiende justo a eso: los detalles verdaderos los pone el usuario. Cuando la canción tenga
+   que hacer la diferencia, o el usuario esté disponible, hazle tres preguntas cortas antes
+   de escribir: ¿qué te pasó de verdad con esto?, ¿dónde estabas y qué tenías en la mano?,
+   ¿qué frase se dijo o qué no te atreviste a decir? Si dice «dale», escribe igual, pero con
+   un detalle concreto y una línea que cueste en cada sección
+   (`references/letras-que-brillan.md`).
 
 ## El proceso
 
@@ -151,25 +158,29 @@ que se ilumina desde varios lados.
    - Ni trueques con Dios (prosperidad), ni adjetivos que necesiten nota al pie, ni «yo puedo»
      en el centro; si Dios habla en primera persona, que sea una paráfrasis fiel de la
      Escritura. Detalle en `references/fe-que-conecta.md`.
-3. Pasa el checklist del final.
+3. Pasa el protocolo de 8 pasadas y el checklist de 15 preguntas de
+   `references/letras-que-brillan.md`, y luego el checklist del final.
 4. Reescribe al menos los tres versos más flojos. Si un verso solo existe para rimar,
-   cámbialo.
+   cámbialo. Cada juego de palabras pasa la prueba «¿duele o sana?»; si no, fuera.
 
 ### 9. Style, Exclude y ajustes
 
 Sigue `references/suno.md` (Suno V6). En resumen:
-- El Style describe ESA grabación, no solo el género: en inglés, 450–650 caracteres, máximo
-  dos géneros y 2 a 4 instrumentos firma, sin nombres de artistas. Como el usuario canta con
-  su propia voz, no pongas el género ni el timbre de la voz, solo cómo se canta.
+- **Antes de escribir el Style, lee `references/balance.md`.**
+- El Style describe ESA grabación, no solo el género, en 1–3 frases y con 4–7 descriptores
+  precisos y compatibles (en inglés, sin pasar de ~650 caracteres): un género y un matiz,
+  tempo, entrega vocal, 2 o 3 instrumentos base, UN elemento firma y el espacio de la
+  mezcla. Sin nombres de artistas. Como el usuario canta con su propia voz, no pongas el
+  género ni el timbre de la voz, solo cómo se canta («close-miked», «holds», «pulls back»).
 - Lo que cambia por sección va en etiquetas cortas dentro de la letra.
 - El Style tiene que emocionar: aunque la referencia sea tranquila, dale un arco (versos
   íntimos que crecen, un despliegue a mitad, un clímax al final antes de cerrar suave) y
   dos o tres palabras de emoción. «Suave y tranquilo» a secas le suena aburrido al usuario.
-- El prompt tiene que producir algo espectacular, no una canción «interpretada»: un sonido
-  firma en los primeros 5 segundos, dinámica con etiquetas de estructura ([Build],
-  [Break: full stop], [Drop], [Beat Switch], [Post-Chorus]), un momento WOW hacia el 60–70 %
-  ligado al mensaje y una voz apasionada con ad-libs. Si Suno no hace el cambio, usa la
-  edición de sección de V6 con una orden en lenguaje natural.
+- Para que no suene «interpretada» ni básica: un sonido firma que se reconozca pronto,
+  contraste real entre secciones (verso pequeño, coro grande, puente que cambia de verdad),
+  un elemento guardado para el último coro y, solo si la letra lo pide, UN momento fuerte
+  ligado al mensaje. Si Suno no hace un cambio que pediste, usa la edición de sección de V6
+  con una orden en lenguaje natural.
 - **Balance antes que espectáculo.** Una sola idea de producción fuerte, coherente con el
   carácter de la letra, y lo demás sencillo. Apilar efectos (vocal chops, metales, redobles,
   multitud y cambio de beat a la vez) sobre una letra íntima fue peor para el usuario: la
@@ -241,7 +252,11 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
     repeticiones y clichés, no son para escribir con miedo. Entre la imagen segura y la
     fuerte, elige la fuerte. Una palabra común que salió en otra canción no es una
     repetición; lo que no se repite es la imagen central, el gancho o la idea.
-11. **Lo que confirman los estudios.** El título va en la primera o la última línea del
+11. **Verdad antes que ingenio.** La hondura sale de lo que está en juego y de lo no dicho,
+    no de las palabras difíciles ni de los juegos de palabras. El ingenio estorba si es el
+    centro, si necesita explicación o si hace brillar al autor en vez de hacer que el oyente
+    se sienta visto. Una imagen fuerte por sección y una línea vulnerable que asuste un poco.
+12. **Lo que confirman los estudios.** El título va en la primera o la última línea del
     coro, y el coro se canta igual al menos tres veces. La voz entra pronto. Usa palabras
     concretas, una nota por sílaba en el gancho y el pico emocional al final.
     (`references/evidencia.md`)
@@ -257,6 +272,8 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
 - [ ] Cada sección hace un trabajo distinto; el final gira.
 - [ ] 3 a 5 imágenes concretas y reconocibles; una vuelve con otro sentido.
 - [ ] Al menos tres recursos literarios usados con intención, sin explicarlos.
+- [ ] Hay algo en juego, un detalle de «¿cómo supo eso?» y una línea vulnerable; todo
+      ingenio sirve a la emoción.
 - [ ] La jugada: 1 rareza sonora ligada al mensaje, 1 giro atípico, las anclas conocidas
       y un momento citable de 15–30 segundos.
 - [ ] Nada de la lista de gastadas, rellenos, rimas fáciles ni versos que empiezan con «Y».
@@ -295,6 +312,10 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
 - `references/ganchos.md`: cómo construyen los coros pegajosos Max Martin, Fonsi, Bad
   Bunny o la adoración que llegó a todo el mundo: contraste verso-coro, pre-coro en tensión,
   post-coro y llamada y respuesta. Léelo en el paso del gancho.
+- `references/letras-que-brillan.md`: por qué una letra se queda en «más o menos» y cómo
+  salir de ahí: nueve problemas con su arreglo, métodos de borrador, qué vuelve inolvidable
+  una línea, el protocolo de revisión en 8 pasadas y el checklist de 15 preguntas. **Es la
+  guía principal de la letra.**
 - `references/balance.md`: cuánto meter en un arreglo para que suene espléndido sin
   saturar, y cómo decirlo en un Style corto. **Léelo siempre antes de escribir el Style.**
 - `references/suno-pro.md`: cómo trabajan los usuarios avanzados de Suno V6: flujos, voz
