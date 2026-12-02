@@ -52,9 +52,13 @@ letra plana.
 
 ### 2. El puente emocional
 
-Nombra la emoción central de la referencia y busca su equivalente en una experiencia de
-fe que todo el mundo reconozca: una vivencia, una enseñanza, una doctrina o un
-pensamiento cristiano, no una historia bíblica. Anota al menos cinco premisas posibles y
+Nombra la emoción central de la referencia y busca una **historia real** que la viva por
+dentro: un pasaje, un salmo, un personaje bíblico o una persona real de fe. Va escondida:
+sin nombres ni citas literales, pero con 3 o 4 detalles distintivos que quien la conoce
+reconoce al instante y que a los demás les llegan como una vivencia universal (regla del
+usuario del 02-12-2026; ver `reglas-del-usuario.md`). Ejemplo: el anhelo de «The Night We
+Met» por volver al principio es el de Job cuando dice «¡quién me volviese como en los meses
+pasados!». Anota al menos cinco premisas posibles y
 descarta las que ya salieron en la memoria, las que necesitan explicación y las que
 suenan a sermón. Muchas veces funciona **invertir** la premisa de la referencia: el amante
 que se va de «Cry» se volvió el esposo que se queda en «Las Malas Soy Yo».

@@ -39,7 +39,22 @@ aquí, gana la regla de aquí.
    gente culta, pero que cualquiera entienda a la primera escucha. Él lo dijo así:
    «profundos, intensos, con gran contenido literario… para personas cultas, pero al mismo
    tiempo que cualquiera pueda escucharlo».
-5. **De dónde sale la fe (regla vigente desde el 30-11-2026).** Experiencias de fe, enseñanzas,
+5. **De dónde sale la fe (regla vigente desde el 02-12-2026; reemplaza la del 30-11).**
+   «Busca un pasaje bíblico o una historia de alguien de fe, de la Biblia, o una persona
+   real. No tenemos que mencionarla ni hacer alusión directa, pero sí algo real… que tenga
+   cosas distintivas, que la gente pueda identificarlo, pero con profundidad.» Así que:
+   - La columna de la canción es una **historia real escondida**: un pasaje, un salmo, un
+     personaje bíblico o una persona real de fe.
+   - **Sin nombres ni citas literales**, y sin contar la historia como un cuento.
+   - **Con 3 o 4 detalles distintivos** que quien conoce la historia reconoce al instante (en
+     Job: el tiesto, los siete días sin hablar, los mensajeros, el remolino), y que a quien no
+     la conoce le llegan como una vivencia universal.
+   - Nada de historias ya usadas (revisa la memoria) ni de detalles tan oscuros que nadie los
+     reconozca (lo de Oseas, que no gustó).
+   - Ya tiene canciones de amigos que se alejan y de la iglesia («ya tengo canciones de ese
+     tipo»): no repitas esas temáticas.
+   Historial: la regla anterior (30-11-2026), que ya no vale tal cual (sigue valiendo no
+   nombrar personajes ni necesitar nota al pie), decía: Experiencias de fe, enseñanzas,
    doctrina o pensamientos cristianos, contados con imágenes y contrastes que todo el mundo
    reconoce. NO uses pasajes ni personajes bíblicos directos (ni Elías, ni David, ninguno),
    ni referencias que poca gente conoce (detalles oscuros de un profeta, versículos
