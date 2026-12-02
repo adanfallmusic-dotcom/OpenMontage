@@ -228,6 +228,16 @@ sostenido; ánimo de confesión de madrugada; «Spanish-language vocals».
 - «Las Malas Soy Yo»: le gustó toda la idea, pero no el verso «Te casaste con un hombre,
   / no con el de la boda». Se cambió por «te juré cuidarte de todo; / no te cuidé de mí».
   Del Style dijo «está aburrido»: pidió un prompt «más emocional, más profundo».
+- «Mucho Gusto» (la 1 de la lista de TikTok, sobre «The Night We Met»): «el estudio que
+  hiciste, no aprendiste nada en ese estudio». Salió correcta, pero sin lo aprendido:
+  - Dios solo escuchaba;
+  - el centro era un juego de palabras;
+  - no había ninguna imagen rara;
+  - el sonido era un calco de la referencia;
+  - los detalles eran inventados.
+
+  Desde entonces, `sentido-emocion-rareza.md` es obligatorio. Pidió canciones «con
+  sentido, emocionales y con cosas raras al mismo tiempo».
 - «Si Hay Luna, Hay Sol»: le gustó la canción, pero no entendió el inicio («se durmieron
   las neveras», «saqué la mecedora al fresco»). La escena era un apagón y nunca se decía.
   Lección: si una imagen necesita explicación, cámbiala; nombra la escena claro desde el

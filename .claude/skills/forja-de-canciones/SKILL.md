@@ -93,6 +93,10 @@ y elige uno que cumpla esto:
   línea del coro.
 - Tiene un giro: doble sentido, paradoja, antítesis o una frase conocida torcida
   («Dije que sí a las buenas y a las malas: / a veces las malas soy yo»).
+- Si la referencia es íntima (balada, indie triste), el gancho se dice como lo diría un
+  niño: un pedido, una pregunta o un posesivo. La rareza vive en una imagen o en el título.
+  Si el gancho tuerce una frase conocida, tiene que doler o sanar, no hacer sonreír: «las
+  malas soy yo» dolía; «mucho gusto» era ingenio y enfrió la canción.
 - Puede **girar**: significa algo un poco distinto en el último coro o en el outro.
 - No está en la memoria, no es un cliché y no repite una palabra tres veces.
 
@@ -108,6 +112,12 @@ la regla 1 + 1 + 3 de `references/disrupcion.md`:
   lo que no tenía nombre.
 - **3 anclas conocidas**: el título en el coro (y el coro completo tres veces), una forma
   reconocible y el groove y la tonalidad de la referencia.
+
+**La rareza de la letra** (`references/sentido-emocion-rareza.md`): elige UNO de los cinco
+ejes (escala, tiempo imposible, objeto mínimo, registro prestado o forma) y ponle una
+bisagra literal en la misma línea o en la siguiente. Tiene que notarse: si nadie puede
+señalar cuál es la jugada, la canción sale «correcta» y nada más, como pasó con «Mucho
+Gusto».
 
 Diseña también **el momento de 15–30 segundos** (`references/viral.md`): la línea citable,
 de ocho palabras como máximo, en presente y con una palabra inesperada, como primera o
@@ -129,6 +139,12 @@ de verdad. Quédate con 3 a 5, los que cualquiera reconoce al instante y nadie h
 una canción cristiana. Elige uno que pueda volver al final con otro sentido (la toalla en
 el piso que termina colgada).
 
+Para la imagen fuerte de cada sección usa las diez recetas de
+`references/sentido-emocion-rareza.md` (parecido de pecho, visión con la escena nombrada,
+símbolo que no se explica, cambio de oficio…). Pasa cada imagen por su prueba de cinco
+preguntas: ¿dónde estamos?, ¿cuál es la única rareza?, ¿se ve o se siente?, ¿la cadena es
+de calle?, ¿qué sentiste?
+
 ### 6. Plan de secciones
 
 Cada sección tiene un trabajo y ninguna repite el trabajo de otra:
@@ -141,6 +157,10 @@ Cada sección tiene un trabajo y ninguna repite el trabajo de otra:
 
 Es una canción, no un cuento: no hay trama que avance escena por escena, hay una idea
 que se ilumina desde varios lados.
+
+**Dos picos.** La lágrima va en el verso más íntimo o en el puente: menos textura, y manda
+la letra. El escalofrío va en el último coro: algo que no se había oído entra justo en la
+palabra clave. En el pico, alguien le habla a alguien.
 
 ### 7. Escribe sobre el molde
 
@@ -178,6 +198,16 @@ que se ilumina desde varios lados.
    - Ni trueques con Dios (prosperidad), ni adjetivos que necesiten nota al pie, ni «yo puedo»
      en el centro; si Dios habla en primera persona, que sea una paráfrasis fiel de la
      Escritura. Detalle en `references/fe-que-conecta.md`.
+   - **Dios hace algo.** Cuando aparece (pocas veces basta), es el sujeto de un verbo que
+     cambia la escena, y el lamento termina en confianza. Si solo escucha, la fe queda de
+     decorado («Mucho Gusto»).
+   - En canciones de amor perdido o de nostalgia, revisa las trampas de
+     `references/sentido-emocion-rareza.md`:
+     - Dios como máquina del tiempo;
+     - gracia barata: el perdón de Dios no salda la deuda con la otra persona;
+     - la oración como trueque;
+     - idolatrar a la persona amada;
+     - fantasmas, destino escrito y vidas pasadas.
 3. Pasa el protocolo de 8 pasadas y el checklist de 15 preguntas de
    `references/letras-que-brillan.md`, y luego el checklist del final.
 4. Reescribe al menos los tres versos más flojos. Si un verso solo existe para rimar,
@@ -205,6 +235,13 @@ Sigue `references/suno.md` (Suno V6). En resumen:
   carácter de la letra, y lo demás sencillo. Apilar efectos (vocal chops, metales, redobles,
   multitud y cambio de beat a la vez) sobre una letra íntima fue peor para el usuario: la
   producción sirve a la letra, no al revés.
+- **Baladas e indie triste** (`references/sentido-emocion-rareza.md`):
+  - pulso de 57 a 76 BPM;
+  - movimiento abajo (un arpegio o un punteo) y la voz quieta y cercana arriba;
+  - reverb larga solo donde la letra mira atrás;
+  - de 10 a 15 segundos sin letra después de un coro.
+
+  Dale un detalle sonoro propio: no calques la referencia.
 - Exclude de 3 a 6 elementos que no contradigan el Style.
 - Ajustes de partida: Rareza 35 % (45 % si la canción lleva una jugada disruptiva),
   Influencia del estilo 75 %, **Influencia del audio 90 % siempre** (el usuario quiere que
@@ -296,6 +333,11 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
       ingenio sirve a la emoción.
 - [ ] La jugada: 1 rareza sonora ligada al mensaje, 1 giro atípico, las anclas conocidas
       y un momento citable de 15–30 segundos.
+- [ ] Una sola rareza de letra, en un eje y con su bisagra, que se nota; cada imagen pasa
+      la prueba de cinco preguntas.
+- [ ] Dios hace algo (es sujeto de al menos un verbo que cambia la escena) y el lamento
+      termina en confianza.
+- [ ] Dos picos: la lágrima en lo más íntimo y el escalofrío en el último coro.
 - [ ] Nada de la lista de gastadas, rellenos, rimas fáciles ni versos que empiezan con «Y».
 - [ ] Nada que ya esté en la memoria; sin pasajes ni personajes bíblicos directos.
 - [ ] La fe está en la experiencia y en el puente, no en palabras de iglesia de relleno.
@@ -336,6 +378,15 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
   salir de ahí: nueve problemas con su arreglo, métodos de borrador, qué vuelve inolvidable
   una línea, el protocolo de revisión en 8 pasadas y el checklist de 15 preguntas. **Es la
   guía principal de la letra.**
+- `references/sentido-emocion-rareza.md`: cómo juntar sentido, emoción y rareza. Trae:
+  - una rareza con bisagra y los cinco ejes;
+  - diez recetas en español y la prueba de cinco preguntas;
+  - la fe dentro de una historia humana, en 10 pasos;
+  - las trampas doctrinales de las canciones de nostalgia;
+  - la ciencia de los escalofríos y de sentirse conmovido;
+  - fichas de las canciones de la lista de TikTok.
+
+  **Léelo en los pasos 2 a 5 y en la revisión.**
 - `references/balance.md`: cuánto meter en un arreglo para que suene espléndido sin
   saturar, y cómo decirlo en un Style corto. **Léelo siempre antes de escribir el Style.**
 - `references/suno-pro.md`: cómo trabajan los usuarios avanzados de Suno V6: flujos, voz
