@@ -107,8 +107,21 @@ que se ilumina desde varios lados.
    y corrige lo que marque: largos de verso desparejos con el molde, palabras gastadas,
    versos que empiezan con «Y», ganchos triples, rellenos y palabras ya usadas. Si no
    puedes ejecutarlo, cuenta a mano los versos del coro y revisa la lista de gastadas.
-2. Pasa el checklist del final.
-3. Reescribe al menos los tres versos más flojos. Si un verso solo existe para rimar,
+2. **Revisa la doctrina** (el usuario lo pidió: «ten cuidado con los problemas
+   doctrinales»). Lee cada verso como lo leería un pastor:
+   - Lo que se afirma de Dios tiene que ser verdad: lo sabe todo, está en todas partes, no
+     cambia, es bueno y soberano. En el lamento se vale decir lo que uno siente («te siento
+     lejos», «no te entiendo»), pero no afirmar como hecho algo falso de Dios («ni Dios lo
+     entiende», «te fuiste», «te olvidaste de mí»).
+   - El nombre de Dios no va en modismos ni en exclamaciones de relleno («ni Dios», «Dios
+     mío»).
+   - La gracia va primero: el perdón no se gana, Dios no es un amuleto ni una promesa de
+     éxito, y el sufrimiento no siempre es culpa del que sufre.
+   - El perdón borra la culpa: no le pidas a Dios que guarde o no borre el pecado. Lo que
+     queda es el testimonio de lo que Él hizo.
+   - Si un verso admite dos lecturas y una es un error doctrinal, cámbialo.
+3. Pasa el checklist del final.
+4. Reescribe al menos los tres versos más flojos. Si un verso solo existe para rimar,
    cámbialo.
 
 ### 8. Style, Exclude y ajustes
@@ -202,6 +215,8 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
 - [ ] Nada de la lista de gastadas, rellenos, rimas fáciles ni versos que empiezan con «Y».
 - [ ] Nada que ya esté en la memoria; sin pasajes ni personajes bíblicos directos.
 - [ ] La fe está en la experiencia y en el puente, no en palabras de iglesia de relleno.
+- [ ] Sin errores doctrinales ni dobles lecturas peligrosas; el nombre de Dios no va en
+      modismos.
 - [ ] Style de 450–650 caracteres que describe ESA grabación, sin nombres propios ni
       timbre de voz; etiquetas cortas.
 - [ ] Letra completa, coros enteros, etiquetas en inglés, termina en [End].

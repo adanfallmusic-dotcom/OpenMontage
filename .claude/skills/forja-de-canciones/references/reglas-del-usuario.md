@@ -77,7 +77,13 @@ aquí, gana la regla de aquí.
     que salió en otra canción no es una repetición: lo que no se repite es la imagen
     central, el gancho o la idea. Una palabra de la lista de gastadas se vale si se usa en
     sentido concreto y sorprende («ya pago la luz y el agua»).
-11. **Cómo se dirige a Dios.** En sus canciones le habla a Dios de tú y lo llama Padre, Señor o
+11. **Cuidado con la doctrina (02-12-2026).** «Ten cuidado con los problemas doctrinales.»
+    En «Punto y Aparte» hubo que cambiar dos versos:
+    - «no la entiende ni Dios»: Dios lo sabe todo, y su nombre no va en un modismo.
+    - «Padre, no arranques la hoja»: podía oírse como pedirle a Dios que no borre el
+      pecado.
+    Revisa cada canción como la revisaría un pastor (ver el paso 7 de SKILL.md).
+12. **Cómo se dirige a Dios.** En sus canciones le habla a Dios de tú y lo llama Padre, Señor o
     Maestro. «Tú» con mayúscula cuando es Dios. Si pide crossover, Dios va sin nombrarlo y
     sin palabras de iglesia, para que alguien sin fe oiga una canción de amor o esperanza.
 
