@@ -245,4 +245,9 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
   brasileño, salsa, dembow, amapiano…), ganchos rítmicos en la voz y una tabla para pedir
   cada groove en Suno. Léelo cuando la referencia sea bailable o el usuario pida algo
   pegajoso.
+- `references/ganchos.md`: cómo construyen los coros pegajosos Max Martin, Fonsi, Bad
+  Bunny o la adoración que llegó a todo el mundo: contraste verso-coro, pre-coro en tensión,
+  post-coro y llamada y respuesta. Léelo en el paso del gancho.
+- `references/viral.md`: qué hace citable una línea, cómo se hace viral una canción en video
+  corto y casos en español. Léelo para diseñar el momento de 15–30 segundos.
 - `scripts/revisar_letra.py`: revisión mecánica de sílabas, rimas, gastadas y repeticiones.
