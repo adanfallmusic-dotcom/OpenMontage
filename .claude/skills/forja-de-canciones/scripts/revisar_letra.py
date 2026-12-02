@@ -263,6 +263,8 @@ def revisar(texto, ruta_memoria=None):
             avisos["rellenos"].append("«" + f + "»")
 
     for v in versos:
+        if "..." in v["texto"] or "…" in v["texto"] or re.search(r"\s[—–-]\s|[—–]", v["texto"]):
+            avisos["pausas_con_simbolos"].append(f"línea {v['n']}: {v['texto']}")
         if re.match(r"^[«\"¿¡(]*y\b", v["texto"].lower()):
             avisos["empiezan_con_y"].append(f"línea {v['n']}: {v['texto']}")
         palabras = [limpiar_palabra(w) for w in v["texto"].split()]
@@ -310,6 +312,7 @@ def imprimir(versos, avisos):
         "empiezan_con_y": "Versos que empiezan con «Y»",
         "triple_en_un_verso": "Palabra repetida 3+ veces en un verso",
         "triple_seguido": "Gancho triple",
+        "pausas_con_simbolos": "Puntos suspensivos o guiones en versos cantados (en V6 aceleran la voz: usa comas y saltos de línea)",
         "rimas_faciles": "Rimas fáciles",
         "ya_en_memoria": "Palabras que ya salieron en canciones anteriores (revisa si es la misma imagen)",
     }

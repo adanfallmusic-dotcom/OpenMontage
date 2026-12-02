@@ -123,6 +123,9 @@ que se ilumina desde varios lados.
   para cerrar frases y para las notas largas.
 - Las respuestas de los coros van entre (paréntesis) y deben decir algo: eco que cambia el
   sentido, respuesta o pregunta.
+- Versos de 6–9 sílabas y coro más corto, con vocal abierta al final: la letra densa es la
+  causa principal de que Suno V6 «lea» en vez de cantar. Las pausas se marcan con comas y
+  saltos de línea, nunca con puntos suspensivos ni guiones (aceleran la voz).
 - Lenguaje de conversación con un giro culto. Sin palabras gastadas.
 
 ### 8. Revisa y reescribe
@@ -289,6 +292,13 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
 - `references/ganchos.md`: cómo construyen los coros pegajosos Max Martin, Fonsi, Bad
   Bunny o la adoración que llegó a todo el mundo: contraste verso-coro, pre-coro en tensión,
   post-coro y llamada y respuesta. Léelo en el paso del gancho.
+- `references/balance.md`: cuánto meter en un arreglo para que suene espléndido sin
+  saturar, y cómo decirlo en un Style corto. **Léelo siempre antes de escribir el Style.**
+- `references/suno-pro.md`: cómo trabajan los usuarios avanzados de Suno V6: flujos, voz
+  propia, letra que se canta y no se lee, por qué suena a demo y la receta en 10 pasos.
+  Léelo cuando una canción salga básica o con sonido de demo.
+- `references/casos-ia.md`: canciones hechas con IA que destacaron, las reglas de las
+  plataformas y del ámbito cristiano, y lecciones para lanzar con transparencia.
 - `references/disrupcion.md`: cómo ser disruptivo sin perder al público: principios
   (diferenciación óptima, MAYA), casos reales, 18 jugadas con cómo pedirlas en Suno y la
   regla 1 + 1 + 3. Léelo en el paso de la jugada.

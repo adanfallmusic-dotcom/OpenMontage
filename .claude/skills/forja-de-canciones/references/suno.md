@@ -92,7 +92,8 @@ sección (quién entra, cuándo baja) va en las etiquetas de la letra, cortas.
     partida, ajustado al molde de la referencia.
   - Coro más corto que el verso y con el gancho repetido palabra por palabra.
   - De 4 a 8 líneas por verso, de 4 a 6 por coro y de 2 a 4 en el puente.
-  - La puntuación marca pausas. Escribe los números con letras y evita palabras con guion.
+  - Las pausas se marcan con comas y saltos de línea, no con puntos suspensivos ni guiones
+    (en V6 los símbolos aceleran la voz). Escribe los números con letras.
   - Si la voz sale apurada o recitada, pon menos sílabas por línea y más líneas.
 - **Español**: un idioma por sección y sin anglicismos innecesarios. Si una palabra sale mal
   pronunciada (rr, ñ, h muda, b/v, j), reescribe solo esa palabra de forma fonética,
