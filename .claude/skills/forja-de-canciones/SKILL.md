@@ -148,6 +148,9 @@ que se ilumina desde varios lados.
    - El perdón borra la culpa: no le pidas a Dios que guarde o no borre el pecado. Lo que
      queda es el testimonio de lo que Él hizo.
    - Si un verso admite dos lecturas y una es un error doctrinal, cámbialo.
+   - Ni trueques con Dios (prosperidad), ni adjetivos que necesiten nota al pie, ni «yo puedo»
+     en el centro; si Dios habla en primera persona, que sea una paráfrasis fiel de la
+     Escritura. Detalle en `references/fe-que-conecta.md`.
 3. Pasa el checklist del final.
 4. Reescribe al menos los tres versos más flojos. Si un verso solo existe para rimar,
    cámbialo.
@@ -297,6 +300,8 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
 - `references/suno-pro.md`: cómo trabajan los usuarios avanzados de Suno V6: flujos, voz
   propia, letra que se canta y no se lee, por qué suena a demo y la receta en 10 pasos.
   Léelo cuando una canción salga básica o con sonido de demo.
+- `references/fe-que-conecta.md`: qué hace que una canción de fe conecte hoy: proceso,
+  jerga contra doctrina, testimonio, lamento, crossover, trampas doctrinales y checklist.
 - `references/casos-ia.md`: canciones hechas con IA que destacaron, las reglas de las
   plataformas y del ámbito cristiano, y lecciones para lanzar con transparencia.
 - `references/disrupcion.md`: cómo ser disruptivo sin perder al público: principios
