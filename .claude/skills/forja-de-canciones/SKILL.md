@@ -241,4 +241,8 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
   de grandes letristas en español y oficio de la canción de fe.
 - `references/suno.md`: cómo escribir el Style, las etiquetas, el Exclude y los ajustes
   para la versión actual de Suno.
+- `references/ritmo.md`: la ciencia del groove, ritmos en tendencia (afro house, funk
+  brasileño, salsa, dembow, amapiano…), ganchos rítmicos en la voz y una tabla para pedir
+  cada groove en Suno. Léelo cuando la referencia sea bailable o el usuario pida algo
+  pegajoso.
 - `scripts/revisar_letra.py`: revisión mecánica de sílabas, rimas, gastadas y repeticiones.
