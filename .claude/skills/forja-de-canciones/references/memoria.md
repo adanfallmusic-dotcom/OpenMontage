@@ -154,6 +154,15 @@ _Canciones hechas en el chat_
 - Gancho y figuras: aforismo «Si hay luna, hay sol» con eco del coro «(aunque no lo veas)», doble sentido de «apagado», confesión «no se fue el sol, Padre: fui yo el que giró», «la noche es lo que tardo en girar hacia Ti», antítesis «Tú no te mueves / yo no dejo de girar», anadiplosis final «si hay sol, hay mañana».
 - Frase-título: «Si hay luna, hay sol».
 
+## Punto y Aparte
+_Canciones hechas en el chat_
+
+- Punto de partida: el dicho conocido «Dios escribe derecho en renglones torcidos» y la vivencia de rendirse por fallar siempre en lo mismo; la gracia como segunda oportunidad.
+- Imágenes: renglones torcidos, la tinta corrida, letra de médico («no la entiende ni Dios»), hacer mil planas de la misma falta, la hoja con un hueco de tanto arreglarla, «Tú la lees de corrido», la mano guiada como en primer grado, no arrancar la hoja, el que viene con su letra torcida.
+- Apertura: el dicho partido («Renglones torcidos…», que se completa en el verso 3 con «escribes derecho»).
+- Gancho y figuras: «Yo puse punto final; Tú, punto y aparte» (antítesis y elipsis) con eco del coro «(sigue)», giro del modismo «no la entiende ni Dios» hacia «Tú la lees de corrido», doble sentido de «falta» (error de ortografía y pecado), cierre «Sigue…».
+- Frase-título: «Punto y aparte».
+
 <!-- Recetas de ejemplo de la página Forja de Himnos -->
 ## Tres Días
 _Recetas de ejemplo de la página Forja de Himnos_
