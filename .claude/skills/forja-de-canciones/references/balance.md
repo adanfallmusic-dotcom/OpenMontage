@@ -31,7 +31,8 @@ todo sale de resúmenes de búsqueda. Léelo SIEMPRE antes de escribir el Style.
 - **Rick Rubin:** con menos elementos se oye más la personalidad de los que quedan. En *The
   Creative Act* pide editar hasta lo imprescindible, no hasta lo suficiente. Con Johnny Cash
   dejó solo voz y guitarra, y cada pausa ganó peso.
-- **Quincy Jones:** «deja espacio para que Dios entre en la habitación».
+- **Quincy Jones:** «deja siempre un poco de espacio para que Dios entre en la habitación».
+  Lo decía del proceso (no tensarse ni querer controlarlo todo); aquí lo aplicamos al arreglo.
 - **Finneas:** deja que la canción viva mucho tiempo solo con voz y un instrumento antes de
   producirla; si es grande, tocada sola «casi siempre» conmueve más.
 - **Jack Antonoff:** una pandereta en semicorcheas puede sonar más grande y eufórica «que una
@@ -80,7 +81,8 @@ Norsworthy lo resume así: «menos es (casi siempre) más», contra la «sopa so
 ## 5. Cómo decirlo en Suno V6
 
 - **Variety en 0:** según la ayuda oficial de V6, así Suno respeta tus descriptores tal como
-  los escribiste. V6 sigue mejor las instrucciones detalladas y permite editar una sección
+  los escribiste. Suno dice que V6 sigue mejor las instrucciones detalladas (la recepción lo
+  discute) y permite editar una sección
   sin regenerar el resto (sirve para añadir algo solo al final).
 - **El Style, en inglés y en este orden:**
   1. Un género y un matiz.
@@ -164,8 +166,9 @@ cualquier palabra de timbre.
 - «Un elemento nuevo por sección» de Max Martin es una simplificación popular, no una regla
   suya.
 - Las cifras de descriptores en Suno vienen de guías de terceros y no coinciden entre sí.
-- Suno no publica una lista oficial de etiquetas para V6, y la ayuda oficial de V6 solo
-  menciona Variety, no Rareza ni Influencia del estilo (que el usuario sí ve en su pantalla).
+- Suno no publica una lista oficial de etiquetas para V6. La FAQ de V6 explica Variety y Max
+  Mode; Rareza e Influencia del estilo tienen su propio artículo oficial («Creative Sliders»).
+- La cita de Quincy Jones hablaba del proceso creativo, no del arreglo.
 
 ## 9. Fuentes
 

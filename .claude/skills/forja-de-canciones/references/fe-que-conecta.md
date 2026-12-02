@@ -48,7 +48,7 @@ la revisión doctrinal y cuando la canción sea de adoración.
 
 - «Goodness of God» empezó como una nota de voz grabada en plena adopción; «You Say», de una
   temporada de enfermedad. Lo personal y concreto es el punto de partida.
-- **Las tres capas** (Brooke Ligertwood): una verdad sobre Dios, lo que eso significa para mí
+- **Las tres capas** (pauta nuestra): una verdad sobre Dios, lo que eso significa para mí
   y una confesión que todos pueden cantar.
 - Marcos Witt: una canción cuesta más que un texto largo, porque hay que condensar conceptos
   en frases cortas, y eso exige poesía.
@@ -57,8 +57,8 @@ la revisión doctrinal y cuando la canción sea de adoración.
 
 ## 4. Lamento con dirección
 
-- Solo 5 de las 100 canciones más usadas de CCLI son lamentos, aunque los Salmos contienen
-  «toda emoción del alma». Parte del auge reciente se atribuye a letras más honestas con el
+- Según Soong-Chan Rah (*Prophetic Lament*, 2015), solo 5 de las 100 canciones más usadas de
+  CCLI eran entonces lamentos, aunque los Salmos contienen «toda emoción del alma». Parte del auge reciente se atribuye a letras más honestas con el
   sufrimiento que el viejo «todo saldrá bien».
 - **El lamento bíblico avanza:** queja, petición y confianza. Ejemplo: «No entiendo tu
   silencio, pero sigo hablándote».
@@ -89,14 +89,16 @@ la revisión doctrinal y cuando la canción sea de adoración.
 
 ## 7. Por qué despegaron en 2024–2026
 
-- A mitad de 2025, los artistas cristianos crecieron un 8,9 % frente al 4 % del conjunto de la
-  industria, y los oyentes jóvenes pasaron del 39 % al 45 % (2021–2025).
-- Por primera vez en 11 años, dos canciones cristianas coincidieron en el top 40 del Hot 100
-  («Your Way's Better» y «Hard Fought Hallelujah»).
+- A mitad de 2025, las escuchas de artistas cristianos crecieron un 8,9 %, más del doble que
+  el 4 % del conjunto de la industria (Luminate).
+- En 2025, por primera vez desde 2014 (sin contar villancicos ni el gospel de Kanye West), dos
+  canciones cristianas coincidieron en el Hot 100: «Hard Fought Hallelujah» (Brandon Lake con
+  Jelly Roll), que entonces llegó al n.º 40, y «Your Way's Better» (Forrest Frank), que no
+  pasó del 61.
 - Causas citadas: público joven que escucha en streaming, mezcla de géneros, letras honestas
   y descubrimiento en redes.
-- En 2026, en lo alto de la lista cristiana hubo títulos que son el credo dicho en palabras
-  llanas (gratitud, resurrección, nostalgia del cielo).
+- En junio de 2026, el n.º 1 de la lista cristiana de Billboard fue «God I'm Just Grateful»
+  (Elevation Worship y Chandler Moore): gratitud dicha en palabras llanas.
 
 ## 8. Checklist de la letra de fe
 

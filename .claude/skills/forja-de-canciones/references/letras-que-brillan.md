@@ -38,18 +38,18 @@ imágenes inventadas.
 | **Nada en juego** (sin costo ni pregunta no hay tensión) | «Te alabaré por siempre» | «Te canto con la carta del banco sin abrir» |
 | **Un «Tú» borroso** (debe aparecer pronto y con detalle) | «Tú eres fiel» | «Tú, que guardaste mi plato caliente los once años que no vine a cenar» |
 | **Sin giro** (cada verso le da otro color al título) | El coro dice lo mismo siempre | Título «Todavía»: «todavía duele» → «todavía estás» → «todavía canto» |
-| **Demasiadas ideas** («una canción trata de una sola cosa», Smokey Robinson) | Cruz, creación, testimonio y segunda venida | Cuatro canciones distintas |
+| **Demasiadas ideas** («una canción tiene que ser una sola idea»: lo que Berry Gordy le enseñó a Smokey Robinson) | Cruz, creación, testimonio y segunda venida | Cuatro canciones distintas |
 | **Prosodia torcida** (hipérbaton para forzar la rima) | «De tu amor yo nunca me olvidaré» | «No se me olvida cómo me esperaste» |
 
 ## 3. Métodos de borrador
 
 - **Escritura de objeto** (Pattison): 10 minutos sobre un objeto real con siete sentidos, sin
   rimar. Es el banco de detalles.
-- **Lista de títulos:** se calcula que la gran mayoría de las letras de Nashville nacen de un
-  título. Escribe *hacia* el título: ¿qué idea lo prepara mejor la primera vez?
-- **Melodía o groove primero, con letra de relleno:** McCartney tuvo casi un año la melodía de
-  «Yesterday» con una letra de relleno cuya métrica guió la final. En el equipo de Max Martin
-  manda la melodía y las líneas repiten sílabas.
+- **Lista de títulos:** en Nashville es habitual empezar por el título. Escribe *hacia* el título: ¿qué idea lo prepara mejor la primera vez?
+- **Melodía o groove primero, con letra de relleno:** McCartney tuvo más de un año la melodía
+  de «Yesterday» con la letra de relleno «Scrambled eggs», cuya métrica guió la definitiva,
+  escrita en mayo de 1965. En el equipo de Max Martin manda la melodía y las líneas repiten
+  sílabas.
 - **El segundo verso primero:** si te atascas, baja el verso 1 a la posición 2 y escribe un
   verso 1 nuevo con un caso concreto. El verso 1 se limita a un solo momento.
 - **Restricción formal:** Drexler escribió una canción entera en décimas por un reto. Una
@@ -69,7 +69,8 @@ imágenes inventadas.
   Adrián Romero le hace a Dios preguntas existenciales. Ejemplo: «Y si no sanas a mi madre,
   ¿te seguiré cantando igual?».
 - **Metáfora sorprendente pero simple, de un solo mundo:** Juan Luis Guerra partió de una sola
-  imagen, que lloviera café. Ejemplo: «Tu misericordia: la llave bajo la maceta». No mezcles
+  imagen, que lloviera café, tomada de la poesía del campo que le mostró un folklorista en
+  Santiago de los Caballeros. Ejemplo: «Tu misericordia: la llave bajo la maceta». No mezcles
   metáforas.
 - **Fraseo de conversación:** lee la letra en voz alta sin melodía y pregúntate si alguien lo
   diría así.
