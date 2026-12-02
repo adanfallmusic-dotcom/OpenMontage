@@ -69,7 +69,32 @@ y elige uno que cumpla esto:
 - Puede **girar**: significa algo un poco distinto en el último coro o en el outro.
 - No está en la memoria, no es un cliché y no repite una palabra tres veces.
 
-### 4. Banco de imágenes
+### 4. La jugada: lo pegajoso y lo disruptivo
+
+Las canciones que triunfan son raras en una sola cosa y conocidas en todo lo demás. Aplica
+la regla 1 + 1 + 3 de `references/disrupcion.md`:
+- **1 rareza sonora** ligada al mensaje y explicable en una frase: un instrumento
+  inesperado, una raíz folclórica, un stop antes del título, un cambio de beat hacia el
+  60–70 % de la canción, una parte hablada… Se nota en los primeros 5 segundos o rompe
+  después de dos coros.
+- **1 giro de letra atípico**: un cliché al revés, un dicho torcido, una palabra que nombra
+  lo que no tenía nombre.
+- **3 anclas conocidas**: el título en el coro (y el coro completo tres veces), una forma
+  reconocible y el groove y la tonalidad de la referencia.
+
+Diseña también **el momento de 15–30 segundos** (`references/viral.md`): la línea citable,
+de ocho palabras como máximo, en presente y con una palabra inesperada, como primera o
+última línea del coro, con un silencio antes de la revelación. Pruébala como pie de foto de
+tres escenas distintas y comprueba que no se pueda usar en broma. Para el coro, el pre-coro
+y el segundo gancho, mira `references/ganchos.md`; si la referencia es bailable, el groove
+sale de `references/ritmo.md`.
+
+Si la referencia es íntima (una balada, dream pop), la rareza puede ser pequeña: un
+silencio, un detalle de producción o un giro de letra. No fuerces una rareza que traicione
+la referencia. Si la canción es para cantar en la iglesia, la melodía del coro nunca es la
+parte rara.
+
+### 5. Banco de imágenes
 
 Antes de escribir versos, escribe sin filtro 10 a 15 detalles concretos de esa situación,
 usando los cinco sentidos y el movimiento: objetos, gestos, lugares y frases que se dicen
@@ -77,7 +102,7 @@ de verdad. Quédate con 3 a 5, los que cualquiera reconoce al instante y nadie h
 una canción cristiana. Elige uno que pueda volver al final con otro sentido (la toalla en
 el piso que termina colgada).
 
-### 5. Plan de secciones
+### 6. Plan de secciones
 
 Cada sección tiene un trabajo y ninguna repite el trabajo de otra:
 - **Verso 1**: la situación y la tensión, mostradas con imágenes.
@@ -90,7 +115,7 @@ Cada sección tiene un trabajo y ninguna repite el trabajo de otra:
 Es una canción, no un cuento: no hay trama que avance escena por escena, hay una idea
 que se ilumina desde varios lados.
 
-### 6. Escribe sobre el molde
+### 7. Escribe sobre el molde
 
 - Mismo número de versos por sección que la referencia y un largo parecido. Cuenta sílabas
   métricas (`references/espanol-y-fe.md`) y busca acentos que caigan en los tiempos fuertes.
@@ -100,7 +125,7 @@ que se ilumina desde varios lados.
   sentido, respuesta o pregunta.
 - Lenguaje de conversación con un giro culto. Sin palabras gastadas.
 
-### 7. Revisa y reescribe
+### 8. Revisa y reescribe
 
 1. Si puedes ejecutar Python, corre
    `python3 scripts/revisar_letra.py letra.txt --memoria references/memoria.md`
@@ -124,7 +149,7 @@ que se ilumina desde varios lados.
 4. Reescribe al menos los tres versos más flojos. Si un verso solo existe para rimar,
    cámbialo.
 
-### 8. Style, Exclude y ajustes
+### 9. Style, Exclude y ajustes
 
 Sigue `references/suno.md` (Suno V6). En resumen:
 - El Style describe ESA grabación, no solo el género: en inglés, 450–650 caracteres, máximo
@@ -140,7 +165,7 @@ Sigue `references/suno.md` (Suno V6). En resumen:
 - Si la canción es para el disco, añade el pegamento de `reglas-del-usuario.md` sin borrar
   el sonido firma.
 
-### 9. Entrega y memoria
+### 10. Entrega y memoria
 
 Usa el formato de abajo. Después guarda la huella: con `ArtifactData`, crea el documento
 `chat-<titulo-en-minusculas-con-guiones>` en la colección `memoria` con los campos `tipo`
@@ -159,6 +184,7 @@ Una línea: de qué experiencia de fe sale.
 **Ajustes:** Rareza X % · Influencia del estilo X % · Influencia del audio X % (con tu voz) · Variety Off · Max Mode en la toma final.
 **Cómo sigue la forma de la referencia** → 2 a 4 viñetas
 **Recursos de los versos clave** → 3 a 5 viñetas cortas
+**La jugada** → una línea: qué rareza sonora, qué giro de letra y cuál es el momento de 15–30 s
 Fuentes (si buscaste datos) → una línea con enlaces
 ```
 
@@ -212,6 +238,8 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
 - [ ] Cada sección hace un trabajo distinto; el final gira.
 - [ ] 3 a 5 imágenes concretas y reconocibles; una vuelve con otro sentido.
 - [ ] Al menos tres recursos literarios usados con intención, sin explicarlos.
+- [ ] La jugada: 1 rareza sonora ligada al mensaje, 1 giro atípico, las anclas conocidas
+      y un momento citable de 15–30 segundos.
 - [ ] Nada de la lista de gastadas, rellenos, rimas fáciles ni versos que empiezan con «Y».
 - [ ] Nada que ya esté en la memoria; sin pasajes ni personajes bíblicos directos.
 - [ ] La fe está en la experiencia y en el puente, no en palabras de iglesia de relleno.
@@ -248,6 +276,9 @@ El detalle y las fuentes están en `references/oficio.md`, `references/evidencia
 - `references/ganchos.md`: cómo construyen los coros pegajosos Max Martin, Fonsi, Bad
   Bunny o la adoración que llegó a todo el mundo: contraste verso-coro, pre-coro en tensión,
   post-coro y llamada y respuesta. Léelo en el paso del gancho.
+- `references/disrupcion.md`: cómo ser disruptivo sin perder al público: principios
+  (diferenciación óptima, MAYA), casos reales, 18 jugadas con cómo pedirlas en Suno y la
+  regla 1 + 1 + 3. Léelo en el paso de la jugada.
 - `references/viral.md`: qué hace citable una línea, cómo se hace viral una canción en video
   corto y casos en español. Léelo para diseñar el momento de 15–30 segundos.
 - `scripts/revisar_letra.py`: revisión mecánica de sílabas, rimas, gastadas y repeticiones.

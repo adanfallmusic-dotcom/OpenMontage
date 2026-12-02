@@ -82,7 +82,7 @@ aquí, gana la regla de aquí.
     - «no la entiende ni Dios»: Dios lo sabe todo, y su nombre no va en un modismo.
     - «Padre, no arranques la hoja»: podía oírse como pedirle a Dios que no borre el
       pecado.
-    Revisa cada canción como la revisaría un pastor (ver el paso 7 de SKILL.md).
+    Revisa cada canción como la revisaría un pastor (ver el paso 8 de SKILL.md).
 12. **Cómo se dirige a Dios.** En sus canciones le habla a Dios de tú y lo llama Padre, Señor o
     Maestro. «Tú» con mayúscula cuando es Dios. Si pide crossover, Dios va sin nombrarlo y
     sin palabras de iglesia, para que alguien sin fe oiga una canción de amor o esperanza.
