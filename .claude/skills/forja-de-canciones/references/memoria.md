@@ -1,4 +1,4 @@
-# Memoria de canciones (foto del 30-11-2026)
+# Memoria de canciones (foto del 02-12-2026)
 
 Esta es una copia de la colección `memoria` de la página Forja de Himnos
 (https://claude.ai/artifact/36CRgjxgkgFd3zvsE6E7LL). La fuente viva es esa base de datos:
@@ -163,14 +163,14 @@ _Canciones hechas en el chat_
 - Gancho y figuras: gradación «yo tacho, Tú escribes; yo cierro, Tú pasas la hoja; yo pongo punto final, Tú, punto y aparte», llamada y respuesta «(se acabó)» / «(renglón nuevo)», silencio antes de cada coro (el punto) y log drum que entra después (el aparte), doble sentido de «falta», cierre «Sigue…».
 - Frase-título: «Punto y aparte».
 
-## Donde Me Encontraste
+## Mucho Gusto
 _Canciones hechas en el chat_
 
-- Punto de partida: la misma temática de «The Night We Met» con sus mismos recursos literarios, llevada a la fe: el que se fue alejando de Dios y quiere volver al lugar donde Dios lo encontró; gracia que busca primero.
-- Imágenes: no ser el primero que se va con la deuda que Tú pagaste, buscar el camino que dejé, «aquel muchacho» al que le diría que no suelte la mano, darle todo, después la mitad, después las sobras y ahora nada, la parada bajo la lluvia, no tener a quién llamar, Dios que sigue en la parada con el paraguas abierto.
-- Apertura: confesión que se pone entre muchos («No soy el primero que se va»).
-- Gancho y figuras: estribillo «encuéntrame donde me encontraste», gradación descendente de lo que le daba a Dios (todo, la mitad, las sobras, nada), anáfora «le diría a aquel muchacho» y «cuando…», «No sé volver solo, me persigue lo que fuimos», «cuando ni te buscaba y me hallaste», cierre «espérame donde me encontraste»; lluvia suave en la intro y el final.
-- Frase-título: «Donde me encontraste».
+- Punto de partida: la misma temática de «The Night We Met» con sus mismos recursos literarios: un hombre que perdió por orgullo a la mujer que amaba; la fe entra en cómo lo vive (le confiesa su culpa a Dios, por fin la asume ante ella y ora por la alegría de ella).
+- Imágenes: tragarse el perdón en vez del orgullo, pasar por su calle sin motivo, «mi amor», después su nombre, después «oye» y ahora ni eso, no dejarla esperando, pedirle el nombre dos veces por culpa de la música, su nombre que se le sale al orar.
+- Apertura: confesión que se pone entre muchos («No soy el primero que se traga el perdón en vez del orgullo»).
+- Gancho y figuras: «devuélveme al mucho gusto» (la frase de cortesía al conocerse), gradación descendente de cómo ella lo llamaba, anáfora «le diría al que fui» y «cuando…», ironía «que ni le pregunte el nombre» frente a «te pedí el nombre dos veces», giro final «el gusto fue mío, la culpa también» y «devuélvele el mucho gusto» (la oración pasa de él a ella), un tiempo de silencio antes de la última línea.
+- Frase-título: «Mucho gusto».
 
 <!-- Recetas de ejemplo de la página Forja de Himnos -->
 ## Tres Días

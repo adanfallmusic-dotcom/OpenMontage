@@ -52,15 +52,21 @@ letra plana.
 
 ### 2. El puente emocional
 
-Nombra la emoción central de la referencia y busca una **historia real** que la viva por
-dentro: un pasaje, un salmo, un personaje bíblico o una persona real de fe. Va escondida:
-sin nombres ni citas literales, pero con 3 o 4 detalles distintivos que quien la conoce
-reconoce al instante y que a los demás les llegan como una vivencia universal (regla del
-usuario del 02-12-2026; ver `reglas-del-usuario.md`). Ejemplo: el anhelo de «The Night We
-Met» por volver al principio es el de Job cuando dice «¡quién me volviese como en los meses
-pasados!». Anota al menos cinco premisas posibles y
-descarta las que ya salieron en la memoria, las que necesitan explicación y las que
-suenan a sermón. Muchas veces funciona **invertir** la premisa de la referencia: el amante
+**Por defecto, la misma historia de la referencia con la fe dentro** (reglas del usuario del
+02-12-2026): la misma situación, la misma emoción y el mismo «tú». Si la referencia le
+canta a una persona amada, la canción también; la fe entra en cómo se vive (la culpa que se
+le confiesa a Dios, la oración por la otra persona, lo que se le entrega a Dios), sin
+convertir a Dios en el amado. Usa los mismos recursos literarios de la referencia (cómo
+abre, sus anáforas, su gradación, la imagen que persigue) con palabras propias. Ejemplo: en
+«Mucho Gusto» («The Night We Met»), el hombre que perdió a la mujer que amaba le confiesa su
+culpa a Dios y termina orando por la alegría de ella.
+
+Una **historia real escondida** (un pasaje, un salmo, un personaje bíblico o una persona
+real de fe) es la excepción, para cuando el usuario la pida o la referencia lo pida a
+gritos: sin nombres ni citas literales, con uno o dos ecos que quien la conoce reconoce y
+que a los demás les llegan como una vivencia universal. Anota al menos cinco premisas
+posibles y descarta las que ya salieron en la memoria, las que necesitan explicación y las
+que suenan a sermón. A veces funciona **invertir** la premisa de la referencia: el amante
 que se va de «Cry» se volvió el esposo que se queda en «Las Malas Soy Yo».
 
 **La historia es semilla, no guion.** Aporta UNA emoción y como mucho uno o dos ecos

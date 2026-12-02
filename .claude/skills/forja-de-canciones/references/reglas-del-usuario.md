@@ -39,30 +39,33 @@ aquí, gana la regla de aquí.
    gente culta, pero que cualquiera entienda a la primera escucha. Él lo dijo así:
    «profundos, intensos, con gran contenido literario… para personas cultas, pero al mismo
    tiempo que cualquiera pueda escucharlo».
-5. **De dónde sale la fe (regla vigente desde el 02-12-2026; reemplaza la del 30-11).**
-   «Busca un pasaje bíblico o una historia de alguien de fe, de la Biblia, o una persona
-   real. No tenemos que mencionarla ni hacer alusión directa, pero sí algo real… que tenga
-   cosas distintivas, que la gente pueda identificarlo, pero con profundidad.» Así que:
-   - La columna de la canción es una **historia real escondida**: un pasaje, un salmo, un
-     personaje bíblico o una persona real de fe.
-   - **Sin nombres ni citas literales**, y sin contar la historia como un cuento.
-   - **Con 3 o 4 detalles distintivos** que quien conoce la historia reconoce al instante (en
-     Job: el tiesto, los siete días sin hablar, los mensajeros, el remolino), y que a quien no
-     la conoce le llegan como una vivencia universal.
-   - Nada de historias ya usadas (revisa la memoria) ni de detalles tan oscuros que nadie los
-     reconozca (lo de Oseas, que no gustó).
-   - Ya tiene canciones de amigos que se alejan y de la iglesia («ya tengo canciones de ese
-     tipo»): no repitas esas temáticas.
-   - **Lo más simple que funciona (02-12-2026):** «coge la misma temática de la canción que
-     vamos a replicar… igual, pero con un mensaje cristiano, y siempre revisando la
-     doctrina. Emocional, sentimental». Cuando dude, este es el camino por defecto: la misma
-     emoción y la misma situación de la referencia, con Dios dentro, sin traducir su letra.
+5. **De dónde sale la fe (02-12-2026; manda lo último que pidió).**
+   - **Por defecto, la misma temática de la referencia:** «coge la misma temática de la
+     canción que vamos a replicar… igual, pero con un mensaje cristiano, y siempre revisando
+     la doctrina. Emocional, sentimental». La misma emoción y la misma situación de la
+     referencia, con Dios dentro, sin traducir su letra.
    - **Los mismos recursos literarios de la referencia (02-12-2026):** «haz la canción
      usando los mismos métodos literarios que se usaron en la de referencia… olvida los
      pasajes. Reaplica la canción de ejemplo e intenta doctrinalmente poner cosas de la fe».
      Identifica cada recurso de la original (cómo abre, la anáfora, la gradación del coro,
      la metáfora que persigue, el recuerdo encadenado) y úsalo con palabras propias y con la
      fe dentro, sin traducir sus versos.
+   - **El mismo «tú» de la referencia (02-12-2026).** En la 1 de la lista de TikTok («The
+     Night We Met») convertí a la amada en Dios («Donde Me Encontraste») y no era lo que
+     quería: eligió «una persona amada». Si la referencia le canta a una persona, la canción
+     también. La fe entra en cómo se vive: la culpa que se le confiesa a Dios, la oración por
+     la otra persona y lo que se le entrega a Dios («Mucho Gusto»).
+   - **Una historia real escondida, solo como excepción.** Ese mismo día, antes, había
+     pedido: «Busca un pasaje bíblico o una historia de alguien de fe, de la Biblia, o una
+     persona real. No tenemos que mencionarla ni hacer alusión directa, pero sí algo real…
+     que tenga cosas distintivas, que la gente pueda identificarlo, pero con profundidad».
+     Las reglas de arriba la dejaron como excepción, para cuando él la pida. Si se usa: sin
+     nombres ni citas literales y sin contarla como un cuento; uno o dos detalles distintivos
+     que quien la conoce reconoce al instante (en Job, el tiesto o el remolino) y que a quien
+     no la conoce le llegan como una vivencia universal; nada de historias ya usadas ni de
+     detalles tan oscuros que nadie los reconozca (lo de Oseas, que no gustó).
+   - Ya tiene canciones de amigos que se alejan y de la iglesia («ya tengo canciones de ese
+     tipo»): no repitas esas temáticas.
    - **La historia es semilla, no guion (02-12-2026).** «Los Cumpleaños» (Job) fue un
      fracaso: «Simplemente que sea un pasaje de la Biblia no significa que sea algo
      cantable». Metí un catálogo de detalles de Job (tiesto, mensajeros, remolino, puertas al
