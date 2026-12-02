@@ -53,6 +53,10 @@ aquí, gana la regla de aquí.
      reconozca (lo de Oseas, que no gustó).
    - Ya tiene canciones de amigos que se alejan y de la iglesia («ya tengo canciones de ese
      tipo»): no repitas esas temáticas.
+   - **Lo más simple que funciona (02-12-2026):** «coge la misma temática de la canción que
+     vamos a replicar… igual, pero con un mensaje cristiano, y siempre revisando la
+     doctrina. Emocional, sentimental». Cuando dude, este es el camino por defecto: la misma
+     emoción y la misma situación de la referencia, con Dios dentro, sin traducir su letra.
    - **La historia es semilla, no guion (02-12-2026).** «Los Cumpleaños» (Job) fue un
      fracaso: «Simplemente que sea un pasaje de la Biblia no significa que sea algo
      cantable». Metí un catálogo de detalles de Job (tiesto, mensajeros, remolino, puertas al

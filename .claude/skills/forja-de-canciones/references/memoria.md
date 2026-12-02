@@ -163,6 +163,15 @@ _Canciones hechas en el chat_
 - Gancho y figuras: gradación «yo tacho, Tú escribes; yo cierro, Tú pasas la hoja; yo pongo punto final, Tú, punto y aparte», llamada y respuesta «(se acabó)» / «(renglón nuevo)», silencio antes de cada coro (el punto) y log drum que entra después (el aparte), doble sentido de «falta», cierre «Sigue…».
 - Frase-título: «Punto y aparte».
 
+## Donde Me Encontraste
+_Canciones hechas en el chat_
+
+- Punto de partida: la misma temática de «The Night We Met» llevada a la fe: el que se fue alejando de Dios poco a poco y quiere volver al lugar donde Dios lo encontró; gracia que busca primero.
+- Imágenes: no encontrar el camino de vuelta, la oración que se hizo corta, alejarse de a poquito, «aquel muchacho» al que le diría que no suelte la mano, hablarle cada mañana, luego solo en los apuros, ahora ni en los apuros, la parada bajo la lluvia, no tener a quién llamar, Dios que sigue en la parada con el paraguas abierto.
+- Apertura: una confesión de estar perdido («No encuentro el camino de vuelta»).
+- Gancho y figuras: estribillo «encuéntrame donde me encontraste» (políptoton con «no encuentro»), gradación de la oración (cada mañana, en los apuros, ni en los apuros), «No sé volver solo, me persigue lo que fuimos», «cuando ni te buscaba y me hallaste», cierre que gira a «espérame donde me encontraste»; en la producción, lluvia suave en la intro y el final.
+- Frase-título: «Donde me encontraste».
+
 <!-- Recetas de ejemplo de la página Forja de Himnos -->
 ## Tres Días
 _Recetas de ejemplo de la página Forja de Himnos_
