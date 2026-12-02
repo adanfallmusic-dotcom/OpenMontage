@@ -166,10 +166,10 @@ _Canciones hechas en el chat_
 ## Donde Me Encontraste
 _Canciones hechas en el chat_
 
-- Punto de partida: la misma temática de «The Night We Met» llevada a la fe: el que se fue alejando de Dios poco a poco y quiere volver al lugar donde Dios lo encontró; gracia que busca primero.
-- Imágenes: no encontrar el camino de vuelta, la oración que se hizo corta, alejarse de a poquito, «aquel muchacho» al que le diría que no suelte la mano, hablarle cada mañana, luego solo en los apuros, ahora ni en los apuros, la parada bajo la lluvia, no tener a quién llamar, Dios que sigue en la parada con el paraguas abierto.
-- Apertura: una confesión de estar perdido («No encuentro el camino de vuelta»).
-- Gancho y figuras: estribillo «encuéntrame donde me encontraste» (políptoton con «no encuentro»), gradación de la oración (cada mañana, en los apuros, ni en los apuros), «No sé volver solo, me persigue lo que fuimos», «cuando ni te buscaba y me hallaste», cierre que gira a «espérame donde me encontraste»; en la producción, lluvia suave en la intro y el final.
+- Punto de partida: la misma temática de «The Night We Met» con sus mismos recursos literarios, llevada a la fe: el que se fue alejando de Dios y quiere volver al lugar donde Dios lo encontró; gracia que busca primero.
+- Imágenes: no ser el primero que se va con la deuda que Tú pagaste, buscar el camino que dejé, «aquel muchacho» al que le diría que no suelte la mano, darle todo, después la mitad, después las sobras y ahora nada, la parada bajo la lluvia, no tener a quién llamar, Dios que sigue en la parada con el paraguas abierto.
+- Apertura: confesión que se pone entre muchos («No soy el primero que se va»).
+- Gancho y figuras: estribillo «encuéntrame donde me encontraste», gradación descendente de lo que le daba a Dios (todo, la mitad, las sobras, nada), anáfora «le diría a aquel muchacho» y «cuando…», «No sé volver solo, me persigue lo que fuimos», «cuando ni te buscaba y me hallaste», cierre «espérame donde me encontraste»; lluvia suave en la intro y el final.
 - Frase-título: «Donde me encontraste».
 
 <!-- Recetas de ejemplo de la página Forja de Himnos -->

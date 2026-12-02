@@ -57,6 +57,12 @@ aquí, gana la regla de aquí.
      vamos a replicar… igual, pero con un mensaje cristiano, y siempre revisando la
      doctrina. Emocional, sentimental». Cuando dude, este es el camino por defecto: la misma
      emoción y la misma situación de la referencia, con Dios dentro, sin traducir su letra.
+   - **Los mismos recursos literarios de la referencia (02-12-2026):** «haz la canción
+     usando los mismos métodos literarios que se usaron en la de referencia… olvida los
+     pasajes. Reaplica la canción de ejemplo e intenta doctrinalmente poner cosas de la fe».
+     Identifica cada recurso de la original (cómo abre, la anáfora, la gradación del coro,
+     la metáfora que persigue, el recuerdo encadenado) y úsalo con palabras propias y con la
+     fe dentro, sin traducir sus versos.
    - **La historia es semilla, no guion (02-12-2026).** «Los Cumpleaños» (Job) fue un
      fracaso: «Simplemente que sea un pasaje de la Biblia no significa que sea algo
      cantable». Metí un catálogo de detalles de Job (tiesto, mensajeros, remolino, puertas al
