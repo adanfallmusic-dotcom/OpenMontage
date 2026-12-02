@@ -160,7 +160,7 @@ _Canciones hechas en el chat_
 - Punto de partida: el dicho conocido «Dios escribe derecho en renglones torcidos» y la vivencia de querer rendirse por fallar siempre en lo mismo; la gracia como segunda oportunidad. Versión final en Afro-R&B con toque de amapiano.
 - Imágenes: renglones torcidos, la tinta corrida, letra de médico («nadie la entendió»), mil planas de la misma falta, la hoja con un hueco de tanto arreglarla, cerrar el cuaderno con la tapa en la mano, «Tú la lees de corrido», la mano guiada como en primer grado, un «muy bien» en el margen que no me gané, guardar la hoja con su hueco y Tu letra.
 - Apertura: el dicho partido («Renglones torcidos…», que se completa con «escribes derecho»).
-- Gancho y figuras: gradación «yo tacho, Tú escribes; yo cierro, Tú pasas la hoja; yo pongo punto final, Tú, punto y aparte», llamada y respuesta «(se acabó)» / «(renglón nuevo)», silencio antes de cada coro (el punto) y log drum que entra después (el aparte), post-coro «Renglón nuevo (renglón nuevo)» con metales, momento WOW «Punto…» en silencio y «¡Y aparte!» con cambio de beat a afro house, doble sentido de «falta», cierre «Sigue…».
+- Gancho y figuras: gradación «yo tacho, Tú escribes; yo cierro, Tú pasas la hoja; yo pongo punto final, Tú, punto y aparte», llamada y respuesta «(se acabó)» / «(renglón nuevo)», silencio antes de cada coro (el punto) y log drum que entra después (el aparte), doble sentido de «falta», cierre «Sigue…».
 - Frase-título: «Punto y aparte».
 
 <!-- Recetas de ejemplo de la página Forja de Himnos -->

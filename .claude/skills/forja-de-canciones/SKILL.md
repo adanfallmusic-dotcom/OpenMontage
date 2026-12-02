@@ -164,6 +164,10 @@ Sigue `references/suno.md` (Suno V6). En resumen:
   [Break: full stop], [Drop], [Beat Switch], [Post-Chorus]), un momento WOW hacia el 60–70 %
   ligado al mensaje y una voz apasionada con ad-libs. Si Suno no hace el cambio, usa la
   edición de sección de V6 con una orden en lenguaje natural.
+- **Balance antes que espectáculo.** Una sola idea de producción fuerte, coherente con el
+  carácter de la letra, y lo demás sencillo. Apilar efectos (vocal chops, metales, redobles,
+  multitud y cambio de beat a la vez) sobre una letra íntima fue peor para el usuario: la
+  producción sirve a la letra, no al revés.
 - Exclude de 3 a 6 elementos que no contradigan el Style.
 - Ajustes de partida: Rareza 35 % (45 % si la canción lleva una jugada disruptiva),
   Influencia del estilo 75 %, **Influencia del audio 90 % siempre** (el usuario quiere que

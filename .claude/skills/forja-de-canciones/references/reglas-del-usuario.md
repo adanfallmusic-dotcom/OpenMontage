@@ -110,6 +110,12 @@ aquí, gana la regla de aquí.
   - una voz apasionada, con ad-libs y el gancho cantado con fuerza.
   El pegamento suave del disco no puede aplanar la canción: si choca con el impacto, manda
   el impacto.
+- **Pero con balance (02-12-2026).** La versión «espectacular» de «Punto y Aparte» (vocal
+  chops, metales, talking drum, redobles, coro de multitud y cambio de beat, todo junto)
+  fue PEOR: «fue llenarse de muchas cosas con una letra que no lo lleva… no hubo el
+  balance». La producción sirve a la letra. Respeta la regla 1 + 1 + 3: UNA idea de
+  producción fuerte, coherente con el carácter de la letra, y el resto sencillo. Nunca
+  apiles efectos para «hacerlo espectacular».
 - **El Style tiene que emocionar, no solo describir.** Aunque la referencia sea tranquila,
   dale un arco: versos íntimos que crecen, un coro que duele («aching falsetto»), algo que
   se despliega a mitad (un solo que vuela, batería que entra poco a poco) y un clímax al
