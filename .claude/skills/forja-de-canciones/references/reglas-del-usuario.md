@@ -53,6 +53,12 @@ aquí, gana la regla de aquí.
      reconozca (lo de Oseas, que no gustó).
    - Ya tiene canciones de amigos que se alejan y de la iglesia («ya tengo canciones de ese
      tipo»): no repitas esas temáticas.
+   - **La historia es semilla, no guion (02-12-2026).** «Los Cumpleaños» (Job) fue un
+     fracaso: «Simplemente que sea un pasaje de la Biblia no significa que sea algo
+     cantable». Metí un catálogo de detalles de Job (tiesto, mensajeros, remolino, puertas al
+     mar) y salió un resumen del libro, no una canción. La historia aporta UNA emoción y como
+     mucho uno o dos ecos reconocibles; la canción se canta en presente, con imágenes que el
+     oyente reconoce como suyas, y tiene que poder cantarse sin saber nada de la Biblia.
    Historial: la regla anterior (30-11-2026), que ya no vale tal cual (sigue valiendo no
    nombrar personajes ni necesitar nota al pie), decía: Experiencias de fe, enseñanzas,
    doctrina o pensamientos cristianos, contados con imágenes y contrastes que todo el mundo

@@ -63,6 +63,16 @@ descarta las que ya salieron en la memoria, las que necesitan explicación y las
 suenan a sermón. Muchas veces funciona **invertir** la premisa de la referencia: el amante
 que se va de «Cry» se volvió el esposo que se queda en «Las Malas Soy Yo».
 
+**La historia es semilla, no guion.** Aporta UNA emoción y como mucho uno o dos ecos
+reconocibles; la canción se canta en presente, con imágenes que el oyente reconoce como
+suyas, y tiene que poder cantarse sin saber nada de la historia. Un catálogo de detalles
+bíblicos es un resumen del libro, no una canción (así fracasó «Los Cumpleaños»).
+
+**Propón antes de escribir.** Cuando empiece una canción importante, o después de un
+rechazo, dale al usuario 2 o 3 ideas de una línea cada una (la historia escondida, la
+emoción en presente y el gancho) y deja que elija. Cuesta un mensaje y ahorra una canción
+entera.
+
 Hay una fuente muy fértil: los dichos, rituales y frases que todo el mundo conoce, torcidos
 hacia la fe. Por ejemplo, los votos «en las buenas y en las malas», el «cuando seas grande
 me lo vas a agradecer» de los padres, o pedir la bendición antes de salir. El oyente los

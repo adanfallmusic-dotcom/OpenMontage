@@ -163,15 +163,6 @@ _Canciones hechas en el chat_
 - Gancho y figuras: gradación «yo tacho, Tú escribes; yo cierro, Tú pasas la hoja; yo pongo punto final, Tú, punto y aparte», llamada y respuesta «(se acabó)» / «(renglón nuevo)», silencio antes de cada coro (el punto) y log drum que entra después (el aparte), doble sentido de «falta», cierre «Sigue…».
 - Frase-título: «Punto y aparte».
 
-## Los Cumpleaños
-_Canciones hechas en el chat_
-
-- Punto de partida: Job escondido (Job 1, 2, 29, 38 y 42, sin nombrarlo): el anhelo de volver a los días en que Dios lo guardaba y sus hijos lo rodeaban; Dios no da razones, se deja ver.
-- Imágenes: rascarse la piel con un tiesto, raparse la cabeza, los amigos siete días sin hablar, volver a esa mañana y nombrar a los hijos uno por uno, los mensajeros («el ganado», «la casa», el último sin palabras), los que se ponían de pie a su paso, la lámpara de Dios encima, diez alrededor, el remolino, quién le puso puertas al mar, la mano en la boca.
-- Apertura: un gesto de dolor físico («Me rasco la piel con un tiesto»).
-- Gancho y figuras: estribillo «¡quién me diera los cumpleaños!» (la palabra inesperada por los banquetes de los hijos), gradación de los mensajeros, «Tú diste y Tú quitaste; yo no sé qué bendecir» que gira en el último coro a «aun así te bendigo», cierre «Te conocía de oídas; ahora te veo»; en la producción, el puente sube como un remolino de guitarras y cae a voz sola.
-- Frase-título: «Los cumpleaños».
-
 <!-- Recetas de ejemplo de la página Forja de Himnos -->
 ## Tres Días
 _Recetas de ejemplo de la página Forja de Himnos_
