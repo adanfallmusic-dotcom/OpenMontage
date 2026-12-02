@@ -160,8 +160,12 @@ Sigue `references/suno.md` (Suno V6). En resumen:
   íntimos que crecen, un despliegue a mitad, un clímax al final antes de cerrar suave) y
   dos o tres palabras de emoción. «Suave y tranquilo» a secas le suena aburrido al usuario.
 - Exclude de 3 a 6 elementos que no contradigan el Style.
-- Ajustes de partida: Rareza 35 %, Influencia del estilo 75 %, Influencia del audio 75 %,
-  Variety (Variedad) en Off y Max Mode para la toma final.
+- Ajustes de partida: Rareza 35 % (45 % si la canción lleva una jugada disruptiva),
+  Influencia del estilo 75 %, **Influencia del audio 90 % siempre** (el usuario quiere que
+  suene lo más parecido posible a su voz), Variety (Variedad) en Off y Max Mode encendido.
+- Para que suene a su voz: en el Style, nada de timbre ni género de la voz, y efectos ligeros
+  («natural close-mic lead vocal with light effects»). Si la voz sale metálica o inestable,
+  baja la Influencia del audio a 85 %, nunca menos sin avisarle.
 - Si la canción es para el disco, añade el pegamento de `reglas-del-usuario.md` sin borrar
   el sonido firma.
 

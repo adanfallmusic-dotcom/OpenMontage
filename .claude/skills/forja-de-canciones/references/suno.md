@@ -127,7 +127,8 @@ Las definiciones son oficiales; los números son puntos de partida de la comunid
   canción, baja la Influencia del audio a 55–65 %. Si no suena a él, súbela.
 - Cambia un control a la vez.
 - Punto de partida recomendado para este usuario: **Rareza 35 %, Influencia del estilo
-  75 %, Influencia del audio 75 %, Variety Off, Max Mode en la toma final.**
+  75 %, Influencia del audio 90 % (él lo pidió así para que suene a su voz), Variety Off,
+  Max Mode encendido.** Si a 90 % la voz sale metálica o inestable, prueba 85 %.
 
 ## 6. Con su propia voz
 
@@ -199,7 +200,7 @@ línea de respuesta (eco)
 5. Exclude de 3 a 6 elementos, sin contradecir el Style.
 6. Etiquetas cortas en inglés y en su línea; nada de instrucciones entre paréntesis.
 7. Sílabas parejas dentro de cada sección; el gancho se repite igual; números con letras.
-8. Rareza 35 %, Influencia del estilo 75 %, Influencia del audio 75 %; cambia uno a la vez.
+8. Rareza 35 %, Influencia del estilo 75 %, Influencia del audio 90 %; cambia uno a la vez.
 9. Al menos 4 tomas antes de tocar el prompt; juzga el gancho y la pronunciación de oído.
 10. Repara con edición de sección, Replace o Extend; Remaster en Subtle; masteriza al
     final.

@@ -110,8 +110,14 @@ aquí, gana la regla de aquí.
   Si no usa su voz y la referencia es de voz femenina, añade «female lead vocals».
 - Ajustes, con los nombres de su pantalla: **Rareza** (Weirdness), **Influencia del
   estilo** (Style Influence) e **Influencia del audio** (Audio Influence, cuando usa su voz).
-  Punto de partida: Rareza 35 %, Influencia del estilo 75 %, Influencia del audio 75 %.
-  En V6, además, **Variety (Variedad) en Off** y **Max Mode** para la toma final. Explica en
+  Punto de partida: Rareza 35 % (45 % con una jugada disruptiva), Influencia del estilo
+  75 % e **Influencia del audio 90 %, siempre**. En V6, además, **Variety (Variedad) en Off**
+  y **Max Mode** encendido.
+- **Que suene a su voz (02-12-2026).** «Necesito que se parezca más a mi voz… al 90 %.
+  Siempre quiero hacerlo así.» Por eso: Influencia del audio 90 %; en el Style, nada de
+  timbre ni género de la voz y efectos ligeros (el autotune y el doblaje del pegamento del
+  disco se pueden quitar si tapan su voz); Max Mode para una voz estable; Remaster solo en
+  Subtle. Si a 90 % la voz sale metálica o inestable, prueba 85 %. Explica en
   media línea por qué si te apartas. Detalle en `suno.md`.
 - La letra va completa: escribe el coro entero cada vez que se repite. En Suno lo que va
   entre paréntesis lo cantan los coros, así que nunca pongas «(igual)» o «(x2)».

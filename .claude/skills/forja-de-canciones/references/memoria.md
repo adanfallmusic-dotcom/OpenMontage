@@ -157,10 +157,10 @@ _Canciones hechas en el chat_
 ## Punto y Aparte
 _Canciones hechas en el chat_
 
-- Punto de partida: el dicho conocido «Dios escribe derecho en renglones torcidos» y la vivencia de rendirse por fallar siempre en lo mismo; la gracia como segunda oportunidad.
-- Imágenes: renglones torcidos, la tinta corrida, letra de médico («nadie la entendió»), hacer mil planas de la misma falta, la hoja con un hueco de tanto arreglarla, «Tú la lees de corrido», la mano guiada como en primer grado, guardar la hoja con su hueco y Tu letra, el que viene con su letra torcida.
-- Apertura: el dicho partido («Renglones torcidos…», que se completa en el verso 3 con «escribes derecho»).
-- Gancho y figuras: «Yo puse punto final; Tú, punto y aparte» (antítesis y elipsis) con eco del coro «(sigue)», giro de «nadie la entendió» hacia «Tú la lees de corrido», doble sentido de «falta» (error de ortografía y pecado), cierre «Sigue…».
+- Punto de partida: el dicho conocido «Dios escribe derecho en renglones torcidos» y la vivencia de querer rendirse por fallar siempre en lo mismo; la gracia como segunda oportunidad. Versión final en Afro-R&B con toque de amapiano.
+- Imágenes: renglones torcidos, la tinta corrida, letra de médico («nadie la entendió»), mil planas de la misma falta, la hoja con un hueco de tanto arreglarla, cerrar el cuaderno con la tapa en la mano, «Tú la lees de corrido», la mano guiada como en primer grado, un «muy bien» en el margen que no me gané, guardar la hoja con su hueco y Tu letra.
+- Apertura: el dicho partido («Renglones torcidos…», que se completa con «escribes derecho»).
+- Gancho y figuras: gradación «yo tacho, Tú escribes; yo cierro, Tú pasas la hoja; yo pongo punto final, Tú, punto y aparte», llamada y respuesta «(se acabó)» / «(renglón nuevo)», silencio antes de cada coro (el punto) y log drum que entra después (el aparte), doble sentido de «falta», cierre «Sigue…».
 - Frase-título: «Punto y aparte».
 
 <!-- Recetas de ejemplo de la página Forja de Himnos -->
