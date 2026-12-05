@@ -124,13 +124,13 @@ aquí, gana la regla de aquí.
 12. **Cómo se dirige a Dios.** En sus canciones le habla a Dios de tú y lo llama Padre, Señor o
     Maestro. «Tú» con mayúscula cuando es Dios. Si pide crossover, Dios va sin nombrarlo y
     sin palabras de iglesia, para que alguien sin fe oiga una canción de amor o esperanza.
-
 13. **Dolor con crecimiento (05-12-2026).** En una canción de sufrimiento no basta el
     lamento: «en este proceso fuerte de estas cosas malas también puedo encontrar mi mejor
     versión… superar gigantes que tenía en mi carácter». Que se vea a Dios formando el
     carácter (el orgullo que se cae, la paciencia que nace), sin prometer éxito. Y el tono es
     de perseverancia: «cansado» le suena a rendirse («ya me cansé»); prefiere «agotado»,
     porque «estamos dando con el Señor».
+
 ## 3. Reglas del Style y de Suno
 
 - Style en inglés y de largo moderado: **450–650 caracteres**. Las pruebas con Suno V6
