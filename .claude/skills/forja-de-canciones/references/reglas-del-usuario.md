@@ -125,6 +125,12 @@ aquí, gana la regla de aquí.
     Maestro. «Tú» con mayúscula cuando es Dios. Si pide crossover, Dios va sin nombrarlo y
     sin palabras de iglesia, para que alguien sin fe oiga una canción de amor o esperanza.
 
+13. **Dolor con crecimiento (05-12-2026).** En una canción de sufrimiento no basta el
+    lamento: «en este proceso fuerte de estas cosas malas también puedo encontrar mi mejor
+    versión… superar gigantes que tenía en mi carácter». Que se vea a Dios formando el
+    carácter (el orgullo que se cae, la paciencia que nace), sin prometer éxito. Y el tono es
+    de perseverancia: «cansado» le suena a rendirse («ya me cansé»); prefiere «agotado»,
+    porque «estamos dando con el Señor».
 ## 3. Reglas del Style y de Suno
 
 - Style en inglés y de largo moderado: **450–650 caracteres**. Las pruebas con Suno V6
@@ -242,6 +248,9 @@ sostenido; ánimo de confesión de madrugada; «Spanish-language vocals».
 
   Desde entonces, `sentido-emocion-rareza.md` es obligatorio. Pidió canciones «con
   sentido, emocionales y con cosas raras al mismo tiempo».
+- «Mi Versión Más Triste», primera versión: «su propio jefe» le sonó raro y feo, igual que
+  las dos preguntas del final del verso 2, y «me trajiste de un dedo hasta acá» no se
+  entendía («raro, no doctrinalmente raro»).
 - «Si Hay Luna, Hay Sol»: le gustó la canción, pero no entendió el inicio («se durmieron
   las neveras», «saqué la mecedora al fresco»). La escena era un apagón y nunca se decía.
   Lección: si una imagen necesita explicación, cámbiala; nombra la escena claro desde el
