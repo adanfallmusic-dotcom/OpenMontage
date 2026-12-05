@@ -172,6 +172,15 @@ _Canciones hechas en el chat_
 - Gancho y figuras: «devuélveme al mucho gusto» (la frase de cortesía al conocerse), gradación descendente de cómo ella lo llamaba, anáfora «le diría al que fui» y «cuando…», ironía «que ni le pregunte el nombre» frente a «te pedí el nombre dos veces», giro final «el gusto fue mío, la culpa también» y «devuélvele el mucho gusto» (la oración pasa de él a ella), un tiempo de silencio antes de la última línea.
 - Frase-título: «Mucho gusto».
 
+## Mi Versión Más Triste
+_Canciones hechas en el chat_
+
+- Punto de partida: canción de fin de año que pidió el usuario («donde conocí mi versión más triste»), con el mensaje de un TikTok (hacerlo con miedo, batallas que nadie vio, la gracia que sostuvo) y la referencia «Somewhere Only We Know» (Keane, en la versión de Rhianne). Ecos escondidos: el lugar secreto de la oración (Mt 6:6) y dar gracias por todo (Ef 5:20).
+- Imágenes: todos publican su año en fotos, escaparse a la azotea, aprenderse los escalones llorando, la risa de antes que no vino, la casa acostumbrada a verlo triste, Dios que lo trajo hasta aquí de un dedo, la pantalla apagada con un desconocido con su cara, el que da fuerzas y ora por los otros, la cuenta regresiva y los fuegos artificiales lejanos.
+- Apertura: el contraste entre todos y yo en fin de año («Todos publican su año en fotos; / yo me escapo a la azotea solo»).
+- Gancho y figuras: invitación «vamos a donde solo Tú me viste», título al final del coro «donde conocí mi versión más triste» (el cliché «mi mejor versión» al revés), apóstrofe «Risa de antes, ¿por qué no viniste?», preguntas «¿Ese es el que…?», giro final tras la cuenta regresiva «te doy las gracias por mi versión más triste», cierre hablado «Feliz año, Padre».
+- Frase-título: «Mi versión más triste».
+
 <!-- Recetas de ejemplo de la página Forja de Himnos -->
 ## Tres Días
 _Recetas de ejemplo de la página Forja de Himnos_

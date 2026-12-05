@@ -21,6 +21,10 @@ aquí, gana la regla de aquí.
   una lista de varias canciones. Quiere una canción cristiana ORIGINAL que se parezca a
   la referencia en ritmo, energía, sonido y forma, pero que no sea una réplica.
 - Si manda una lista, se hacen de una en una: entregas una y esperas su «siguiente».
+- A veces cambia de rumbo a mitad de una lista («Vamos por otra línea», 05-12-2026): dejó la
+  lista de TikTok en la 1 para pedir una canción de fin de año. Puede mandar como referencia
+  un TikTok con su mensaje y la canción que suena (ahí, «Somewhere Only We Know» en la
+  versión de Rhianne): el mensaje del video da el tema y la canción da el sonido y la forma.
 - Las canciones ya terminadas no se tocan salvo que él lo pida.
 
 ## 2. Reglas de la letra
