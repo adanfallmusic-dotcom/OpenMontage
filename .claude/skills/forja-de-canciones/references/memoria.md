@@ -175,10 +175,10 @@ _Canciones hechas en el chat_
 ## Mi Versión Más Triste
 _Canciones hechas en el chat_
 
-- Punto de partida: canción de fin de año que pidió el usuario («donde conocí mi versión más triste»), con el mensaje de un TikTok (hacerlo con miedo, batallas que nadie vio, la gracia que sostuvo) y la referencia «Somewhere Only We Know» (Keane, en la versión de Rhianne). Ecos escondidos: el lugar secreto de la oración (Mt 6:6) y dar gracias por todo (Ef 5:20).
-- Imágenes: todos publican su año en fotos, escaparse a la azotea, aprenderse los escalones llorando, la risa de antes que no vino, la casa acostumbrada a verlo triste, Dios que lo trajo hasta aquí de un dedo, la pantalla apagada con un desconocido con su cara, el que da fuerzas y ora por los otros, la cuenta regresiva y los fuegos artificiales lejanos.
+- Punto de partida: canción de fin de año con la vivencia real del usuario: emprendió y fracasó en todo, se sintió «casi maldito», «nada me sale bien», cansado de esperar. Sale de un TikTok (batallas que nadie vio, la gracia que sostuvo) y de la referencia «Somewhere Only We Know» (Keane, en la versión de Rhianne). Ecos escondidos: el lugar secreto de la oración (Mt 6:6), Cristo que cargó la maldición (Gá 3:13), «mío eres tú» (Is 43:1), alegrarse aunque la higuera no florezca (Hab 3:17-18) y dar gracias por todo (Ef 5:20).
+- Imágenes: todos publican su año en fotos, escaparse a la azotea, aprenderse los escalones llorando, todo lo que emprendió se cayó, Dios que lo trajo hasta acá de un dedo, la pantalla apagada con un desconocido con su cara, el que iba a ser su propio jefe y el que empieza y pierde siempre, la cuenta regresiva y los fuegos artificiales lejanos.
 - Apertura: el contraste entre todos y yo en fin de año («Todos publican su año en fotos; / yo me escapo a la azotea solo»).
-- Gancho y figuras: invitación «vamos a donde solo Tú me viste», título al final del coro «donde conocí mi versión más triste» (el cliché «mi mejor versión» al revés), apóstrofe «Risa de antes, ¿por qué no viniste?», preguntas «¿Ese es el que…?», giro final tras la cuenta regresiva «te doy las gracias por mi versión más triste», cierre hablado «Feliz año, Padre».
+- Gancho y figuras: invitación «vamos a donde solo Tú me viste», título al final del coro «donde conocí mi versión más triste» (el cliché «mi mejor versión» al revés), confesión «me sentí casi maldito, Señor», preguntas «¿Ese es el que…?», giro final tras la cuenta regresiva «me creí maldito; Tú me llamas tuyo» y «te doy las gracias por mi versión más triste», cierre hablado «Feliz año, Padre».
 - Frase-título: «Mi versión más triste».
 
 <!-- Recetas de ejemplo de la página Forja de Himnos -->
