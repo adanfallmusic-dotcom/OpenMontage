@@ -133,6 +133,8 @@ Before designing concepts, scan what's available and present it honestly. **Do N
 from tools.tool_registry import registry
 registry.discover()
 summary = registry.provider_menu_summary()  # see AGENT_GUIDE.md > Mandatory Preflight
+# Setup steps are not in the summary. Fetch them only for what this brief needs:
+offers = registry.setup_offers("image_generation")
 ```
 
 Then render the scan from `summary`, grouping by capability. Example shape you should **generate from the registry**, not copy:
@@ -152,7 +154,7 @@ Math/Diagram: {configured}/{total}
 ```
 
 **Rules for this output:**
-- Every name, provider, cost, and install instruction comes from `provider_menu_summary()` or `provider_menu()`. Don't type them from memory — provider surfaces change between releases.
+- Every name, provider, cost, and install instruction comes from `provider_menu_summary()`, `setup_offers()` or `provider_menu()`. Don't type them from memory — provider surfaces change between releases.
 - Never cite a cost that isn't live in the tool's `estimate_cost` or install metadata.
 - Composition runtimes are a separate section because the "Present Both" HARD RULE needs all three engines visible.
 
@@ -184,7 +186,7 @@ sparkles). Creates the illusion of movement from still frames.
 
 You need: An image generation API key.
   → You already have: {from provider_menu_summary: available image_generation providers}
-  → Alternative: {from setup_offers: 1-env-var image_generation tools}
+  → Alternative: {from registry.setup_offers('image_generation'): 1-env-var tools}
   → Alternative: local Stable Diffusion (see local_diffusion tool install_instructions)
 
 Estimated cost for 30s video: pull per-image costs from each provider's
@@ -200,7 +202,7 @@ Most cinematic output but hardest to maintain visual consistency across clips.
 
 You need: A video generation API key.
   → Currently available: {from provider_menu_summary: available video_generation providers}
-  → To enable: {from setup_offers: 1-env-var video_generation tools}, or
+  → To enable: {from registry.setup_offers('video_generation'): 1-env-var tools}, or
     install a local video model (see video_selector fallback_tools).
 
 Estimated cost for 30s video: pull from each provider's `estimate_cost` on the

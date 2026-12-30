@@ -321,7 +321,7 @@ def test_provider_menu_summary_returns_expected_shape():
     assert set(s.keys()) == {
         "composition_runtimes",
         "capabilities",
-        "setup_offers",
+        "setup_offers_notice",
         "runtime_warnings",
     }
     # Composition runtimes MUST include all three engines so the HARD RULE
@@ -343,9 +343,38 @@ def test_provider_menu_summary_returns_expected_shape():
         }
         assert entry["configured"] <= entry["total"]
 
-    # setup_offers and runtime_warnings must be lists (possibly empty).
-    assert isinstance(s["setup_offers"], list)
+    # The summary only announces setup offers; the details are on request.
+    assert s["setup_offers_notice"]["count"] == len(registry.setup_offers())
+    assert "setup_offers" in s["setup_offers_notice"]["details"]
     assert isinstance(s["runtime_warnings"], list)
+
+
+def test_setup_offers_filters_by_capability(monkeypatch):
+    """setup_offers(capability) returns that capability's offers and no others."""
+    from tools.tool_registry import ToolRegistry
+
+    def entry(name):
+        return {
+            "name": name,
+            "provider": name,
+            "runtime": "api",
+            "dependencies": [f"env:{name.upper()}_KEY"],
+            "install_instructions": f"Set {name.upper()}_KEY \u2014 one minute",
+        }
+
+    menu = {
+        "tts": {"available": [], "unavailable": [entry("voice")]},
+        "video_generation": {"available": [entry("ready")], "unavailable": [entry("clip")]},
+    }
+    registry = ToolRegistry()
+    monkeypatch.setattr(registry, "provider_menu", lambda: menu)
+
+    assert [o["tool"] for o in registry.setup_offers()] == ["voice", "clip"]
+    offers = registry.setup_offers("video_generation")
+    assert [o["tool"] for o in offers] == ["clip"]
+    assert offers[0]["env_vars"] == ["CLIP_KEY"]
+    assert "\u2014" not in offers[0]["install_instructions"]
+    assert registry.setup_offers("unknown") == []
 
 
 def test_agent_guide_references_provider_menu_summary():

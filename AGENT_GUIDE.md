@@ -277,8 +277,16 @@ The summary returns four fields the agent should translate into plain language:
 
 - `composition_runtimes` — booleans for `ffmpeg`, `remotion`, `hyperframes`. This is the source of truth for the "Present Both Composition Runtimes (HARD RULE)" check.
 - `capabilities[]` — one entry per capability family with `configured / total` counts and provider lists. Ready-made for the "N of M configured" menu.
-- `setup_offers[]` — unavailable tools whose install is a 1-minute env-var fix. Lead with these when offering upgrades.
+- `setup_offers_notice` — `count` of unavailable tools that are quick to enable, plus the call that returns their setup details. The details are left out because they are several times larger than the rest of the summary.
 - `runtime_warnings[]` — specific signals like "hyperframes: npm package not resolvable". Surface these to the user verbatim — they're the kind of silent-failure bugs that break the governance contract.
+
+When offering upgrades, fetch the setup details **only for the capabilities the brief needs**:
+
+```bash
+python -c "from tools.tool_registry import registry; import json; registry.discover(); print(json.dumps(registry.setup_offers('video_generation'), indent=2))"
+```
+
+`registry.setup_offers()` with no argument returns every offer. Use it only when the user asks to see all setup options.
 
 Then, for deeper inspection (only when the summary isn't enough):
 
@@ -317,14 +325,14 @@ YOUR CAPABILITIES
   Quick upgrades available — see below.
 ```
 
-For EACH capability with unavailable providers, read the `install_instructions` field from the menu output and present setup options grouped by effort:
+For each capability **the brief needs** that has unavailable providers, read `install_instructions` from `registry.setup_offers('<capability>')` and present setup options grouped by effort. For the other capabilities, the ratio and `unavailable_providers` from the summary are enough; say that you can show their setup steps on request:
 
 ```
 QUICK SETUP OPTIONS (1-minute each — set an env var in .env)
 
   Video Generation (0/13 -> unlock the biggest upgrade):
     Each unavailable provider lists its own install_instructions.
-    Read them from the provider_menu output and present grouped by env var.
+    Read them from registry.setup_offers('video_generation') and present grouped by env var.
     Example: if 3 tools need FAL_KEY, group them: "FAL_KEY unlocks 3 providers"
 
   Image Generation (1/7 -> more style options):
