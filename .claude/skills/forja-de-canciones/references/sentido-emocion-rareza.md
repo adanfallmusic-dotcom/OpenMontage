@@ -8,7 +8,8 @@ resúmenes del buscador. Las marcas:
 - **[cg]:** conocimiento general, sin verificar hoy.
 
 Nació de una crítica del usuario a «Mucho Gusto»: «no aprendiste nada en ese estudio».
-Léelo en los pasos 2 a 5 y en la revisión. Los versos de ejemplo enseñan una técnica: no
+Lee las secciones 2–5 en los pasos 2 a 5, y las 6–7 en la revisión si hay historia humana o
+nostalgia; el resto, solo si hace falta. Los versos de ejemplo enseñan una técnica: no
 los copies en una canción.
 
 ## Contenido
