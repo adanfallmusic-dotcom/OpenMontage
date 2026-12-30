@@ -378,7 +378,7 @@ load community workflows, identify output nodes, handle LoRA loader chains, and
 record custom workflow provenance.
 
 Unavailable ComfyUI tools expose a structured `setup_offer` in `get_info()`,
-`provider_menu()`, and `provider_menu_summary().setup_offers[]`:
+`provider_menu()`, and `registry.setup_offers()`:
 
 ```yaml
 kind: local_server

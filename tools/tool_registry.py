@@ -313,90 +313,21 @@ class ToolRegistry:
 
         return dict(sorted(menu.items()))
 
-    def provider_menu_summary(self) -> dict[str, Any]:
-        """Compact, human-ready rollup of provider_menu() for onboarding/preflight.
+    def setup_offers(self, capability: Optional[str] = None) -> list[dict[str, Any]]:
+        """Setup details for unavailable tools that are quick to enable.
 
-        Returns a dict shaped for the "N of M configured" capability menu the
-        agent is supposed to present to the user per AGENT_GUIDE.md → "Provider
-        Menu (Mandatory at Preflight)". Collapses the firehose of
-        support_envelope() into something the agent can paraphrase in plain
-        language in a few lines.
-
-        Example output (abbreviated):
-        {
-          "composition_runtimes": {
-            "ffmpeg": True,
-            "remotion": True,
-            "hyperframes": True,
-          },
-          "capabilities": [
-            {"capability": "video_generation", "configured": 10, "total": 16,
-             "available_providers": ["fal", "heygen", ...],
-             "unavailable_providers": ["openai", ...]},
-            ...
-          ],
-          "setup_offers": [
-             {"capability": "music_generation", "tool": "suno_music",
-              "install_instructions": "Add SUNO_API_KEY to .env"},
-             ...
-          ],
-          "runtime_warnings": [
-             "hyperframes: npm package `hyperframes` not resolvable: ...",
-             ...
-          ],
-        }
-
-        Agents should use this as the source for the preflight capability
-        menu rather than rendering `support_envelope()` or `provider_menu()`
-        raw. See AGENT_GUIDE.md > "Provider Menu (Mandatory at Preflight)".
+        Kept out of provider_menu_summary() because the full list is several
+        times larger than the rest of the summary. Pass a capability (e.g.
+        "video_generation") to get only the offers the current brief needs.
         """
-        self.ensure_discovered()
         menu = self.provider_menu()
+        if capability is not None:
+            menu = {cap: b for cap, b in menu.items() if cap == capability}
+        # ASCII dashes, for the same reason as provider_menu_summary().
+        return _scrub_unicode_dashes(self._collect_setup_offers(menu))
 
-        # Composition runtimes — lift from video_compose.get_info() since
-        # they're the signal the runtime-selection contract depends on.
-        comp_runtimes: dict[str, bool] = {}
-        runtime_warnings: list[str] = []
-        vc = self._tools.get("video_compose")
-        if vc is not None:
-            info = vc.get_info()
-            engines = info.get("render_engines") or {}
-            comp_runtimes = {k: bool(v) for k, v in engines.items()}
-        # If hyperframes_compose is registered, surface its npm-resolve reasons
-        # explicitly — those are the "looks available but isn't" failures.
-        hf = self._tools.get("hyperframes_compose")
-        if hf is not None:
-            hf_info = hf.get_info()
-            rc = hf_info.get("hyperframes_runtime") or {}
-            for reason in rc.get("reasons") or []:
-                runtime_warnings.append(f"hyperframes: {reason}")
-
-        # Capabilities rollup (configured/total + provider lists).
-        # When a provider has multiple tools (e.g. seedance-fal and
-        # seedance-replicate both reporting provider="seedance"), a
-        # naive set-split shows the provider in BOTH available and
-        # unavailable — confusing for users. Dedupe: if the provider has
-        # any available tool, do NOT list it as unavailable.
-        capabilities: list[dict[str, Any]] = []
-        for cap, bucket in menu.items():
-            available_providers = {
-                e.get("provider") for e in bucket.get("available", [])
-            } - {None}
-            unavailable_providers = (
-                {e.get("provider") for e in bucket.get("unavailable", [])}
-                - {None}
-                - available_providers  # provider with any available tool wins
-            )
-            capabilities.append(
-                {
-                    "capability": cap,
-                    "configured": bucket.get("configured", 0),
-                    "total": bucket.get("total", 0),
-                    "available_providers": sorted(available_providers),
-                    "unavailable_providers": sorted(unavailable_providers),
-                }
-            )
-
+    @staticmethod
+    def _collect_setup_offers(menu: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
         # Setup offers — unavailable tools that would be 1-minute env-var fixes.
         # Filter for short install instructions referencing an env var so the
         # agent can lead with the easy wins.
@@ -449,7 +380,95 @@ class ToolRegistry:
                             "install_instructions": hint,
                         }
                     )
+        return setup_offers
 
+    def provider_menu_summary(self) -> dict[str, Any]:
+        """Compact, human-ready rollup of provider_menu() for onboarding/preflight.
+
+        Returns a dict shaped for the "N of M configured" capability menu the
+        agent is supposed to present to the user per AGENT_GUIDE.md → "Provider
+        Menu (Mandatory at Preflight)". Collapses the firehose of
+        support_envelope() into something the agent can paraphrase in plain
+        language in a few lines.
+
+        Example output (abbreviated):
+        {
+          "composition_runtimes": {
+            "ffmpeg": True,
+            "remotion": True,
+            "hyperframes": True,
+          },
+          "capabilities": [
+            {"capability": "video_generation", "configured": 10, "total": 16,
+             "available_providers": ["fal", "heygen", ...],
+             "unavailable_providers": ["openai", ...]},
+            ...
+          ],
+          "setup_offers_notice": {
+             "count": 12,
+             "details": "registry.setup_offers('<capability>')",
+          },
+          "runtime_warnings": [
+             "hyperframes: npm package `hyperframes` not resolvable: ...",
+             ...
+          ],
+        }
+
+        Setup instructions are not included, only a notice of how many exist.
+        Call setup_offers() to get them.
+
+        Agents should use this as the source for the preflight capability
+        menu rather than rendering `support_envelope()` or `provider_menu()`
+        raw. See AGENT_GUIDE.md > "Provider Menu (Mandatory at Preflight)".
+        """
+        self.ensure_discovered()
+        menu = self.provider_menu()
+
+        # Composition runtimes — lift from video_compose.get_info() since
+        # they're the signal the runtime-selection contract depends on.
+        comp_runtimes: dict[str, bool] = {}
+        runtime_warnings: list[str] = []
+        vc = self._tools.get("video_compose")
+        if vc is not None:
+            info = vc.get_info()
+            engines = info.get("render_engines") or {}
+            comp_runtimes = {k: bool(v) for k, v in engines.items()}
+        # If hyperframes_compose is registered, surface its npm-resolve reasons
+        # explicitly — those are the "looks available but isn't" failures.
+        hf = self._tools.get("hyperframes_compose")
+        if hf is not None:
+            hf_info = hf.get_info()
+            rc = hf_info.get("hyperframes_runtime") or {}
+            for reason in rc.get("reasons") or []:
+                runtime_warnings.append(f"hyperframes: {reason}")
+
+        # Capabilities rollup (configured/total + provider lists).
+        # When a provider has multiple tools (e.g. seedance-fal and
+        # seedance-replicate both reporting provider="seedance"), a
+        # naive set-split shows the provider in BOTH available and
+        # unavailable — confusing for users. Dedupe: if the provider has
+        # any available tool, do NOT list it as unavailable.
+        capabilities: list[dict[str, Any]] = []
+        for cap, bucket in menu.items():
+            available_providers = {
+                e.get("provider") for e in bucket.get("available", [])
+            } - {None}
+            unavailable_providers = (
+                {e.get("provider") for e in bucket.get("unavailable", [])}
+                - {None}
+                - available_providers  # provider with any available tool wins
+            )
+            capabilities.append(
+                {
+                    "capability": cap,
+                    "configured": bucket.get("configured", 0),
+                    "total": bucket.get("total", 0),
+                    "available_providers": sorted(available_providers),
+                    "unavailable_providers": sorted(unavailable_providers),
+                }
+            )
+
+        for bucket in menu.values():
             for entry in bucket.get("available", []) + bucket.get("unavailable", []):
                 if entry.get("resource_profile_note"):
                     runtime_warnings.append(
@@ -459,7 +478,10 @@ class ToolRegistry:
         result = {
             "composition_runtimes": comp_runtimes,
             "capabilities": capabilities,
-            "setup_offers": setup_offers,
+            "setup_offers_notice": {
+                "count": len(self._collect_setup_offers(menu)),
+                "details": "registry.setup_offers('<capability>')",
+            },
             "runtime_warnings": runtime_warnings,
         }
         # Normalize em-dashes and en-dashes to ASCII so preflight output prints

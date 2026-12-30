@@ -1107,16 +1107,14 @@ class TestComfyUIMusic:
 
 class TestComfyUISetupOffer:
 
-    def test_provider_menu_summary_includes_structured_setup_offer(self):
+    def test_setup_offers_includes_structured_setup_offer(self):
         registry = ToolRegistry()
         tool = ComfyUIImage()
         tool._client.is_available = lambda: False
         registry.register(tool)
         registry._discovered_packages.add("tools")
 
-        summary = registry.provider_menu_summary()
-
-        offer = summary["setup_offers"][0]
+        offer = registry.setup_offers("image_generation")[0]
         assert offer["tool"] == "comfyui_image"
         assert offer["env_var"] == "COMFYUI_SERVER_URL"
         assert offer["default_url"] == "http://localhost:8188"
