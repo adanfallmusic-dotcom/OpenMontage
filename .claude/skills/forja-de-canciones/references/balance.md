@@ -2,7 +2,7 @@
 
 Investigado el 02-12-2026 a partir de entrevistas de productores, guías de arreglo,
 comunidades de alabanza y guías de usuarios de Suno. Ninguna página se pudo abrir entera:
-todo sale de resúmenes de búsqueda. Léelo SIEMPRE antes de escribir el Style.
+todo sale de resúmenes de búsqueda. Lee SIEMPRE las secciones 3, 5 y 7 antes de escribir el Style.
 
 ## Contenido
 
