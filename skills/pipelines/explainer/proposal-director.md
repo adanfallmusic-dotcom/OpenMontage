@@ -49,29 +49,7 @@ A `render_runtime_selection` decision with only one option considered when both 
 
 Before starting proposal work, check if a VideoAnalysisBrief exists for this project.
 
-**When a VideoAnalysisBrief is present — Reference-Aware Concept Design:**
-
-**HARD RULE: No carbon copies.** Each concept option MUST:
-1. Name at least ONE element it keeps from the reference (pacing, structure, tone, hook style)
-2. Name at least ONE element it changes (topic angle, visual treatment, narration approach)
-3. Explain WHY the change makes the output better, not just different
-
-**Differentiation patterns:**
-
-| Pattern | Example |
-|---------|---------|
-| **Same structure, different subject** | Reference: "How black holes work" → Ours: "How neutron stars work" with same pacing |
-| **Same subject, different angle** | Reference: "Kubernetes explained" → Ours: "Kubernetes from a security engineer's POV" |
-| **Same tone, different visual treatment** | Reference: stock footage + voiceover → Ours: animated motion graphics + voiceover |
-| **Same content, different platform** | Reference: 10-min YouTube → Ours: 60-sec Shorts version with faster pacing |
-| **Counter-take** | Reference: "Why AI will replace jobs" → Ours: "Why AI won't replace YOUR job" |
-
-**Mandatory Sample Protocol:** After the user approves a concept, BEFORE entering the
-script stage, produce a 10-15 second sample:
-1. The opening hook (first 5-7 seconds) + one representative middle scene
-2. Actual TTS voice, actual visual style, music bed snippet
-3. Present with: "Here's a preview. Does this feel right?"
-4. Iterate until approved, then proceed to full production
+**When a VideoAnalysisBrief is present:** read `skills/pipelines/explainer/references/proposal-reference-video.md` now and follow it. It holds the no-carbon-copies HARD RULE for every concept and the Mandatory Sample Protocol that runs after concept approval, before the script stage.
 
 **When no VideoAnalysisBrief is present:** Skip this step and proceed normally.
 
@@ -132,147 +110,7 @@ Build **at least 3 genuinely different concepts.** Start from the `angles_discov
 
 For each concept, specify all fields in the `proposal_packet.concept_options` schema:
 
-#### 3a: Title and Hook
-
-The title and hook are the most important two lines. They determine whether the user gets excited or scrolls past.
-
-**Hook construction patterns** (use the research to fill these):
-
-| Pattern | Template | When to Use |
-|---------|----------|-------------|
-| **Surprising stat** | "[Counterintuitive number]. Here's why." | When you have a data point with high surprise factor |
-| **Misconception flip** | "You've been told [myth]. The truth is [reality]." | When audience_insights.misconceptions has a strong entry |
-| **Recency** | "[Thing] just changed everything about [topic]. Here's what happened." | When trending.recent_developments has a timely event |
-| **Question** | "Why does [thing everyone experiences] actually happen?" | When audience_insights.common_questions has a strong entry |
-| **Contrast** | "[Thing A] takes [big number]. [Thing B] takes [small number]. Here's the trick." | When data_points has comparison data |
-| **Insider knowledge** | "The thing about [topic] that nobody explains." | When landscape.underserved_gaps reveals a strong gap |
-
-**Rules:**
-- Hook must be under 20 words
-- Hook must create an information gap — the viewer needs to watch to close it
-- Hook must be grounded in a specific research finding (cite it in `grounded_in`)
-- Never use: "In this video we'll...", "Hey guys...", "Let me explain..."
-
-#### 3b: Narrative Structure
-
-Choose the structure that best fits the research findings:
-
-| Structure | Best When | Research Signal |
-|-----------|-----------|-----------------|
-| `myth_busting` | Strong misconceptions found | `audience_insights.misconceptions` has 2+ entries |
-| `problem_solution` | Clear pain points | `audience_insights.pain_points` is rich |
-| `data_narrative` | Strong surprising data | Multiple data_points with high surprise_factor |
-| `comparison` | Two approaches to compare | Data_points contain comparative data |
-| `timeline` | Topic has evolution/history | Landscape shows topic changing over time |
-| `journey` | Complex topic needs progressive reveal | `audience_insights.knowledge_level` shows big gaps |
-| `analogy` | Abstract topic needs grounding | Audience is non-technical |
-| `debate` | Community is divided | `trending.active_discussions` shows disagreement |
-| `tutorial` | Audience wants to DO something | `audience_insights.common_questions` are how-to |
-| `story` | Human interest angle exists | Expert voices or real-world cases available |
-
-#### 3c: Visual Identity — Design It, Don't Pick It
-
-**Your job is to design a visual identity for THIS video, not to pick from a preset menu.**
-
-The existing playbooks (`clean-professional`, `flat-motion-graphics`, `minimalist-diagram`) are starting points, not destinations. Most videos should get a **custom visual identity** derived from the subject matter, audience, and tone. A video about coffee should feel warm and tactile. A video about cybersecurity should feel technical and urgent. A video about marine biology should feel deep and fluid.
-
-Before choosing or generating a playbook, read `skills/meta/taste-direction.md` and write a compact `production_plan.taste_profile`. The taste profile records the design read, `visual_variance`, `motion_intensity`, `information_density`, reference strategy, and anti-patterns. Use it to explain why the selected playbook, `composition_mode`, and asset strategy fit the brief.
-
-**How to design visual identity:**
-
-1. **Start from the content.** What colors does the subject naturally evoke? What textures, materials, lighting? A video about volcanoes should feel different from a video about meditation — in colors, motion speed, typography weight, and transition style.
-
-2. **Consider the audience.** A Gen Z TikTok audience expects bold, high-contrast, fast motion. A corporate training audience expects restrained, professional, readable. A kids' educational audience expects bright, playful, bouncy.
-
-3. **Consider the tone.** The user's mood board and creative intake should guide this. "Cinematic" means different colors/motion than "playful" which means different from "clinical."
-
-4. **Build the palette from the subject.** Don't default to blue. Choose 2-3 colors that serve the content:
-   - Primary: the dominant brand/feel color
-   - Accent: for emphasis, stats, highlights
-   - Background: sets the overall mood (light = approachable, dark = dramatic/technical)
-
-5. **Use a preset playbook only when it genuinely fits.** If the video is a straightforward corporate explainer, `clean-professional` is fine. But if the topic has its own visual world (nature, space, food, music, sports, history), design a custom identity.
-
-6. **Generate a custom playbook when presets don't match.** Use `lib/playbook_generator.py` to create one from your design decisions. The Remotion theme system will automatically derive colors, fonts, and motion from whatever playbook you create — including custom ones.
-
-**Record your visual identity choices in the proposal_packet:**
-- `production_plan.playbook`: name of preset OR "custom"
-- `production_plan.taste_profile`: design read, taste dials, reference strategy, and anti-patterns
-- If custom, include color choices and font choices in the concept's `visual_approach`
-- Include the reasoning: "Warm amber palette because the subject is coffee craftsmanship"
-- Log as decision: `category: "playbook_selection"`
-
-**Check Remotion availability** — if `video_compose` reports `render_engines.remotion: true`, design for animated components (text cards, stat cards, charts, spring transitions). This is a major quality upgrade.
-
-**Remotion components available** (when Remotion engine is active):
-- `text_card` — animated text with spring entrance
-- `stat_card` — number + label with count-up animation
-- `callout` — highlighted explanation box
-- `comparison` — side-by-side with animated reveal
-- `progress` — animated progress bar
-- `chart` — bar, line, pie charts with animated data entry
-- `kpi_grid` — multi-stat dashboard layout
-
-**Important:** When Remotion is available, **always design for Remotion component scenes** rather than static AI-generated images with Ken Burns pan. This is the difference between a professional motion graphics video and a slideshow.
-
-#### 3d: Duration and Platform
-
-Set realistic duration based on platform and content depth:
-
-| Platform | Duration Range | Word Budget (150 WPM) |
-|----------|---------------|----------------------|
-| TikTok | 30-60s | 65-150 words |
-| Instagram Reels | 30-90s | 65-225 words |
-| YouTube Shorts | 30-60s | 65-150 words |
-| YouTube | 60-180s | 150-450 words |
-| LinkedIn | 60-120s | 150-300 words |
-
-#### 3e: When to Break the Patterns
-
-The hook patterns and narrative structures above are starting points, not templates. Here are signs you should invent something new:
-
-**Signs your concepts are cosmetically diverse but conceptually identical:**
-- All three hooks create the same type of curiosity gap
-- Swapping the hooks between concepts would barely change anything
-- All three would produce roughly the same script if you wrote them blind
-- The visual approaches are "dark vs light vs colorful" but the content structure is identical
-
-**Anti-formula rule:** Write the hook in your own words first. Then check if a pattern helps sharpen it. If you start FROM the pattern, you'll produce pattern-shaped content instead of research-shaped content.
-
-**When to deviate from the 6 hook templates:**
-- The research reveals a unique framing that doesn't fit any template
-- The audience is sophisticated enough that template hooks feel condescending
-- The topic's best angle is emotional rather than informational
-- You found a specific quote, anecdote, or event that IS the hook
-
-#### 3f: Concept Diversity Gate
-
-This is two checks, not one:
-
-**Structural diversity (necessary but not sufficient):**
-- [ ] No two concepts use the same narrative structure
-- [ ] No two concepts use the same hook pattern
-- [ ] Each concept's `grounded_in` references different research findings
-
-**Conceptual diversity (the actual test):**
-- [ ] Each concept offers a genuinely different INSIGHT, not just a different title for the same insight
-- [ ] At least one concept takes a creative risk (unusual structure, unexpected angle, provocative framing)
-- [ ] If you removed the titles and hooks, the concepts would still be distinguishable by their content structure
-- [ ] The concepts are NOT interchangeable — each serves a different audience need or curiosity
-
-If your concepts fail the conceptual diversity test, go back to the research brief. The problem is usually that you're working from one angle and varying the surface, instead of working from different angles entirely.
-
-#### 3g: Playbook Violation Budget
-
-Up to 20% of scenes in the final video may intentionally deviate from the playbook for creative impact. When presenting concepts, note which moments might benefit from visual surprise (a color shift, a different typography treatment, an unexpected transition). These deviations must be logged as `playbook_override` decisions in the decision log.
-
-#### 3h: Voice Selection
-
-Surface the voice/TTS decision at proposal time:
-- What voice provider and voice ID will be used
-- Why this voice fits the concept's tone
-- Cost implications
-- Whether voice variation is appropriate for hero moments
+**Before writing any concept, read `skills/pipelines/explainer/references/proposal-concept-design.md`** (mandatory at this step, not earlier). It holds steps 3a–3h: title and hook rules, narrative structure, visual identity and `taste_profile`, duration and word budget, when to break the patterns, the concept diversity gate, the playbook violation budget, and voice selection.
 
 ### Step 4: Progressive Reveal and Concept Selection
 
@@ -329,39 +167,7 @@ For each stage in the pipeline manifest (`animated-explainer.yaml`), specify:
 - If using a cloud tool when a local alternative exists, explain the quality tradeoff
 - If a capability is entirely missing, say what the video will lack
 
-#### Quality/Cost Tradeoff Matrix
-
-For each meaningful choice, present the tradeoff:
-
-```
-TRADEOFF: TTS Provider
-├── Premium: ElevenLabs ($0.18-0.30) — natural voice, emotional delivery
-├── Standard: OpenAI TTS ($0.05-0.15) — good quality, less expressive
-└── Free: Piper local ($0.00) — robotic but works offline
-
-TRADEOFF: Visual Assets
-├── Premium: AI video clips ($0.10-0.50/clip) — motion, dynamic
-├── Standard: AI images ($0.02-0.04/image) — static, reliable
-└── Free: Diagrams/code ($0.00) — text-based, technical feel
-
-TRADEOFF: Render Path (check video_compose render_engines)
-├── Remotion ($0.00, local): Animated text cards, stat cards, charts,
-│   spring-physics transitions, component-based scenes. Professional
-│   motion graphics feel. Requires Node.js.
-└── FFmpeg ($0.00, local): Ken Burns pan-and-zoom on images, video
-    concat. Functional but less engaging for explainer content.
-```
-
-**If Remotion is available:** Design the scene plan around Remotion component types (text_card, stat_card, chart, etc.) rather than generating AI images for every scene. This is both cheaper (fewer image gen calls) and higher quality (animated motion graphics vs. static images with pan).
-
-Also present **alternative production paths** — complete packages at different price points:
-
-| Path | Quality | Cost | What Changes |
-|------|---------|------|-------------|
-| Premium | Best TTS + video clips + music | ~$1.50-2.50 | Full production value |
-| Standard | Good TTS + images + music | ~$0.50-1.00 | Static visuals, still professional |
-| Budget | Local TTS + images | ~$0.05-0.15 | Robotic voice, image-only |
-| Free | Local TTS + diagrams | $0.00 | Functional but minimal |
+**Before presenting the plan (Steps 5–6), read `skills/pipelines/explainer/references/proposal-production-plan.md`** (mandatory at this step, not earlier). It holds the quality/cost tradeoff matrix, the Remotion-first scene rule, the alternative production paths, and the music-plan and cost-estimate layouts.
 
 ### Step 5b: Music Plan (Mandatory)
 
@@ -373,26 +179,7 @@ Music is a critical part of the video's feel. **Surface the music situation to t
 2. **Royalty-free search:** Check `registry.get_by_capability("music_search")`. Report providers, licensing constraints, and key requirements.
 3. **Music generation APIs:** Check `registry.get_by_capability("music_generation")`. Report status, quota, cost, and quality tradeoffs honestly.
 
-**Present to the user:**
-
-```
-MUSIC PLAN
-├── Your music library: 3 tracks available
-│   ├── cosmic_interstellar_space.mp3 (3:13) — ambient, cosmic
-│   ├── cinematic_epic.mp3 (2:45) — dramatic, building
-│   └── lofi_beat.mp3 (4:00) — chill, electronic
-├── Royalty-free search: [providers / unavailable]
-├── AI generation: music_gen (ElevenLabs) — UNAVAILABLE (plan limit)
-└── Recommendation: Use "cosmic_interstellar_space.mp3" from your library
-    OR provide a different track before asset generation
-
-Would you like to:
-  (a) Use a track from your library (which one?)
-  (b) Search a royalty-free provider
-  (c) Provide a different track (drop it in music_library/)
-  (d) Generate one via API (if available)
-  (e) Proceed without music
-```
+**Present to the user** the tracks found, each source's status, your recommendation, and the choices (library track, royalty-free search, their own track, API generation, no music), using the MUSIC PLAN layout in `skills/pipelines/explainer/references/proposal-production-plan.md`.
 
 **If no music source is available:** Tell the user explicitly. Do NOT let this surface as a surprise at the asset stage. Offer the `music_library/` path so they can add a track before production starts.
 
@@ -406,18 +193,7 @@ Would you like to:
 
 Itemize every paid operation:
 
-```
-COST ESTIMATE
-├── TTS Narration: tts_selector × 1 run (~150 words)       $0.18
-├── Image Generation: image_selector × 6 scenes                  $0.24
-├── Music: music_gen × 1 track (30s)                        $0.10
-├── Video Generation: video_selector × 2 clips (optional)   $0.00 (local)
-├── Audio Enhancement: audio_enhance × 1 pass               $0.00 (local)
-└── TOTAL ESTIMATED                                         $0.52
-    Budget cap: $2.00
-    Verdict: within_budget ✓
-    Headroom: $1.48 for revisions/regeneration
-```
+Use the COST ESTIMATE layout in `skills/pipelines/explainer/references/proposal-production-plan.md`.
 
 **Rules:**
 - Always show per-item costs, not just the total
@@ -471,81 +247,11 @@ The `selected_concept` in the proposal_packet effectively replaces what the old 
 - **Skipping the approval gate**: This is the whole point of pre-production. No shortcuts.
 - **Not showing alternatives**: The user should always see at least 2 production paths at different price points. Let them make an informed choice.
 
-## Example: Full Proposal Flow
-
-### Input: research_brief on "How DNS Works"
-
-**Concept 1: "The 200ms Journey" (data_driven)**
-- Hook: "Every website you visit starts with a 200-millisecond treasure hunt across the internet."
-- Structure: journey — follow a DNS query step by step
-- Visual: custom signal-map identity — midnight background, electric route traces, packet-flow motion language
-- Duration: 90s (YouTube)
-- Grounded in: recursive resolution timing data, audience gap about multi-step process
-- Why it works: Most viewers think DNS is instant and singular. Showing the real journey is the aha moment.
-
-**Concept 2: "Your ISP Knows Everything" (contrarian)**
-- Hook: "Your internet provider logs every website you visit. Here's the 40-year-old system that makes it possible."
-- Structure: myth_busting — challenge "private browsing = private" belief
-- Visual: custom surveillance-noir identity — low-key contrast, privacy-warning accents, restrained typography
-- Duration: 75s (YouTube)
-- Grounded in: DNS privacy misconception (audience research), DoH trending signal
-- Why it works: Privacy is emotionally charged. The misconception that HTTPS = full privacy is widespread.
-
-**Concept 3: "The Internet's Phone Book" (analogy)**
-- Hook: "DNS is a phone book designed in 1983 that somehow still runs the modern internet."
-- Structure: analogy — phone book metaphor through historical evolution
-- Visual: custom retro-systems identity — off-white paper base, archival type, neon-modern contrast for present-day beats
-- Duration: 60s (LinkedIn)
-- Grounded in: audience knowledge gap about DNS age, landscape gap (no historical angle found)
-- Why it works: Simplest on-ramp for non-technical audience. The "still works after 40 years" angle is inherently surprising.
-
-**Production plan (for selected concept 1, Remotion available):**
-```
-script   → no tools, no cost
-scene    → no tools, no cost — design 4 Remotion component scenes + 4 AI image scenes
-assets   → tts_selector ($0.22), image_selector × 4 ($0.16), music_gen ($0.10)
-edit     → no tools, no cost
-compose  → video_compose/Remotion render (free) — animated text cards, stat cards,
-           spring transitions, image scenes with animation. NOT Ken Burns.
-publish  → no tools, no cost
-TOTAL: $0.48 of $2.00 budget (saved $0.16 by using Remotion components instead of
-       generating images for text/data scenes)
-```
-
-**Production plan (for selected concept 1, FFmpeg only):**
-```
-script   → no tools, no cost
-scene    → no tools, no cost
-assets   → tts_selector ($0.22), image_selector × 8 ($0.32), music_gen ($0.10)
-edit     → no tools, no cost
-compose  → video_compose/FFmpeg (free) — Ken Burns pan-and-zoom on images
-publish  → no tools, no cost
-TOTAL: $0.64 of $2.00 budget
-```
-
-**Alternative paths:**
-- Premium (Remotion): Best available TTS + 4 AI images + 4 Remotion animated scenes = $0.48
-- Standard: Mid-tier TTS + images = $0.40
-- Free: Local TTS + Remotion component scenes only = $0.00 (no images, pure motion graphics)
-
-
 ## When You Do Not Know How
 
-If you encounter a generation technique, provider behavior, or prompting pattern you are unsure about:
+If you are unsure about a generation technique, provider behavior, or prompting pattern, read `skills/pipelines/explainer/references/proposal-unknown-techniques.md` and follow it before promising the technique. Do not rely on stale knowledge: when in doubt, search first.
 
-1. **Search the web** for current best practices — models and APIs change frequently, and the agent's training data may be stale
-2. **Check `.agents/skills/`** for existing Layer 3 knowledge (provider-specific prompting guides, API patterns)
-3. **If neither helps**, write a project-scoped skill at `projects/<project-name>/skills/<name>.md` documenting what you learned
-4. **Reference source URLs** in the skill so the knowledge is traceable
-5. **Log it** in the decision log: `category: "capability_extension"`, `subject: "learned technique: <name>"`
-
-This is especially important for:
-- **Video generation prompting** — models respond to specific vocabularies that change with each version
-- **Image model parameters** — optimal settings for FLUX, GPT Image, Imagen differ and evolve
-- **Audio provider quirks** — voice cloning, music generation, and TTS each have model-specific best practices
-- **Remotion component patterns** — new composition techniques emerge as the framework evolves
-
-Do not rely on stale knowledge. When in doubt, search first.
+For a full worked proposal ("How DNS Works", three concepts), see `skills/pipelines/explainer/references/proposal-example.md`. Reading it is optional.
 
 ---
 
