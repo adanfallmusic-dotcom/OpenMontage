@@ -27,6 +27,7 @@ Before reviewing, gather:
 2. **Success criteria** from the manifest for this stage (`success_criteria` field)
 3. **Active playbook** quality rules
 4. **The artifact** produced by the stage
+5. **The stage check files** listed for this stage in "Stage Checks to Load" below
 
 ### Step 2: Schema Validation
 
@@ -141,62 +142,23 @@ Structure your review as:
 | compose | Playability, duration accuracy, audio quality, pre-compose validation pass |
 | publish | SEO quality, metadata completeness, export packaging |
 
-## Reference Alignment Review
+## Stage Checks to Load (Mandatory)
 
-Run at **every stage** when a VideoAnalysisBrief exists (reference-driven production).
+The checks below live in separate files so each review loads only what its stage needs. In Step 1, find your stage and read **every** file that applies. These are part of the review, not background reading: their findings and severities count in Step 6 exactly like the ones in this file. In a second round, do not re-read a file that is still in your context.
 
-### Checks:
+All files are in `skills/meta/references/`.
 
-1. **Grounding check:** Does the output reference specific findings from the
-   VideoAnalysisBrief, or is it making things up about the reference?
-   - Proposal mentions "fast pacing" but reference pacing_style is "slow_contemplative" → **CRITICAL**
-   - Script claims reference has narration but VideoAnalysisBrief shows no narration → **CRITICAL**
+| Stage | Always read | Read when the condition holds |
+|-------|-------------|-------------------------------|
+| every stage | — | `reviewer-reference-alignment.md` if a VideoAnalysisBrief exists |
+| research | — | `reviewer-source-understanding.md` if user-supplied media files exist |
+| proposal | `reviewer-composition-planning.md` | `reviewer-source-understanding.md` if user-supplied media files exist |
+| scene_plan | `reviewer-slideshow-risk.md`, `reviewer-creative-differentiation.md` | `reviewer-composition-planning.md` if `composition_mode == "atelier"` |
+| edit | `reviewer-slideshow-risk.md`, `reviewer-creative-differentiation.md`, `reviewer-delivery-promise.md` | `reviewer-composition-planning.md` if `composition_mode == "atelier"` |
+| compose | `reviewer-delivery-promise.md`, `reviewer-final-self-review.md` | `reviewer-composition-output.md` if `composition_mode == "atelier"` |
+| publish | `reviewer-final-self-review.md` | `reviewer-composition-output.md` if `composition_mode == "atelier"` |
 
-2. **Differentiation check:** Does each concept/scene have a clear creative
-   difference from the reference, or is it a copy?
-   - Proposal is a carbon copy of the reference (same topic, same structure, same treatment) → **CRITICAL**
-   - At least one element per concept MUST differ from the reference → **SUGGESTION** if weak
-   - Creative differentiation seeds from the brief should be reflected in proposals
-
-3. **Promise preservation:** Are the elements the user said they loved about the
-   reference still present in the output?
-   - User said "I love the pacing" but scene_plan has 2x longer scenes → **SUGGESTION**
-   - User said "keep the hook style" but script uses a different hook → **SUGGESTION**
-
-4. **Cost alignment:** Is the cost estimate still accurate, or has scope crept?
-   - If actual spend exceeds estimate by >30% without user re-approval → **CRITICAL**
-   - If new assets were added beyond the approved proposal → **SUGGESTION**
-
-### Severity:
-- Factual errors about the reference video: **CRITICAL**
-- Carbon copy with no differentiation: **CRITICAL**
-- Weak differentiation (surface-level changes only): **SUGGESTION**
-- User preference not honored: **SUGGESTION**
-- Cost drift >30%: **CRITICAL**
-
-## Slideshow Risk Review
-
-Run at **scene_plan** and **edit** stages. Use `lib/slideshow_risk.py` to compute the score.
-
-### At scene_plan stage:
-1. Compute `score_slideshow_risk(scenes, renderer_family=renderer_family)`
-2. If verdict is **"fail"** (average ≥ 4.0): **CRITICAL** — scene plan must be revised before proceeding
-3. If verdict is **"revise"** (average ≥ 3.0): **SUGGESTION** — flag specific dimensions scoring ≥ 3.5
-4. If verdict is **"strong"** or **"acceptable"**: note in review summary, no finding needed
-
-### At edit stage:
-1. Recompute with full edit_decisions: `score_slideshow_risk(scenes, edit_decisions, renderer_family)`
-2. Same thresholds apply — if the edit stage made things worse (higher score than scene_plan), flag it
-
-### What to flag per dimension:
-| Dimension | What to say when score ≥ 3.0 |
-|-----------|------------------------------|
-| repetition | "X scenes use the same layout/shot size — vary the visual grammar" |
-| decorative_visuals | "X scenes have no stated purpose (no information_role or shot_intent)" |
-| weak_motion | "Camera movement exists but lacks narrative justification" |
-| weak_shot_intent | "X scenes are missing shot_intent — why does this frame exist?" |
-| typography_overreliance | "X% of scenes are text/stat cards — video feels like animated slides" |
-| unsupported_cinematic_claims | "Claiming cinematic but missing hero moments / lighting / movement" |
+The Decision Log and Render Runtime reviews stay in this file.
 
 ## Decision Log Review
 
@@ -222,27 +184,9 @@ Run at **every stage** after proposal. The decision log (`schemas/artifacts/deci
 - Decision with only 1 option considered: **SUGGESTION** — "Log rejected alternatives for auditability"
 - All decisions at confidence 1.0: **SUGGESTION** — "Unrealistic confidence — at least provider selection involves tradeoffs"
 
-## Creative Differentiation Review
+## Render Runtime Review
 
-Run at **scene_plan** and **edit** stages. Prevents the "every video looks the same" failure mode.
-
-### Checks:
-1. **Variation check** (scene_plan only): Use `lib/variation_checker.py` → `check_scene_variation(scenes)`.
-   - If verdict is "poor" (score ≤ 2): **CRITICAL** — "Scene plan lacks variety: [list violations]"
-   - If verdict is "fair" (score ≤ 3): **SUGGESTION** — note specific suggestions from the checker
-
-2. **Playbook alignment**: Is the active playbook appropriate for this content?
-   - Cinematic trailer using "clean-professional" theme → flag mismatch
-   - Educational explainer using "anime-ghibli" theme without user request → flag
-
-3. **Shot language completeness** (scene_plan):
-   - Every scene should have at least `shot_size` and `shot_intent`
-   - Hero moments should have full shot_language (all 6 fields)
-   - Flag scenes with empty shot_language as **SUGGESTION**
-
-4. **Renderer family match** (edit stage):
-   - Does `renderer_family` in edit_decisions match what was set at proposal?
-   - If changed without documented reason in decision log → **CRITICAL**
+Run at **proposal** (check 6) and at **edit** and **compose** (check 5). Numbering continues from the Creative Differentiation checks.
 
 5. **Render runtime match** (edit and compose stages):
    - `render_runtime` in edit_decisions must match proposal_packet.production_plan.render_runtime
@@ -256,99 +200,8 @@ Run at **scene_plan** and **edit** stages. Prevents the "every video looks the s
    - If only one runtime was available, `options_considered` must still list the unavailable one with `rejected_because: "runtime not available on this machine"` — otherwise the audit trail loses the fact that the choice was constrained, not discretionary.
    - Per AGENT_GUIDE.md > "Present Both Composition Runtimes (HARD RULE)": the pipeline's suggested "default" runtime is NOT a license to skip the conversation with the user.
 
-## Delivery Promise Review
-
-Run at **edit** and **compose** stages. Uses `lib/delivery_promise.py`.
-
-### At edit stage:
-1. Extract delivery promise from proposal packet or edit_decisions metadata
-2. Run `promise.validate_cuts(cuts)` against the resolved cut list
-3. If `valid` is False: **CRITICAL** — "Delivery promise violation: [violations]"
-4. Check `motion_ratio`: if a motion-led promise has < 50% motion cuts, flag even if technically valid
-
-### At compose stage:
-1. The `_pre_compose_validation()` in video_compose.py enforces this automatically
-2. Review should verify the validation was not bypassed (check render report for warnings)
-3. If render succeeded despite low motion ratio on a motion-led promise, flag as **SUGGESTION**
-
-## Source Understanding Review
-
-Run at **research** and **proposal** stages when user-supplied media files exist.
-
-### Checks:
-1. **Existence**: If user-supplied files were provided to the project, does a `source_media_review` artifact exist?
-   - If user media exists but no `source_media_review`: **CRITICAL** — "User supplied media but the agent did not inspect it before planning. Run `lib/source_media_review.review_source_media()` before proceeding."
-2. **Actual inspection**: Does every file entry have `reviewed: true` and a non-empty `technical_probe`?
-   - If `reviewed` is missing or `technical_probe` is empty: **CRITICAL** — "The source_media_review claims review but contains no probe data. The file was not actually inspected."
-3. **Planning reflection**: Do the `planning_implications` appear in the proposal's production plan?
-   - If quality risks were identified (e.g. low resolution, mono audio) but the proposal doesn't mention them: **SUGGESTION** — "Source media has quality risks that the proposal does not address."
-4. **Content accuracy**: Does the plan rely on content that the source media does not actually contain?
-   - E.g. plan assumes interview dialogue but transcript_summary shows no speech: **CRITICAL** — "Plan assumes dialogue but source media contains no speech."
-5. **No hallucinated content**: The agent must not infer unsupported content from filenames alone. If `content_summary` says "interview footage" but the probe only shows 3s of silent video, flag as **CRITICAL**.
-
-### Severity:
-- Missing `source_media_review` when user files exist: **CRITICAL** at proposal stage
-- Unreviewed files (no probe): **CRITICAL**
-- Plan doesn't reflect quality risks: **SUGGESTION**
-- Plan assumes content not in source: **CRITICAL**
-
-## Final Self-Review Review
-
-Run at **compose** and **publish** stages. Ensures the agent reviewed the actual rendered output.
-
-### At compose stage:
-1. **Existence**: Does a `final_review` artifact exist alongside the `render_report`?
-   - If missing: **CRITICAL** — "Compose produced a render_report but no final_review. The agent must inspect the rendered output before presenting it."
-2. **Status check**: What is `final_review.status`?
-   - `pass` → OK, proceed
-   - `revise` → The agent should have fixed issues before presenting. If the pipeline continued anyway: **CRITICAL** — "Self-review found revise-worthy issues but the agent presented anyway."
-   - `fail` → The pipeline MUST NOT proceed. If it did: **CRITICAL**
-3. **Check completeness**: All 5 required checks must have data:
-   - `technical_probe` must show a valid container with plausible duration/resolution
-   - `visual_spotcheck` must have `frames_sampled >= 4`
-   - `audio_spotcheck` must report narration/music presence
-   - `promise_preservation` must confirm `delivery_promise_honored`
-   - `subtitle_check` must report presence/absence
-   - Any check with missing data: **SUGGESTION** — "Self-review check [X] has incomplete data"
-4. **Promise preservation**: If `promise_preservation.silent_downgrade_detected` is true: **CRITICAL** — "Self-review detected silent downgrade from motion-led to still-led."
-
-### At publish stage:
-1. Verify that `final_review` was passed through as a required artifact
-2. If `final_review.status` is not `pass`: **CRITICAL** — "Cannot publish with a non-passing self-review"
-3. If `final_review.issues_found` is non-empty and `recommended_action` is not `present_to_user`: **SUGGESTION** — "Self-review found issues; verify they were resolved before publishing"
-
 ## Composition Authoring Mode Review
 
 The templated→atelier inversion (`AGENT_GUIDE.md` → "Composition Authoring Mode" + `skills/meta/bespoke-composition.md`) is governance, not a suggestion. The reviewer is the enforcement point: without these checks, the next agent quietly defaults back to the stock cut-schema and every video starts looking the same again.
 
-### At proposal stage:
-1. `decision_log` must contain a `composition_mode` decision with `options_considered: ["templated","atelier"]` and a `selected` value with a real reason tied to the brief.
-   - Missing `composition_mode` decision entirely: **CRITICAL** — "Proposal missing composition_mode choice. Atelier vs templated is a mandatory presented decision (see AGENT_GUIDE.md → Composition Authoring Mode)."
-   - Decision logged with only one option considered: **CRITICAL** — "composition_mode decision logged without presenting both templated and atelier alternatives."
-2. For **hero work** (brief tagged marketing / launch / brand piece / explainer-with-quality-bar / any single-deliverable where quality is the point) where `selected == "templated"`: **CRITICAL** — "Hero brief locked composition_mode='templated'. Default is atelier per doctrine; templated requires an explicit reason in `decision_log.<entry>.reason` (e.g. localization variant, batch, time-boxed draft)." Only suppress if the reason field names a sanctioned exception.
-3. If `composition_mode == "atelier"` and `proposal_packet` lacks an `art_direction` declaration (palette, type, motion, signature device): **CRITICAL** — "Atelier proposal missing art-direction commitment. Per `skills/meta/bespoke-composition.md` step 1, art direction must be written down *before* authoring scenes."
-
-### At scene_plan / edit stage (when composition_mode == "atelier"):
-1. `edit_decisions.composition_mode` must equal `"atelier"` and `edit_decisions.bespoke.{entry, composition_id, art_direction}` must all be set.
-   - Missing any of `entry`/`composition_id`: **CRITICAL** — "Atelier compose contract incomplete; render will be rejected by `_render_via_atelier`."
-   - Missing `art_direction`: **CRITICAL** — "Atelier without an art-direction declaration; reviewer cannot evaluate distinctness."
-2. Any presence of stock `cut.type` scene-types (`text_card`, `stat_card`, `bar_chart`, `kpi_grid`, `callout`, `comparison`, `hero_title`, `terminal_scene`, `anime_scene`, `progress_bar`, `pie_chart`, `line_chart`) in `edit_decisions.cuts`: **CRITICAL** — "Atelier piece reaches for stock cut.type {name}. Hand-author the scene; the stock registry is a mechanics codex, not a parts bin (`skills/meta/bespoke-composition.md`)."
-
-### At compose stage (when composition_mode == "atelier"):
-1. The compose stage's `final_review.checks.atelier` block must exist. If absent: **CRITICAL** — "Atelier render skipped doctrine checks — `_render_via_atelier` returned without `atelier` checks; investigate tool wiring."
-2. If `final_review.checks.atelier.stock_reuse_detected == true`: **CRITICAL** — "Stock-registry import inside bespoke project ({offending_imports[0].file} → {offending_imports[0].import}). Hand-author the scene; do not import from the stock src/."
-3. If `final_review.checks.atelier.art_direction_declared == false`: **CRITICAL** — "Atelier render with no art-direction declaration. Set `edit_decisions.bespoke.art_direction` before re-render."
-4. **Scene distinctness — no hero-component spine (mandatory record).** Sample one representative frame per scene (e.g. mid-window of each `props.sections[i]`) and answer in the review record:
-   - *Does each scene have a distinct primary visual subject?* If two or more scenes share their primary visual (same hero element merely re-captioned — the candle that never leaves, the browser frame on every beat, the score ring as scaffolding): **CRITICAL** — "Hero-component spine detected: scenes {ids} share their primary visual subject. Per `skills/meta/bespoke-composition.md` step 1.5, each scene must earn its own composition; the signature device belongs to one climactic beat, not as scaffolding. Re-plan the affected scenes."
-   - *Is the signature device named in `art_direction` actually present in at least one beat?* (no ⇒ CRITICAL, re-author or update the declaration to match what was actually built)
-   - *Is the signature device present in **most** beats?* (yes ⇒ CRITICAL — see hero-component-spine above; signature is meant to be scarce)
-   This check cannot be skipped silently; absence of a recorded scene-by-scene inventory is itself **CRITICAL** ("scene_distinctness inventory not recorded").
-5. **Captions / on-screen text dedup (mandatory check).** Compare the active caption text to any on-screen text rendered in the same time window:
-   - If they are the same content (caption echoes the scene's title/headline that the narration is already reading aloud): **CRITICAL** — "Caption duplicates on-screen text at {t}s ('{text}'). Decide once per piece whether captions add meaning (numbers, names, translations) or are accessibility subtitles; do not do both for the same line. Either clear `captions=[]` for these scenes or remove the redundant on-screen SerifLine."
-6. **Distinctness review (human-judged, mandatory).** Before approving the render, the reviewer must explicitly answer in the review record:
-   - *"Could this video be any other product's video?"* (yes ⇒ CRITICAL, re-author art direction)
-   - *"Does its visual language reuse a look from a prior piece I've made?"* (yes ⇒ CRITICAL, re-author)
-   Distinctness is taste-call territory the tool can't automate; reviewer absence on this question is itself a **CRITICAL** finding ("distinctness review not recorded").
-
-### At publish stage (when composition_mode == "atelier"):
-1. All six atelier compose-stage checks above (existence of `atelier` block, stock_reuse, art_direction_declared, scene_distinctness, captions/text dedup, human distinctness review) must show `resolved` in the review record. Any unresolved: **CRITICAL** — "Cannot publish atelier piece with unresolved doctrine or distinctness findings."
+The checks are in `skills/meta/references/reviewer-composition-planning.md` (proposal, scene_plan, edit) and `skills/meta/references/reviewer-composition-output.md` (compose, publish). Load them as the stage table above says.
